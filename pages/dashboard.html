@@ -1,0 +1,91 @@
+<section id="dashboard-page-wrapper">
+    <div class="rev-header" style="margin-bottom: 20px;">
+        <div>
+            <h2>Dashboard</h2>
+        </div>
+        <button class="btn-primary" style="background: var(--color-purple);" onclick="window.openSundayReportModal()">📊 Weekly Report</button>
+    </div>
+
+    <!-- 1. COUNTDOWNS -->
+    <div class="dashboard-countdowns" id="dash-countdowns" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-bottom: 25px;"></div>
+
+    <!-- 2. WEEKLY REPORT BANNER -->
+    <div class="task-form-card" id="sunday-review-card" style="margin-bottom: 25px; border-left: 5px solid var(--color-purple);"></div>
+
+    <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px;">
+        <!-- LEFT COLUMN -->
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div class="task-form-card" style="margin-bottom: 0;">
+                <h3 style="margin-top: 0;">Syllabus Velocity</h3>
+                <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap;">
+                    <div id="concentric-velocity-svg" style="position: relative; width: 155px; height: 155px; flex-shrink: 0;"></div>
+                    <div style="flex: 1; min-width: 200px;" id="velocity-breakdown"></div>
+                </div>
+            </div>
+
+            <div class="task-form-card" style="margin-bottom: 0;">
+                <h3 style="margin-top: 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                    <span>Consistency Heatmap</span>
+                    <span id="heatmap-total-hrs" style="color: var(--text-light); font-size: 0.9rem;">0h</span>
+                </h3>
+                <div id="dash-heatmap" class="heatmap-grid"></div>
+                <div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: 12px; font-size: 0.72rem; color: var(--text-light); flex-wrap: wrap; font-weight: 600;">
+                    <span><span class="heatmap-cell heatmap-0" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>0h</span>
+                    <span><span class="heatmap-cell heatmap-1" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>0–2h</span>
+                    <span><span class="heatmap-cell heatmap-2" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>2–4h</span>
+                    <span><span class="heatmap-cell heatmap-3" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>4–6h</span>
+                    <span><span class="heatmap-cell heatmap-4" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>6–8h</span>
+                    <span><span class="heatmap-cell heatmap-5" style="display:inline-block; vertical-align:middle; margin-right:3px;"></span>&gt;8h</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div class="task-form-card" style="margin-bottom: 0; flex: 1; display: flex; flex-direction: column;">
+                <h3 style="margin-top: 0;">Today's Tasks</h3>
+                <div id="dash-today-tasks" style="display: flex; flex-direction: column; gap: 10px; flex: 1; overflow-y: auto; max-height: 270px; padding-right: 5px;"></div>
+                <button class="btn-primary" style="margin-top: 15px; width: 100%;" onclick="window.loadPage('tasks')">All Tasks</button>
+            </div>
+
+            <div class="task-form-card" style="margin-bottom: 0; border-left: 4px solid var(--color-red);">
+                <h3 style="margin-top: 0; color: var(--color-red); display: flex; align-items: center; justify-content: space-between;">
+                    <span>⚠️ Revision Decay</span>
+                    <span id="decay-count-badge" style="font-size:0.75rem; background:var(--color-red-light); color:var(--color-red); padding:2px 8px; border-radius:10px;">0</span>
+                </h3>
+                <div id="dash-decay-alerts" style="display: flex; flex-direction: column; gap: 8px; max-height: 210px; overflow-y: auto; padding-right: 5px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. STUDY HOURS BAR GRAPH -->
+    <div class="task-form-card" style="margin-top: 22px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
+            <h3 style="margin: 0;">Study Hours</h3>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+                <select id="dash-bar-range" class="marks-input" onchange="window.renderDashboardDailyBarChart()" style="width: auto; padding: 7px 12px; font-weight: 700; font-size: 0.85rem;">
+                    <option value="7d">7 Days</option>
+                    <option value="30d" selected>30 Days</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="all">All Time</option>
+                </select>
+                <select id="dash-bar-paper" class="marks-input" onchange="window.renderDashboardDailyBarChart()" style="width: auto; padding: 7px 12px; font-weight: 700; font-size: 0.85rem;">
+                    <option value="all">All Papers</option>
+                </select>
+            </div>
+        </div>
+        <div id="dash-daily-bars-container" class="trend-graph" style="height: 200px; padding: 28px 12px 10px 12px;"></div>
+    </div>
+
+    <!-- BACKUP DRAWER -->
+    <details style="margin-top: 25px; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 10px; padding: 15px 20px;">
+        <summary style="cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--text-muted); user-select: none;">
+            💾 Data & Reset
+        </summary>
+        <div style="display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap;">
+            <button class="btn-primary" style="background: var(--color-green); padding: 8px 14px; font-size: 0.85rem;" onclick="window.exportBackupData()">📥 Export Backup</button>
+            <button class="btn-primary" style="background: var(--color-purple); padding: 8px 14px; font-size: 0.85rem;" onclick="document.getElementById('backup-file-input').click()">📤 Restore Backup</button>
+            <button class="btn-primary" style="background: var(--color-amber); padding: 8px 14px; font-size: 0.85rem;" onclick="window.openResetCenterModal()">🔄 Reset</button>
+        </div>
+    </details>
+</section>

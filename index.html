@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>UPSC Study Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="UPSC Tracker">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135679.png">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+</head>
+<body>
+    <!-- AMBIENT AURORA BACKGROUND -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="aurora-orb orb-1"></div>
+        <div class="aurora-orb orb-2"></div>
+        <div class="aurora-orb orb-3"></div>
+    </div>
+
+    <!-- APP LAUNCH SPLASH SCREEN -->
+    <div id="app-splash" class="app-splash">
+        <div class="splash-logo-ring"><span>🎯</span></div>
+        <h2 class="splash-title">UPSC Tracker</h2>
+        <div class="splash-loader"><div class="splash-loader-bar"></div></div>
+    </div>
+
+    <!-- 1. LOGIN SCREEN -->
+    <div id="login-screen" class="login-screen" style="display: none;">
+        <div class="login-card">
+            <div class="login-badge">🎯 CSE 2027 Workspace</div>
+            <h1 class="login-title">UPSC Study Tracker</h1>
+            <p class="login-subtitle">Sign in to sync your progress across devices</p>
+            <form onsubmit="event.preventDefault(); window.loginWithEmail();" class="login-form">
+                <input type="email" id="email-input" class="login-input" placeholder="Email address" required autocomplete="email">
+                <input type="password" id="password-input" class="login-input" placeholder="Password (min 6 characters)" required autocomplete="current-password">
+                <button type="submit" class="login-btn login-btn-primary">Sign In</button>
+                <button type="button" onclick="window.signUpWithEmail()" class="login-btn login-btn-secondary">Create Account</button>
+                <p id="auth-error" class="auth-error"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. TOP APP NAVIGATION -->
+    <nav id="main-nav" style="display: none;">
+        <div class="logo"><span class="logo-dot"></span>UPSC Tracker</div>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu">☰ Menu</button>
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#dashboard" class="nav-item active" data-target="dashboard">Dashboard</a></li>
+            <li><a href="#timer" class="nav-item" data-target="timer">Timer</a></li>
+            <li><a href="#tasks" class="nav-item" data-target="tasks">Tasks</a></li>
+            <li><a href="#syllabus" class="nav-item" data-target="syllabus">Syllabus</a></li>
+            <li><a href="#calendar" class="nav-item" data-target="calendar">Calendar</a></li>
+            <li><a href="#revision" class="nav-item" data-target="revision">Revision</a></li>
+            <li><a href="#mains" class="nav-item" data-target="mains">Mains Lab</a></li>
+            <li><a href="#quiz" class="nav-item" data-target="quiz">Mock Quiz</a></li>
+            <li><a href="#quotes" class="nav-item" data-target="quotes">Quotes & Map</a></li>
+            <li><a href="#habits" class="nav-item" data-target="habits">Habits</a></li>
+        </ul>
+    </nav>
+
+    <!-- FLOATING UTILITY DOCK -->
+    <div id="utility-dock" class="utility-dock" style="display: none;">
+        <button id="btn-install-pwa" onclick="window.triggerPWAInstall()" class="utility-btn btn-install-app" style="display: none;" title="Install as Standalone App">
+            <span class="u-icon">📲</span><span class="u-text">Install App</span>
+        </button>
+        <button onclick="window.toggleDarkMode()" class="utility-btn" title="Toggle Dark/Light Theme (Alt+D)">
+            <span class="u-icon">🌓</span><span class="u-text">Theme</span>
+        </button>
+        <button onclick="window.exportBackupData()" class="utility-btn" style="color: var(--color-green);" title="Download JSON Backup">
+            <span class="u-icon">📥</span><span class="u-text">Download Backup</span>
+        </button>
+        <button onclick="document.getElementById('backup-file-input').click()" class="utility-btn" style="color: var(--color-purple);" title="Restore JSON Backup">
+            <span class="u-icon">📤</span><span class="u-text">Restore Backup</span>
+        </button>
+        <input type="file" id="backup-file-input" accept=".json" style="display: none;" onchange="window.importBackupData(event)">
+        <button onclick="window.openResetCenterModal()" class="utility-btn" style="color: var(--color-amber);" title="Selective Reset Control Center">
+            <span class="u-icon">🔄</span><span class="u-text">Reset Modules</span>
+        </button>
+        <button onclick="window.logoutUser()" class="utility-btn" title="Logout">
+            <span class="u-icon">🚪</span><span class="u-text">Logout</span>
+        </button>
+        <button onclick="window.toggleDefConMode()" class="utility-btn btn-defcon-new" id="btn-defcon" title="Prelims Lockdown Mode">
+            <span class="u-icon">🚨</span><span class="u-text">DEFCON LOCKDOWN</span>
+        </button>
+    </div>
+
+    <!-- 3. MAIN APP CONTENT -->
+    <main id="app-content" style="display: none;"></main>
+
+    <!-- NATIVE MOBILE / APP BOTTOM TAB BAR -->
+    <nav id="bottom-app-bar" class="bottom-app-bar" style="display: none;" aria-label="App Navigation">
+        <button class="bnav-btn active" data-target="dashboard" onclick="window.loadPage('dashboard')">
+            <span class="bnav-icon">🏠</span><span class="bnav-label">Home</span>
+        </button>
+        <button class="bnav-btn" data-target="tasks" onclick="window.loadPage('tasks')">
+            <span class="bnav-icon">✅</span><span class="bnav-label">Tasks</span>
+        </button>
+        <button class="bnav-btn" data-target="timer" onclick="window.loadPage('timer')">
+            <span class="bnav-icon">⏱️</span><span class="bnav-label">Timer</span>
+        </button>
+        <button class="bnav-btn" data-target="quiz" onclick="window.loadPage('quiz')">
+            <span class="bnav-icon">📝</span><span class="bnav-label">Quiz</span>
+        </button>
+        <button class="bnav-btn" id="bnav-more-btn" onclick="window.toggleAppMoreSheet()">
+            <span class="bnav-icon">✨</span><span class="bnav-label">More</span>
+        </button>
+    </nav>
+
+    <!-- SLIDE-UP "MORE" APP DRAWER (FOR MOBILE / APP MODE) -->
+    <div id="app-more-backdrop" class="app-sheet-backdrop" onclick="window.toggleAppMoreSheet(false)"></div>
+    <div id="app-more-sheet" class="app-more-sheet">
+        <div class="sheet-handle"></div>
+        <div class="sheet-title">All Modules & Tools</div>
+        <div class="sheet-grid">
+            <button class="sheet-tile" data-target="syllabus" onclick="window.selectMoreSheetPage('syllabus')"><span>📚</span>Syllabus</button>
+            <button class="sheet-tile" data-target="calendar" onclick="window.selectMoreSheetPage('calendar')"><span>📅</span>Calendar</button>
+            <button class="sheet-tile" data-target="revision" onclick="window.selectMoreSheetPage('revision')"><span>🔁</span>Revision</button>
+            <button class="sheet-tile" data-target="mains" onclick="window.selectMoreSheetPage('mains')"><span>📖</span>Mains Lab</button>
+            <button class="sheet-tile" data-target="quotes" onclick="window.selectMoreSheetPage('quotes')"><span>🗺️</span>Quotes & Map</button>
+            <button class="sheet-tile" data-target="habits" onclick="window.selectMoreSheetPage('habits')"><span>🔥</span>Habits</button>
+        </div>
+        <div class="sheet-actions">
+            <button class="sheet-action-pill" onclick="window.toggleDarkMode()">🌓 Theme</button>
+            <button class="sheet-action-pill" onclick="window.toggleOptionalFocus()">🎯 Optional</button>
+            <button class="sheet-action-pill" onclick="window.toggleDefConMode()">🚨 DEFCON</button>
+            <button class="sheet-action-pill" onclick="window.exportBackupData()">📥 Backup</button>
+            <button class="sheet-action-pill" onclick="window.openResetCenterModal()">🔄 Reset</button>
+            <button class="sheet-action-pill" onclick="window.logoutUser()">🚪 Logout</button>
+        </div>
+    </div>
+
+    <!-- IN-APP VIEWER MODAL (KEEPS LINKS & PDFS INSIDE THE APP WHEN IN APP MODE) -->
+    <div id="in-app-viewer-modal" class="in-app-viewer" style="display: none;">
+        <div class="in-app-viewer-bar">
+            <button class="viewer-close-btn" onclick="window.closeInAppViewer()">← Back to App</button>
+            <span id="in-app-viewer-title" class="viewer-title">Document Viewer</span>
+            <span class="viewer-badge">In-App View</span>
+        </div>
+        <iframe id="in-app-viewer-frame" class="in-app-viewer-frame" title="In-App Content Viewer"></iframe>
+    </div>
+
+    <!-- OPTIONAL FOCUS MODE BUTTON -->
+    <button id="fab-optional-focus" class="fab-focus" onclick="window.toggleOptionalFocus()" style="display: none;">
+        <span style="font-size: 1.2rem;">🎯</span> <span id="fab-text">Enter Optional Mode</span>
+    </button>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

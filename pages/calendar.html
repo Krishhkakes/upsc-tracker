@@ -1,0 +1,42 @@
+<section id="calendar-page-wrapper">
+    <div class="cal-header-top">
+        <div>
+            <h2>Calendar Planner</h2>
+            <p style="color:var(--text-light); font-size: 0.95rem;">Visualize your preparation schedule</p>
+        </div>
+        <button class="btn-primary" onclick="window.loadPage('tasks')">+ Add UPSC Task</button>
+    </div>
+
+    <!-- 4-Part Segmented Navigation -->
+    <div class="rev-part-nav" style="margin-top: 15px;">
+        <button class="cal-tab-btn active" data-part="all">All</button>
+        <button class="cal-tab-btn" data-part="prelims">Prelims</button>
+        <button class="cal-tab-btn" data-part="mains">Mains</button>
+        <button class="cal-tab-btn" data-part="optional">Optional</button>
+        <button class="cal-tab-btn" data-part="ca">Current Affairs</button>
+    </div>
+
+    <div class="cal-controls">
+        <div class="cal-month-nav">
+            <button id="cal-prev-btn">&lt;</button>
+            <button id="cal-next-btn">&gt;</button>
+            <h3 id="cal-month-year">Month Year</h3>
+        </div>
+        <div class="cal-view-toggles">
+            <button class="cal-view-btn" data-view="day">Day</button>
+            <button class="cal-view-btn" data-view="week">Week</button>
+            <button class="cal-view-btn active" data-view="month">Month</button>
+        </div>
+    </div>
+
+    <div class="calendar-wrapper" id="calendar-container"></div>
+
+    <!-- Legend -->
+    <div class="cal-legend">
+        <span class="legend-pill pill-prelims">Prelims</span>
+        <span class="legend-pill pill-mains">Mains</span>
+        <span class="legend-pill pill-optional">Optional</span>
+        <span class="legend-pill pill-ca">Current Affairs</span>
+        <span class="legend-pill pill-rev">↻ Revisions</span>
+    </div>
+</section>

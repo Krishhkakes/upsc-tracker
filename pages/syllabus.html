@@ -1,0 +1,81 @@
+<section id="syllabus" class="page active">
+    <h2>Syllabus Tracker</h2>
+    
+    <div class="progress-dashboard">
+        <div class="progress-card">
+            <h3>Prelims Progress</h3>
+            <div class="prog-row"><span>First Read</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-fr" id="prog-prelims-fr">0%</div></div></div>
+            <div class="prog-row"><span>Revision 1</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r1" id="prog-prelims-r1">0%</div></div></div>
+            <div class="prog-row"><span>Revision 2</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r2" id="prog-prelims-r2">0%</div></div></div>
+            <div class="prog-row"><span>Revision 3</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r3" id="prog-prelims-r3">0%</div></div></div>
+            <div class="prog-row"><span>Notes</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-n" id="prog-prelims-n">0%</div></div></div>
+        </div>
+        <div class="progress-card">
+            <h3>Mains Progress</h3>
+            <div class="prog-row"><span>First Read</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-fr" id="prog-mains-fr">0%</div></div></div>
+            <div class="prog-row"><span>Revision 1</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r1" id="prog-mains-r1">0%</div></div></div>
+            <div class="prog-row"><span>Revision 2</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r2" id="prog-mains-r2">0%</div></div></div>
+            <div class="prog-row"><span>Revision 3</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r3" id="prog-mains-r3">0%</div></div></div>
+            <div class="prog-row"><span>Notes</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-n" id="prog-mains-n">0%</div></div></div>
+        </div>
+        <div class="progress-card">
+            <h3>Optional Progress</h3>
+            <div class="prog-row"><span>First Read</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-fr" id="prog-optional-fr">0%</div></div></div>
+            <div class="prog-row"><span>Revision 1</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r1" id="prog-optional-r1">0%</div></div></div>
+            <div class="prog-row"><span>Revision 2</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r2" id="prog-optional-r2">0%</div></div></div>
+            <div class="prog-row"><span>Revision 3</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r3" id="prog-optional-r3">0%</div></div></div>
+            <div class="prog-row"><span>Notes</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-n" id="prog-optional-n">0%</div></div></div>
+        </div>
+        <div class="progress-card">
+            <h3>Current Affairs Progress</h3>
+            <div class="prog-row"><span>First Read</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-fr" id="prog-ca-fr">0%</div></div></div>
+            <div class="prog-row"><span>Revision 1</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r1" id="prog-ca-r1">0%</div></div></div>
+            <div class="prog-row"><span>Revision 2</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r2" id="prog-ca-r2">0%</div></div></div>
+            <div class="prog-row"><span>Revision 3</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-r3" id="prog-ca-r3">0%</div></div></div>
+            <div class="prog-row"><span>Notes</span><div class="progress-bar-bg"><div class="progress-bar-fill bar-stage-n" id="prog-ca-n">0%</div></div></div>
+        </div>
+    </div>
+
+    <div class="syllabus-tools">
+        <div class="syllabus-category-nav">
+            <button class="cat-btn active" data-cat="all">All</button>
+            <button class="cat-btn" data-cat="cat-prelims">Prelims</button>
+            <button class="cat-btn" data-cat="cat-mains">Mains</button>
+            <button class="cat-btn" data-cat="cat-optional">Optional</button>
+            <button class="cat-btn" data-cat="cat-ca">Current Affairs</button>
+        </div>
+        <div class="filter-container">
+            <label for="status-filter"><strong>Filter Topics:</strong></label>
+            <select id="status-filter">
+                <option value="all">Show All (Alphabetical)</option>
+                <option value="complete">Fully Complete (All 5 Checks)</option>
+                <option value="incomplete">Incomplete (Missing Checks)</option>
+                <option value="fr-pending">Pending: First Read</option>
+                <option value="r1-pending">Pending: Revision 1</option>
+                <option value="r2-pending">Pending: Revision 2</option>
+                <option value="r3-pending">Pending: Revision 3</option>
+                <option value="n-pending">Pending: Notes</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="syllabus-group cat-prelims">
+        <h3 class="paper-title">Prelims</h3>
+        <div id="container-prelims"></div>
+    </div>
+
+    <div class="syllabus-group cat-mains">
+        <h3 class="paper-title">Mains</h3>
+        <div id="container-mains"></div>
+    </div>
+
+    <div class="syllabus-group cat-optional">
+        <h3 class="paper-title">Optional (Sociology)</h3>
+        <div id="container-optional"></div>
+    </div>
+
+    <div class="syllabus-group cat-ca">
+        <h3 class="paper-title">Current Affairs</h3>
+        <div id="container-ca"></div>
+    </div>
+</section>

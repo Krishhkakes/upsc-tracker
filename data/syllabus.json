@@ -1,0 +1,951 @@
+{
+  "Prelims GS1": {
+    "Polity": {
+      "groupId": "p1-pol",
+      "topics": [
+        { "id": "p1-pol-1", "text": "Political Theory" },
+        { "id": "p1-pol-2", "text": "Union and State Executive" },
+        { "id": "p1-pol-3", "text": "Fundamental Rights and Duties" },
+        { "id": "p1-pol-4", "text": "Judiciary" },
+        { "id": "p1-pol-5", "text": "DPSP" },
+        { "id": "p1-pol-6", "text": "Schedules/Parts" },
+        { "id": "p1-pol-7", "text": "Parliament - Procedures" },
+        { "id": "p1-pol-8", "text": "5th & 6th Schedules" },
+        { "id": "p1-pol-9", "text": "Local Self-Government" },
+        { "id": "p1-pol-10", "text": "Nature of Bills" },
+        { "id": "p1-pol-11", "text": "Non-Constitutional/Statutory Bodies" },
+        { "id": "p1-pol-12", "text": "Amendment" },
+        { "id": "p1-pol-13", "text": "Parliament - Houses" },
+        { "id": "p1-pol-14", "text": "Constitutional Bodies" },
+        { "id": "p1-pol-15", "text": "Governor" },
+        { "id": "p1-pol-16", "text": "Federalism" },
+        { "id": "p1-pol-17", "text": "Parliament - Budget" },
+        { "id": "p1-pol-18", "text": "Parliament - Committees" },
+        { "id": "p1-pol-19", "text": "Parliament - Presiding Officers" },
+        { "id": "p1-pol-20", "text": "President Powers" },
+        { "id": "p1-pol-21", "text": "RPA, Elections" },
+        { "id": "p1-pol-22", "text": "Political Parties" },
+        { "id": "p1-pol-23", "text": "Preamble" },
+        { "id": "p1-pol-24", "text": "President Election" },
+        { "id": "p1-pol-25", "text": "Alternate Dispute Resolution" },
+        { "id": "p1-pol-26", "text": "Emergency" },
+        { "id": "p1-pol-27", "text": "Attorney General" },
+        { "id": "p1-pol-28", "text": "Writs" },
+        { "id": "p1-pol-29", "text": "Citizenship" },
+        { "id": "p1-pol-30", "text": "States Reorganization" },
+        { "id": "p1-pol-31", "text": "Tribunals" }
+      ]
+    },
+    "Economics": {
+      "groupId": "p1-eco",
+      "topics": [
+        { "id": "p1-eco-1", "text": "RBI Functions/Monetary Policy" },
+        { "id": "p1-eco-2", "text": "Fiscal Policy and Budget" },
+        { "id": "p1-eco-3", "text": "Economic Growth" },
+        { "id": "p1-eco-4", "text": "Banking and Finance" },
+        { "id": "p1-eco-5", "text": "Trade" },
+        { "id": "p1-eco-6", "text": "Finance/Capital Market" },
+        { "id": "p1-eco-7", "text": "GST" },
+        { "id": "p1-eco-8", "text": "Infrastructure" },
+        { "id": "p1-eco-9", "text": "National income accounting and Exchange rate" },
+        { "id": "p1-eco-10", "text": "Inflation" },
+        { "id": "p1-eco-11", "text": "Investment" },
+        { "id": "p1-eco-12", "text": "Bonds" },
+        { "id": "p1-eco-13", "text": "Differentiated Banks" },
+        { "id": "p1-eco-14", "text": "Index" },
+        { "id": "p1-eco-15", "text": "Digitalization of Economy" }
+      ]
+    },
+    "Geography": {
+      "groupId": "p1-geo",
+      "topics": [
+        { "id": "p1-geo-1", "text": "Economic/Human Geography" },
+        { "id": "p1-geo-2", "text": "River Systems" },
+        { "id": "p1-geo-3", "text": "World Map related" },
+        { "id": "p1-geo-4", "text": "Trees/Forests/Vegetation" },
+        { "id": "p1-geo-5", "text": "Minerals" },
+        { "id": "p1-geo-6", "text": "Climatic/Geographic Region" },
+        { "id": "p1-geo-7", "text": "Atmosphere" },
+        { "id": "p1-geo-8", "text": "Oceanography" },
+        { "id": "p1-geo-9", "text": "World Map - Water Bodies" },
+        { "id": "p1-geo-10", "text": "Indian Geography - Physiographic features" },
+        { "id": "p1-geo-11", "text": "Geomorphology" },
+        { "id": "p1-geo-12", "text": "Latitude, Longitude, Solstice" },
+        { "id": "p1-geo-13", "text": "Mountains/Hills" },
+        { "id": "p1-geo-14", "text": "Universe, Solar System, Earth" },
+        { "id": "p1-geo-15", "text": "Climatology" },
+        { "id": "p1-geo-16", "text": "Climatology - Pressure Wind system" },
+        { "id": "p1-geo-17", "text": "India Map related" },
+        { "id": "p1-geo-18", "text": "Arctic, Antarctic" },
+        { "id": "p1-geo-19", "text": "Cloudbursts" },
+        { "id": "p1-geo-20", "text": "Monsoon" }
+      ]
+    },
+    "Agriculture": {
+      "groupId": "p1-agr",
+      "topics": [
+        { "id": "p1-agr-1", "text": "Crop-Farming Techniques" },
+        { "id": "p1-agr-2", "text": "Subsidies - Agriculture" },
+        { "id": "p1-agr-3", "text": "Soils" },
+        { "id": "p1-agr-4", "text": "Scheme - Rural/Agri" },
+        { "id": "p1-agr-5", "text": "Crops" }
+      ]
+    },
+    "Modern History": {
+      "groupId": "p1-mod",
+      "topics": [
+        { "id": "p1-mod-1", "text": "Chapter 1. Mughal Background" },
+        { "id": "p1-mod-2", "text": "Chapter 2. 1707 Decline of Mughals" },
+        { "id": "p1-mod-3", "text": "Chapter 3. Successor States" },
+        { "id": "p1-mod-4", "text": "Chapter 4. Rise of Marathas & Maratha Administration" },
+        { "id": "p1-mod-5", "text": "Chapter 5. Jats and Afghans" },
+        { "id": "p1-mod-6", "text": "Chapter 6. Sikh State" },
+        { "id": "p1-mod-7", "text": "Chapter 7. Rajputs, Mysore, Travancore" },
+        { "id": "p1-mod-8", "text": "Chapter 8. Advent of Europeans" },
+        { "id": "p1-mod-9", "text": "Chapter 9. Carnatic Wars 1746-63" },
+        { "id": "p1-mod-10", "text": "Chapter 10. Battle of Plassey 1757 & Battle of Buxar 1764" },
+        { "id": "p1-mod-11", "text": "Chapter 11. Subsidiary Alliance of Wellesley (1798-1805)" },
+        { "id": "p1-mod-12", "text": "Chapter 12. Anglo-Mysore Wars 1766-99 & Travancore & Carnatic" },
+        { "id": "p1-mod-13", "text": "Chapter 13. Anglo-Maratha Wars (1775-1819) till 1848" },
+        { "id": "p1-mod-14", "text": "Chapter 14. 1848-56 Dalhousie Annexations & Policies" },
+        { "id": "p1-mod-15", "text": "Chapter 15. British Imperial Ideology" },
+        { "id": "p1-mod-16", "text": "Chapter 16. Land Revenue" },
+        { "id": "p1-mod-17", "text": "Chapter 17. 1773 Regulating Act to 1858 GOI Act" },
+        { "id": "p1-mod-18", "text": "Chapter 18. EIC Administration" },
+        { "id": "p1-mod-19", "text": "Chapter 19. Social Reforms, Education Reforms & Print Culture" },
+        { "id": "p1-mod-20", "text": "Chapter 20. Pre-1857 Peasant Revolts & Tribal Uprisings" },
+        { "id": "p1-mod-21", "text": "Chapter 21. 1857 Revolt" },
+        { "id": "p1-mod-22", "text": "Chapter 22. Post-1857 Peasant Revolts" },
+        { "id": "p1-mod-23", "text": "Chapter 23. Pre-1885 INM" },
+        { "id": "p1-mod-24", "text": "Chapter 24. INC 1885 & English Political Reformers" },
+        { "id": "p1-mod-25", "text": "Chapter 25. ICA 1861" },
+        { "id": "p1-mod-26", "text": "Chapter 26. Moderates in INC - Ideology, Demands, Negatives" },
+        { "id": "p1-mod-27", "text": "Chapter 27. Moderates Positives & Drain Theory" },
+        { "id": "p1-mod-28", "text": "Chapter 28. ICA 1892" },
+        { "id": "p1-mod-29", "text": "Chapter 29. 1905-08 Extremists & Swadeshi Movement" },
+        { "id": "p1-mod-30", "text": "Chapter 30. Revolutionaries of Swadeshi Movement" },
+        { "id": "p1-mod-31", "text": "Chapter 31. ML 1906 & ICA 1909" },
+        { "id": "p1-mod-32", "text": "Chapter 32. Ghadar Movement 1913-15" },
+        { "id": "p1-mod-33", "text": "Chapter 33. Home Rule League & Lucknow Pact 1916" },
+        { "id": "p1-mod-34", "text": "Chapter 34. GOI 1919" },
+        { "id": "p1-mod-35", "text": "Chapter 35. Gandhiji in South Africa" },
+        { "id": "p1-mod-36", "text": "Chapter 36. Mahatma Gandhi - Ideology" },
+        { "id": "p1-mod-37", "text": "Chapter 37. Gandhian Era till 1927" },
+        { "id": "p1-mod-38", "text": "Chapter 38. Peasant Movements 1920s & 1930s" },
+        { "id": "p1-mod-39", "text": "Chapter 39. Revolutionaries of 1920s-30s" },
+        { "id": "p1-mod-40", "text": "Chapter 40. Simon 1927 to Delhi Manifesto Nov 1929" },
+        { "id": "p1-mod-41", "text": "Chapter 41. Lahore Session 1929 to CDM 1930-34" },
+        { "id": "p1-mod-42", "text": "Chapter 42. GOI 1935, Congress Ministries 1937-39" },
+        { "id": "p1-mod-43", "text": "Chapter 43. WWII 1939 to Cripps 1942" },
+        { "id": "p1-mod-44", "text": "Chapter 44. Quit India Movement 1942-45" },
+        { "id": "p1-mod-45", "text": "Chapter 45. Bengal Famine, INA Agitations, INA & Naval Mutiny" },
+        { "id": "p1-mod-46", "text": "Chapter 46. Rajaji Formula 1944 to Partition" },
+        { "id": "p1-mod-47", "text": "Chapter 47. Many Voices of the Nation - Workers, Capitalists, Dalits, Women" }
+      ]
+    },
+    "Environment": {
+      "groupId": "p1-env",
+      "topics": [
+        { "id": "p1-env-1", "text": "Pollution - Sources" },
+        { "id": "p1-env-2", "text": "International Org, Treaties - Environment" },
+        { "id": "p1-env-3", "text": "Trees/Forests/Vegetation" },
+        { "id": "p1-env-4", "text": "Species - Peculiar features" },
+        { "id": "p1-env-5", "text": "National Parks" },
+        { "id": "p1-env-6", "text": "Ecological Theory" },
+        { "id": "p1-env-7", "text": "Environmental organisations" },
+        { "id": "p1-env-8", "text": "Species - Habitat" },
+        { "id": "p1-env-9", "text": "Environmental Acts" },
+        { "id": "p1-env-10", "text": "Pollution - impact & remediation" },
+        { "id": "p1-env-11", "text": "Flagship Species - Characteristics and Behaviour" },
+        { "id": "p1-env-12", "text": "Fuels and biofertilizers" },
+        { "id": "p1-env-13", "text": "Marine Ecosystem" },
+        { "id": "p1-env-14", "text": "Species - Threats and Conservation efforts" },
+        { "id": "p1-env-15", "text": "Environmental Policies" },
+        { "id": "p1-env-16", "text": "Climate Change" },
+        { "id": "p1-env-17", "text": "Wetlands" },
+        { "id": "p1-env-18", "text": "Biodiversity" },
+        { "id": "p1-env-19", "text": "Pollution - Acid Rain" },
+        { "id": "p1-env-20", "text": "UNFCCC/IPCC" },
+        { "id": "p1-env-21", "text": "Species - Exotic/Invasive" }
+      ]
+    },
+    "International Relations": {
+      "groupId": "p1-ir",
+      "topics": [
+        { "id": "p1-ir-1", "text": "International Org, Treaties - Economy" },
+        { "id": "p1-ir-2", "text": "Conflict Zones/Areas of Interest broad-based" },
+        { "id": "p1-ir-3", "text": "United Nations and its Agencies" },
+        { "id": "p1-ir-4", "text": "International Funding Agencies" },
+        { "id": "p1-ir-5", "text": "Regional Groupings - Neighbour" },
+        { "id": "p1-ir-6", "text": "International Reports, Indices & Summits" }
+      ]
+    },
+    "Governance": {
+      "groupId": "p1-gov",
+      "topics": [
+        { "id": "p1-gov-1", "text": "Domestic Bodies/Agencies" },
+        { "id": "p1-gov-2", "text": "Govt. Programs" },
+        { "id": "p1-gov-3", "text": "Defence" },
+        { "id": "p1-gov-4", "text": "Scheme - Insurance" },
+        { "id": "p1-gov-5", "text": "Scheme - Rural/Agri" },
+        { "id": "p1-gov-6", "text": "Scheme - Health" },
+        { "id": "p1-gov-7", "text": "Scheme - Vulnerable" },
+        { "id": "p1-gov-8", "text": "Scheme - HR" },
+        { "id": "p1-gov-9", "text": "Various Acts" },
+        { "id": "p1-gov-10", "text": "Scheme - Finance" },
+        { "id": "p1-gov-11", "text": "Scheme - MNRE" }
+      ]
+    },
+    "Arts and Culture": {
+      "groupId": "p1-art",
+      "topics": [
+        { "id": "p1-art-1", "text": "Sources - Literature" },
+        { "id": "p1-art-2", "text": "Buddhism - Philosophy" },
+        { "id": "p1-art-3", "text": "Architecture - Temple" },
+        { "id": "p1-art-4", "text": "Medieval Administration" },
+        { "id": "p1-art-5", "text": "Architecture - Cave and rockcut" },
+        { "id": "p1-art-6", "text": "Regional Kingdom" },
+        { "id": "p1-art-7", "text": "Art - Music" },
+        { "id": "p1-art-8", "text": "Bhakti and Sufi Movements" },
+        { "id": "p1-art-9", "text": "Jainism - philosophy" },
+        { "id": "p1-art-10", "text": "Administration - Gupta" },
+        { "id": "p1-art-11", "text": "Art forms" },
+        { "id": "p1-art-12", "text": "Art - Painting" },
+        { "id": "p1-art-13", "text": "Historical Sites" },
+        { "id": "p1-art-14", "text": "Historical Terms" },
+        { "id": "p1-art-15", "text": "Indus Valley Civilization" },
+        { "id": "p1-art-16", "text": "Buddhism - Places" },
+        { "id": "p1-art-17", "text": "Kingdom - Vijayanagara" },
+        { "id": "p1-art-18", "text": "Buddhism and Jainism" },
+        { "id": "p1-art-19", "text": "Empires - Invasion" },
+        { "id": "p1-art-20", "text": "Foreign Travellers" },
+        { "id": "p1-art-21", "text": "Historical Sites - UNESCO" },
+        { "id": "p1-art-22", "text": "Historical Sites - Ashoka" },
+        { "id": "p1-art-23", "text": "Art forms - Dance" },
+        { "id": "p1-art-24", "text": "Festivals" },
+        { "id": "p1-art-25", "text": "Historical Sites - Ports" },
+        { "id": "p1-art-26", "text": "Kingdom - Chola" },
+        { "id": "p1-art-27", "text": "Medieval Architecture" },
+        { "id": "p1-art-28", "text": "Philosophical Schools" },
+        { "id": "p1-art-29", "text": "Vedic Culture" },
+        { "id": "p1-art-30", "text": "Ancient History - science and medicine" }
+      ]
+    },
+    "Science and Technology": {
+      "groupId": "p1-sci",
+      "topics": [
+        { "id": "p1-sci-1", "text": "Physics - General" },
+        { "id": "p1-sci-2", "text": "Defence" },
+        { "id": "p1-sci-3", "text": "Biology - Cell structure, microrganism" },
+        { "id": "p1-sci-4", "text": "Emerging Tech - IT" },
+        { "id": "p1-sci-5", "text": "Genetics" },
+        { "id": "p1-sci-6", "text": "Chemistry" },
+        { "id": "p1-sci-7", "text": "Specific Diseases" },
+        { "id": "p1-sci-8", "text": "Emerging Tech - Communication" },
+        { "id": "p1-sci-9", "text": "Emerging Tech - Medical" },
+        { "id": "p1-sci-10", "text": "Space Programs - IND" },
+        { "id": "p1-sci-11", "text": "Space - Theory" },
+        { "id": "p1-sci-12", "text": "Physics - Light energy" },
+        { "id": "p1-sci-13", "text": "Space Programs - Intl" },
+        { "id": "p1-sci-14", "text": "Alternate Energy, Solar" },
+        { "id": "p1-sci-15", "text": "Biotechnology" },
+        { "id": "p1-sci-16", "text": "Emerging Tech - Space" },
+        { "id": "p1-sci-17", "text": "Carbon based" },
+        { "id": "p1-sci-18", "text": "Emerging Tech - Environment" },
+        { "id": "p1-sci-19", "text": "Nuclear energy" },
+        { "id": "p1-sci-20", "text": "Vaccines" },
+        { "id": "p1-sci-21", "text": "EVs" }
+      ]
+    },
+    "Misc": {
+      "groupId": "p1-misc",
+      "topics": [
+        { "id": "p1-misc-1", "text": "Sports" },
+        { "id": "p1-misc-2", "text": "National, International Prize" },
+        { "id": "p1-misc-3", "text": "Books" },
+        { "id": "p1-misc-4", "text": "Person in News" },
+        { "id": "p1-misc-5", "text": "Private Org" }
+      ]
+    }
+  },
+  "Prelims CSAT": {
+    "Comprehension & Communication": {
+      "groupId": "p-csat-comp",
+      "topics": [
+        { "id": "p-csat-1", "text": "Reading Comprehension Passages" },
+        { "id": "p-csat-2", "text": "Interpersonal & Communication Skills" }
+      ]
+    },
+    "Logical Reasoning": {
+      "groupId": "p-csat-lr",
+      "topics": [
+        { "id": "p-csat-3", "text": "Analytical Reasoning & Syllogisms" },
+        { "id": "p-csat-4", "text": "Logical Deduction & Coding-Decoding" }
+      ]
+    },
+    "Quantitative Aptitude": {
+      "groupId": "p-csat-qa",
+      "topics": [
+        { "id": "p-csat-5", "text": "Basic Numeracy & Number Systems" },
+        { "id": "p-csat-6", "text": "Data Interpretation & Sufficiency" }
+      ]
+    },
+    "Decision Making": {
+      "groupId": "p-csat-dm",
+      "topics": [
+        { "id": "p-csat-7", "text": "Decision Making & Problem Solving Scenarios" }
+      ]
+    }
+  },
+  "Mains Essay": {
+    "Philosophical & Abstract Essays": {
+      "groupId": "m-essay-phil",
+      "topics": [
+        { "id": "m-essay-1", "text": "Philosophical Concept Essays" }
+      ]
+    },
+    "Socio-Economic & Political Essays": {
+      "groupId": "m-essay-soc",
+      "topics": [
+        { "id": "m-essay-2", "text": "Socio-Economic Policy Essays" }
+      ]
+    }
+  },
+  "Mains GS1": {
+    "Art, Culture & Ancient History": {
+      "groupId": "m-gs1-art",
+      "topics": [
+        { "id": "m-gs1-art-1", "text": "01. Dance Forms (Classical & Folk Dances)" },
+        { "id": "m-gs1-art-2", "text": "02. Bhakti and Sufi Movement" },
+        { "id": "m-gs1-art-3", "text": "03. Buddhism" },
+        { "id": "m-gs1-art-4", "text": "04. Civilisations & Their Highlights (IVC, Vedic)" },
+        { "id": "m-gs1-art-5", "text": "05. Indian Philosophy & Its Role in Art/Architecture" },
+        { "id": "m-gs1-art-6", "text": "06. Kingdoms & Their Highlights (Gupta, Chola, Pallava, Vijayanagara, Chandella)" },
+        { "id": "m-gs1-art-7", "text": "07. Conservation of Indian Art & Heritage" },
+        { "id": "m-gs1-art-8", "text": "08. Travellers & Their Accounts as Historical Sources" },
+        { "id": "m-gs1-art-9", "text": "09. Sculptures & Their Significance" },
+        { "id": "m-gs1-art-10", "text": "10. Rock-Cut Architecture as Historical Sources" },
+        { "id": "m-gs1-art-11", "text": "11. Literature as Historical Sources (Sangam, Persian, Sanskrit)" },
+        { "id": "m-gs1-art-12", "text": "12. Miscellaneous - Geography's Role in Ancient India & Taxila" }
+      ]
+    },
+    "Modern History": {
+      "groupId": "m-gs1-mod",
+      "topics": [
+        { "id": "m-gs1-mod-1", "text": "01. Colonial Rule & Its Impact" },
+        { "id": "m-gs1-mod-2", "text": "02. Gandhi vs. Other Leaders of Freedom Struggle" },
+        { "id": "m-gs1-mod-3", "text": "03. Revolt, Mutiny & Mid-18th Century Fragmented Polity" },
+        { "id": "m-gs1-mod-4", "text": "04. Socio-Religious Reform Movements" },
+        { "id": "m-gs1-mod-5", "text": "05. Viceroys & Their Administration" },
+        { "id": "m-gs1-mod-6", "text": "06. Acts & Their Features (Legislative Framework)" },
+        { "id": "m-gs1-mod-7", "text": "07. Important Contributors & Contributions to Freedom Struggle" },
+        { "id": "m-gs1-mod-8", "text": "08. Various Stages of the Freedom Struggle" }
+      ]
+    },
+    "Post-Independence History": {
+      "groupId": "m-gs1-post",
+      "topics": [
+        { "id": "m-gs1-post-1", "text": "01. Foreign Influence on Independent India's Policies" },
+        { "id": "m-gs1-post-2", "text": "02. Land Reforms (Bhoodan & Gramdan)" },
+        { "id": "m-gs1-post-3", "text": "03. Personalities Contribution (Maulana Abul Kalam Azad)" },
+        { "id": "m-gs1-post-4", "text": "04. Slogan Based (Jai Jawan Jai Kisan)" },
+        { "id": "m-gs1-post-5", "text": "05. States Reorganisation" },
+        { "id": "m-gs1-post-6", "text": "06. Consolidation after Independence (Princely States)" },
+        { "id": "m-gs1-post-7", "text": "07. Wars after Independence (Tashkent, Bangladesh)" }
+      ]
+    },
+    "World History": {
+      "groupId": "m-gs1-world",
+      "topics": [
+        { "id": "m-gs1-w-1", "text": "01. Industrial Revolution & World Wars" },
+        { "id": "m-gs1-w-2", "text": "02. Redrawal of National Boundaries, Colonization & Decolonization" },
+        { "id": "m-gs1-w-3", "text": "03. Political Philosophies (Communism, Capitalism, Socialism)" }
+      ]
+    },
+    "Indian Society": {
+      "groupId": "m-gs1-soc",
+      "topics": [
+        { "id": "m-gs1-soc-1", "text": "01. Diversity & Pluralism" },
+        { "id": "m-gs1-soc-2", "text": "02. Tribes & Related Issues" },
+        { "id": "m-gs1-soc-3", "text": "03. Family (Joint Family, Marriage, WFH, Socialization)" },
+        { "id": "m-gs1-soc-4", "text": "04. Uniqueness of Indian Society" },
+        { "id": "m-gs1-soc-5", "text": "05. Population & Associated Issues" },
+        { "id": "m-gs1-soc-6", "text": "06. Poverty & Developmental Issues" },
+        { "id": "m-gs1-soc-7", "text": "07. Women & Associated Concerns" },
+        { "id": "m-gs1-soc-8", "text": "08. Urban Water Management & Environmental Issues" },
+        { "id": "m-gs1-soc-9", "text": "09. Urban Planning (Smart Cities, Transport, Aspirational Districts)" },
+        { "id": "m-gs1-soc-10", "text": "10. Urban Poverty, Migration & Emerging Trends" },
+        { "id": "m-gs1-soc-11", "text": "11. Globalisation & Its Effects on Indian Society" },
+        { "id": "m-gs1-soc-12", "text": "12. Caste System" },
+        { "id": "m-gs1-soc-13", "text": "13. Communalism" },
+        { "id": "m-gs1-soc-14", "text": "14. Regionalism" },
+        { "id": "m-gs1-soc-15", "text": "15. Secularism" },
+        { "id": "m-gs1-soc-16", "text": "16. Social Empowerment (SC/ST, Affirmative Action)" },
+        { "id": "m-gs1-soc-17", "text": "17. Miscellaneous (Obscurantism, Civil Service Ethos)" }
+      ]
+    },
+    "Geography": {
+      "groupId": "m-gs1-geo",
+      "topics": [
+        { "id": "m-gs1-geo-1", "text": "01. Climatology" },
+        { "id": "m-gs1-geo-2", "text": "02. Monsoon" },
+        { "id": "m-gs1-geo-3", "text": "03. Geomorphology" },
+        { "id": "m-gs1-geo-4", "text": "04. Oceanography" },
+        { "id": "m-gs1-geo-5", "text": "05. Energy Resources" },
+        { "id": "m-gs1-geo-6", "text": "06. Natural Resource Potential (Coastline, Deccan Trap, Ganga Basin, Arctic, Africa)" },
+        { "id": "m-gs1-geo-7", "text": "07. Primary Sector (Agriculture, Mining, Fishing)" },
+        { "id": "m-gs1-geo-8", "text": "08. Secondary Sector (Iron & Steel, Cotton, Sugar, Refineries, Industrial Corridors)" },
+        { "id": "m-gs1-geo-9", "text": "09. Tertiary Sector & Land Use (Transport, Tourism, GIS/AI)" },
+        { "id": "m-gs1-geo-10", "text": "10. Cyclones" },
+        { "id": "m-gs1-geo-11", "text": "11. Landslides" },
+        { "id": "m-gs1-geo-12", "text": "12. Volcanic Activity" },
+        { "id": "m-gs1-geo-13", "text": "13. Cloudbursts & Twisters" },
+        { "id": "m-gs1-geo-14", "text": "14. Aurora" },
+        { "id": "m-gs1-geo-15", "text": "15. Tsunamis" },
+        { "id": "m-gs1-geo-16", "text": "16. Flora & Fauna (Forests, Coral, Mangroves)" },
+        { "id": "m-gs1-geo-17", "text": "17. Climate Change (Desertification, Island Nations, Food Security)" },
+        { "id": "m-gs1-geo-18", "text": "18. Water Management (Groundwater, Rivers, IWT, Freshwater Crisis)" },
+        { "id": "m-gs1-geo-19", "text": "19. Cryosphere (Himalayan Glaciers, Arctic, Antarctic)" },
+        { "id": "m-gs1-geo-20", "text": "20. Miscellaneous (South China Sea, Delhi Pollution, Juno Mission)" }
+      ]
+    }
+  },
+  "Mains GS2": {
+    "Polity": {
+      "groupId": "m-gs2-pol",
+      "topics": [
+        { "id": "m-gs2-pol-1", "text": "01. Constitutional Amendments & Basic Structure" },
+        { "id": "m-gs2-pol-2", "text": "02. Case Laws (Coelho, Gender Justice, Environment)" },
+        { "id": "m-gs2-pol-3", "text": "03. Constitutional Morality" },
+        { "id": "m-gs2-pol-4", "text": "04. Directive Principles of State Policy (DPSP)" },
+        { "id": "m-gs2-pol-5", "text": "05. Fundamental Rights (Article 19, 21, Privacy, Freedom of Movement)" },
+        { "id": "m-gs2-pol-6", "text": "06. Making of the Constitution (Preamble, GoI Act 1935)" },
+        { "id": "m-gs2-pol-7", "text": "07. Emergency Provisions (Articles 352, 356, 360)" },
+        { "id": "m-gs2-pol-8", "text": "08. Special Provisions (Articles 370, 371A)" },
+        { "id": "m-gs2-pol-9", "text": "09. Federalism & Centre-State Relations" },
+        { "id": "m-gs2-pol-10", "text": "10. Union Territories (Delhi, J&K)" },
+        { "id": "m-gs2-pol-11", "text": "11. Executive vs. Judiciary" },
+        { "id": "m-gs2-pol-12", "text": "12. Judiciary vs. Legislature" },
+        { "id": "m-gs2-pol-13", "text": "13. Executive vs. Legislature & Ordinances" },
+        { "id": "m-gs2-pol-14", "text": "14. Separation of Powers & Checks and Balance" },
+        { "id": "m-gs2-pol-15", "text": "15. Local Self Government (73rd & 74th Amendments)" },
+        { "id": "m-gs2-pol-16", "text": "16. Constitutional Comparison (India vs. USA, UK, France)" },
+        { "id": "m-gs2-pol-17", "text": "17. Bicameralism (Rajya Sabha, Joint Sessions, State Legislative Councils)" },
+        { "id": "m-gs2-pol-18", "text": "18. Parliamentary Committees" },
+        { "id": "m-gs2-pol-19", "text": "19. Parliamentary Privileges" },
+        { "id": "m-gs2-pol-20", "text": "20. Presiding Officers" },
+        { "id": "m-gs2-pol-21", "text": "21. Role of MPs & Anti-Defection Law" },
+        { "id": "m-gs2-pol-22", "text": "22. Alternate Dispute Resolution (Lok Adalats, NALSA, Arbitration)" },
+        { "id": "m-gs2-pol-23", "text": "23. Judiciary (PIL, Judicial Activism, Women in Judiciary, Judicial Appointments)" },
+        { "id": "m-gs2-pol-24", "text": "24. Pressure Groups" },
+        { "id": "m-gs2-pol-25", "text": "25. Administrative Tribunals" },
+        { "id": "m-gs2-pol-26", "text": "26. Union Executive (Attorney General, President, Cabinet)" },
+        { "id": "m-gs2-pol-27", "text": "27. Election Dispute & Disqualification" },
+        { "id": "m-gs2-pol-28", "text": "28. Electoral Reforms & EVM" },
+        { "id": "m-gs2-pol-29", "text": "29. Model Code of Conduct (ECI)" },
+        { "id": "m-gs2-pol-30", "text": "30. Political Parties" },
+        { "id": "m-gs2-pol-31", "text": "31. Corruption Under RP Act" }
+      ]
+    },
+    "Governance": {
+      "groupId": "m-gs2-gov",
+      "topics": [
+        { "id": "m-gs2-gov-1", "text": "01. Constitutional Bodies (Finance Commission, CAG, NCBC, NCSC)" },
+        { "id": "m-gs2-gov-2", "text": "02. Enforcement Agencies (CBI, CVC)" },
+        { "id": "m-gs2-gov-3", "text": "03. Quasi-Judicial Bodies & Tribunals" },
+        { "id": "m-gs2-gov-4", "text": "04. Sectoral Regulatory Bodies (SEBI, IRDA, Rail Tariff Authority)" },
+        { "id": "m-gs2-gov-5", "text": "05. Statutory Bodies (NHRC, NCW, NCPCR, CCI, Lokpal)" },
+        { "id": "m-gs2-gov-6", "text": "06. Government Schemes & Policies (Gati Shakti, Aadhaar, PURA, NPR)" },
+        { "id": "m-gs2-gov-7", "text": "07. Structural Reforms & Actions (LPG reforms, FDI in media)" },
+        { "id": "m-gs2-gov-8", "text": "08. Civil Society & NGOs (FCRA, alternative service delivery)" },
+        { "id": "m-gs2-gov-9", "text": "09. Donor Agencies" },
+        { "id": "m-gs2-gov-10", "text": "10. Self-Help Groups (SHGs) & Microfinance" },
+        { "id": "m-gs2-gov-11", "text": "11. Citizens' Charter" },
+        { "id": "m-gs2-gov-12", "text": "12. Transparency & Accountability (RTI, DBT, whistleblowers)" },
+        { "id": "m-gs2-gov-13", "text": "13. E-Governance (interactive service model, ICT projects)" },
+        { "id": "m-gs2-gov-14", "text": "14. Role of Civil Services in Democracy" }
+      ]
+    },
+    "Social Justice": {
+      "groupId": "m-gs2-sj",
+      "topics": [
+        { "id": "m-gs2-sj-1", "text": "01. Welfare schemes for vulnerable sections & their performance" },
+        { "id": "m-gs2-sj-2", "text": "02. Mechanisms, laws, institutions & bodies for protection of vulnerable sections" },
+        { "id": "m-gs2-sj-3", "text": "03. Issues relating to development and management of Social Sector/Services" },
+        { "id": "m-gs2-sj-4", "text": "04. Issues relating to poverty and hunger" }
+      ]
+    },
+    "International Relations": {
+      "groupId": "m-gs2-ir",
+      "topics": [
+        { "id": "m-gs2-ir-1", "text": "01. Neighbourhood Relations (Sri Lanka, Pakistan, Maldives, Bangladesh)" },
+        { "id": "m-gs2-ir-2", "text": "02. Bilateral Relations (USA, Japan, Israel, China, Africa)" },
+        { "id": "m-gs2-ir-3", "text": "03. Groupings Beyond South Asia (Quad, AUKUS, I2U2, SCO, BIMSTEC)" },
+        { "id": "m-gs2-ir-4", "text": "04. Groupings Involving Immediate & Extended Neighbours" },
+        { "id": "m-gs2-ir-5", "text": "05. Energy Security & Foreign Policy" },
+        { "id": "m-gs2-ir-6", "text": "06. Geopolitics Affecting India's Interest (String of Pearls, Afghanistan, US-China)" },
+        { "id": "m-gs2-ir-7", "text": "07. Indian Diaspora" },
+        { "id": "m-gs2-ir-8", "text": "08. Sovereign Nationalism, India's Global Image" },
+        { "id": "m-gs2-ir-9", "text": "09. International Funding Agencies (World Bank, IMF, NDB, AIIB)" },
+        { "id": "m-gs2-ir-10", "text": "10. United Nations & Its Agencies" },
+        { "id": "m-gs2-ir-11", "text": "11. WTO (Trade War, Doha Round, Food Security, ITA)" }
+      ]
+    }
+  },
+  "Mains GS3": {
+    "Economic Development": {
+      "groupId": "m-gs3-eco",
+      "topics": [
+        { "id": "m-gs3-eco-1", "text": "01. Unemployment (Structural, Jobless Growth, Methodology)" },
+        { "id": "m-gs3-eco-2", "text": "02. Investment & Capital Formation (PPP Concession Agreements)" },
+        { "id": "m-gs3-eco-3", "text": "03. Care Economy vs. Monetized Economy" },
+        { "id": "m-gs3-eco-4", "text": "04. Demographic Dividend & Employability" },
+        { "id": "m-gs3-eco-5", "text": "05. Digitalisation of Economy" },
+        { "id": "m-gs3-eco-6", "text": "06. GDP (Methodology Change, Potential GDP, GDP vs. Wellbeing)" },
+        { "id": "m-gs3-eco-7", "text": "07. Monetary Policy & Food Inflation" },
+        { "id": "m-gs3-eco-8", "text": "08. Economic Growth (V-shaped recovery, Labour-led growth, Savings Rate)" },
+        { "id": "m-gs3-eco-9", "text": "09. Manufacturing Sector (PLI, Semiconductors, MSMEs, Make in India)" },
+        { "id": "m-gs3-eco-10", "text": "10. NITI Aayog vs. Planning Commission" },
+        { "id": "m-gs3-eco-11", "text": "11. GST (Rationale, Subsumed Taxes, COVID Impact, Federal Tensions)" },
+        { "id": "m-gs3-eco-12", "text": "12. Corporate Social Responsibility" },
+        { "id": "m-gs3-eco-13", "text": "13. Financial Inclusion (PMJDY, JAM Trinity, Inclusive Growth)" },
+        { "id": "m-gs3-eco-14", "text": "14. Inclusive Growth (Salient Features, Capitalism, Infrastructure, SDGs)" },
+        { "id": "m-gs3-eco-15", "text": "15. Current Budget (LCGT, DDT, Budget 2017-18 objectives)" },
+        { "id": "m-gs3-eco-16", "text": "16. Gender Budgeting" },
+        { "id": "m-gs3-eco-17", "text": "17. Fiscal Policy (FHI, Capital vs. Revenue Budget, FRBM)" },
+        { "id": "m-gs3-eco-18", "text": "18. Food Processing Sector & Revolutions" },
+        { "id": "m-gs3-eco-19", "text": "19. Balance of Payments" },
+        { "id": "m-gs3-eco-20", "text": "20. FDI (Defence, Multi-brand Retail, Manufacturing)" },
+        { "id": "m-gs3-eco-21", "text": "21. LPG Reform & Industrial Growth" },
+        { "id": "m-gs3-eco-22", "text": "22. Protectionism & Currency Manipulations" },
+        { "id": "m-gs3-eco-23", "text": "23. Special Economic Zones" },
+        { "id": "m-gs3-eco-24", "text": "24. Labour-Intensive vs. Capital-Intensive Exports" },
+        { "id": "m-gs3-eco-25", "text": "25. Labour Reforms (Four Labour Codes)" },
+        { "id": "m-gs3-eco-26", "text": "26. Airports & Air Connectivity (UDAN)" },
+        { "id": "m-gs3-eco-27", "text": "27. PPP in Infrastructure" },
+        { "id": "m-gs3-eco-28", "text": "28. Renewable Energy (Solar, Nuclear, LED, Green Energy Corridor)" },
+        { "id": "m-gs3-eco-29", "text": "29. Urban Transport & Transport Policy" }
+      ]
+    },
+    "Agriculture": {
+      "groupId": "m-gs3-agr",
+      "topics": [
+        { "id": "m-gs3-agr-1", "text": "01. Crop Diversification" },
+        { "id": "m-gs3-agr-2", "text": "02. Cropping Pattern" },
+        { "id": "m-gs3-agr-3", "text": "03. Horticulture" },
+        { "id": "m-gs3-agr-4", "text": "04. Integrated Farming System" },
+        { "id": "m-gs3-agr-5", "text": "05. Millets (Role in health, nutrition)" },
+        { "id": "m-gs3-agr-6", "text": "06. Organic Farming" },
+        { "id": "m-gs3-agr-7", "text": "07. Irrigation System (Challenges, management)" },
+        { "id": "m-gs3-agr-8", "text": "08. Micro-Irrigation" },
+        { "id": "m-gs3-agr-9", "text": "09. Water Conservation" },
+        { "id": "m-gs3-agr-10", "text": "10. Agri-Marketing (Supply chain, APMC, e-NAM)" },
+        { "id": "m-gs3-agr-11", "text": "11. Tech in Production & Marketing" },
+        { "id": "m-gs3-agr-12", "text": "12. Tech in Agricultural Credit" },
+        { "id": "m-gs3-agr-13", "text": "13. Agricultural Subsidies" },
+        { "id": "m-gs3-agr-14", "text": "14. Crop Insurance (PMFBY)" },
+        { "id": "m-gs3-agr-15", "text": "15. Buffer Stocks & Food Security" },
+        { "id": "m-gs3-agr-16", "text": "16. MSP (Definition, conflict)" },
+        { "id": "m-gs3-agr-17", "text": "17. PDS (Challenges, reform)" },
+        { "id": "m-gs3-agr-18", "text": "18. Agricultural Revolutions & Missions" },
+        { "id": "m-gs3-agr-19", "text": "19. Livestock & Non-Farm Employment" },
+        { "id": "m-gs3-agr-20", "text": "20. Land Reforms" },
+        { "id": "m-gs3-agr-21", "text": "21. LARR Act 2013" },
+        { "id": "m-gs3-agr-22", "text": "22. Contract Farming & Land Leasing" }
+      ]
+    },
+    "Internal Security": {
+      "groupId": "m-gs3-sec",
+      "topics": [
+        { "id": "m-gs3-sec-1", "text": "01. Left-Wing Extremism / Naxalism" },
+        { "id": "m-gs3-sec-2", "text": "02. North-East Insurgency" },
+        { "id": "m-gs3-sec-3", "text": "03. Threats from External State and Non-State Actors" },
+        { "id": "m-gs3-sec-4", "text": "04. Legislation (DPDP Act 2023)" },
+        { "id": "m-gs3-sec-5", "text": "05. Cyber Security" },
+        { "id": "m-gs3-sec-6", "text": "06. Drug Trafficking" },
+        { "id": "m-gs3-sec-7", "text": "07. Mob Violence" },
+        { "id": "m-gs3-sec-8", "text": "08. Money Laundering" },
+        { "id": "m-gs3-sec-9", "text": "09. Digital Media and Security Threats" },
+        { "id": "m-gs3-sec-10", "text": "10. Border Area Management" },
+        { "id": "m-gs3-sec-11", "text": "11. Maritime Security" },
+        { "id": "m-gs3-sec-12", "text": "12. Organised Crime and Terrorism" },
+        { "id": "m-gs3-sec-13", "text": "13. Legislation (UAPA, AFSPA)" },
+        { "id": "m-gs3-sec-14", "text": "14. Mandates of Security Forces" }
+      ]
+    },
+    "Science & Technology": {
+      "groupId": "m-gs3-sci",
+      "topics": [
+        { "id": "m-gs3-sci-1", "text": "01. S&T Developments & their applications in everyday life" },
+        { "id": "m-gs3-sci-2", "text": "02. Achievements of Indians in S&T; indigenization of technology" },
+        { "id": "m-gs3-sci-3", "text": "03. Awareness in IT, Space, Computers, Robotics, Nanotechnology, Biotechnology & IPR issues" }
+      ]
+    },
+    "Environment & Disaster Management": {
+      "groupId": "m-gs3-env",
+      "topics": [
+        { "id": "m-gs3-env-1", "text": "01. Conservation, environmental pollution & degradation, EIA" },
+        { "id": "m-gs3-env-2", "text": "02. Disaster and disaster management mechanisms" }
+      ]
+    }
+  },
+  "Mains GS4": {
+    "TOPIC 1 - ETHICS AND HUMAN INTERFACE": {
+      "groupId": "m-gs4-t1",
+      "topics": [
+        { "id": "g4-1-1", "text": "01. Applied Ethics (Environment, Technology, AI, Social Media)" },
+        { "id": "g4-1-2", "text": "02. Consequences, Normative Ethics (Deontology vs Teleology)" },
+        { "id": "g4-1-3", "text": "03. Determinants and Essence of Ethics" },
+        { "id": "g4-1-4", "text": "04. Ethics in Private and Public Sphere" },
+        { "id": "g4-1-5", "text": "05. Term-Based Questions (Integrity, Conscience, Constitutional Morality)" }
+      ]
+    },
+    "TOPIC 2 - HUMAN VALUES": {
+      "groupId": "m-gs4-t2",
+      "topics": [
+        { "id": "g4-2-1", "text": "06. Crisis of Ethical Values, Role of Educational Institutions" },
+        { "id": "g4-2-2", "text": "07. Teachings of Great Leaders (Mahavir, Buddha, Gandhi, Guru Nanak)" },
+        { "id": "g4-2-3", "text": "08. Value-Based Questions" }
+      ]
+    },
+    "TOPIC 3 - ATTITUDE": {
+      "groupId": "m-gs4-t3",
+      "topics": [
+        { "id": "g4-3-1", "text": "09. Attitude for Civil Servants (Bureaucratic vs Democratic, Positive Attitude)" },
+        { "id": "g4-3-2", "text": "10. Attitude for Individuals, Moral & Political Attitude, Organisational Attitude" },
+        { "id": "g4-3-3", "text": "11. Social Influence and Persuasion" }
+      ]
+    },
+    "TOPIC 4 - EMOTIONAL INTELLIGENCE": {
+      "groupId": "m-gs4-t4",
+      "topics": [
+        { "id": "g4-4-1", "text": "12. EI in Administration, EI vs IQ, EI and Crisis of Conscience" }
+      ]
+    },
+    "TOPIC 5 - MORAL THINKERS AND PHILOSOPHERS": {
+      "groupId": "m-gs4-t5",
+      "topics": [
+        { "id": "g4-5-1", "text": "13. Thinkers (Kalam, Lincoln, Aristotle, Dalai Lama, Kant, Nehru, Rawls, Kautilya, Gandhi, Socrates, Vivekananda, Tirukkural, William James, Sardar Patel, Potter Stewart)" }
+      ]
+    },
+    "TOPIC 6 - FOUNDATIONAL VALUES FOR CIVIL SERVICE": {
+      "groupId": "m-gs4-t6",
+      "topics": [
+        { "id": "g4-6-1", "text": "14. Empathy and Compassion" },
+        { "id": "g4-6-2", "text": "15. Foundational Values (Integrity, Impartiality, Non-partisanship, Trustworthiness)" }
+      ]
+    },
+    "TOPIC 7 - PUBLIC SERVICE VALUES AND ETHICS IN ADMINISTRATION": {
+      "groupId": "m-gs4-t7",
+      "topics": [
+        { "id": "g4-7-1", "text": "16. Accountability and Ethical Governance (Good governance, Social capital, Social audit)" },
+        { "id": "g4-7-2", "text": "17. Public/Civil Service Values (Duty, Public interest, Bureaucratic morality)" },
+        { "id": "g4-7-3", "text": "18. Corporate Governance and CSR" },
+        { "id": "g4-7-4", "text": "19. Conflict of Interest" },
+        { "id": "g4-7-5", "text": "20. Ethical Dilemmas in Public Administration" },
+        { "id": "g4-7-6", "text": "21. Ethical Issues in International Relations" },
+        { "id": "g4-7-7", "text": "22. Laws, Rules, Regulations and Conscience as Ethical Guidance" }
+      ]
+    },
+    "TOPIC 8 - PROBITY IN GOVERNANCE": {
+      "groupId": "m-gs4-t8",
+      "topics": [
+        { "id": "g4-8-1", "text": "23. Corruption, Citizen's Charter, Codes of Ethics vs Conduct, RTI, Probity, Public Funds, Service Delivery, Whistleblowers" }
+      ]
+    }
+  },
+  "Optional Paper 1": {
+    "1. Sociology - The Discipline": {
+      "groupId": "opt1-1",
+      "topics": [
+        { "id": "opt1-1-a", "text": "Modernity and social changes in Europe and emergence of Sociology" },
+        { "id": "opt1-1-b", "text": "Scope of the subject and comparison with other social sciences" },
+        { "id": "opt1-1-c", "text": "Sociology and common Sense" }
+      ]
+    },
+    "2. Sociology as Science": {
+      "groupId": "opt1-2",
+      "topics": [
+        { "id": "opt1-2-a", "text": "Science, scientific method and critique" },
+        { "id": "opt1-2-b", "text": "Major theoretical strands of research methodology" },
+        { "id": "opt1-2-c", "text": "Positivism and its critique" },
+        { "id": "opt1-2-d", "text": "Fact value and objectivity" },
+        { "id": "opt1-2-e", "text": "Non positivist methodologies" }
+      ]
+    },
+    "3. Research Methods and Analysis": {
+      "groupId": "opt1-3",
+      "topics": [
+        { "id": "opt1-3-a", "text": "Qualitative and quantitative methods" },
+        { "id": "opt1-3-b", "text": "Techniques of data collection" },
+        { "id": "opt1-3-c", "text": "Variables, sampling, hypothesis, reliability and validity" }
+      ]
+    },
+    "4. Sociological Thinkers": {
+      "groupId": "opt1-4",
+      "topics": [
+        { "id": "opt1-4-a", "text": "Karl Marx - Historical materialism, mode of production, alienation, class struggle" },
+        { "id": "opt1-4-b", "text": "Emile Durkheim - Division of labour, social fact, suicide, religion, and Society" },
+        { "id": "opt1-4-c", "text": "Max Weber- Social action, Ideal types, authority, bureaucracy, protestant ethic" },
+        { "id": "opt1-4-d", "text": "Talcott Parsons - Social system, pattern variables" },
+        { "id": "opt1-4-e", "text": "Robert K. Merton- Latent and manifest functions, conformity and deviance, reference groups" },
+        { "id": "opt1-4-f", "text": "Mead- Self and identity" }
+      ]
+    },
+    "5. Stratification and Mobility": {
+      "groupId": "opt1-5",
+      "topics": [
+        { "id": "opt1-5-a", "text": "Concepts - equality, inequality, hierarchy, exclusion, poverty and deprivation" },
+        { "id": "opt1-5-b", "text": "Theories of Social stratification - Structural functionalist, Marxist, Weberian theory" },
+        { "id": "opt1-5-c", "text": "Dimensions - Social stratification of class, status groups, gender, ethnicity and race" },
+        { "id": "opt1-5-d", "text": "Social mobility- open and closed systems, types, sources and causes of mobility" }
+      ]
+    },
+    "6. Works and Economic life": {
+      "groupId": "opt1-6",
+      "topics": [
+        { "id": "opt1-6-a", "text": "Social organization of work in different types of Society (Slave, feudal, industrial)" },
+        { "id": "opt1-6-b", "text": "Formal and informal organization of work" },
+        { "id": "opt1-6-c", "text": "Labour and Society" }
+      ]
+    },
+    "7. Politics and Society": {
+      "groupId": "opt1-7",
+      "topics": [
+        { "id": "opt1-7-a", "text": "Sociological theories of Power" },
+        { "id": "opt1-7-b", "text": "Power elite, bureaucracy, pressure groups and political parties" },
+        { "id": "opt1-7-c", "text": "Nation, state, citizenship, democracy, civil society, ideology" },
+        { "id": "opt1-7-d", "text": "Protest, agitation, social movements, collective action, revolution" }
+      ]
+    },
+    "8. Religion and Society": {
+      "groupId": "opt1-8",
+      "topics": [
+        { "id": "opt1-8-a", "text": "Sociological theories of religion" },
+        { "id": "opt1-8-b", "text": "Types of religion practices: animism, monism, pluralism, sects, cults" },
+        { "id": "opt1-8-c", "text": "Religion in modern society: science, secularization, religious revivalism, fundamentalism" }
+      ]
+    },
+    "9. System of Kinship": {
+      "groupId": "opt1-9",
+      "topics": [
+        { "id": "opt1-9-a", "text": "Family, household, marriage" },
+        { "id": "opt1-9-b", "text": "Types and forms of family" },
+        { "id": "opt1-9-c", "text": "Lineage and descent" },
+        { "id": "opt1-9-d", "text": "Patriarchy and sexual division of labour" },
+        { "id": "opt1-9-e", "text": "Contemporary trends" }
+      ]
+    },
+    "10. Social Change in Modern Society": {
+      "groupId": "opt1-10",
+      "topics": [
+        { "id": "opt1-10-a", "text": "Sociological theories of social change" },
+        { "id": "opt1-10-b", "text": "Development and dependency" },
+        { "id": "opt1-10-c", "text": "Agents of social change" },
+        { "id": "opt1-10-d", "text": "Education and social change" },
+        { "id": "opt1-10-e", "text": "Science, technology and social change" }
+      ]
+    }
+  },
+  "Optional Paper 2": {
+    "A(i). Perspectives on the Study of Indian Society": {
+      "groupId": "opt2-1",
+      "topics": [
+        { "id": "opt2-1-a", "text": "Indology (G.S. Ghurye)" },
+        { "id": "opt2-1-b", "text": "Structural functionalism (M. N. Srinivas)" },
+        { "id": "opt2-1-c", "text": "Marxist sociology (A. R. Desai)" }
+      ]
+    },
+    "A(ii). Impact of colonial rule on Indian society": {
+      "groupId": "opt2-2",
+      "topics": [
+        { "id": "opt2-2-a", "text": "Social background of Indian nationalism" },
+        { "id": "opt2-2-b", "text": "Modernization of Indian tradition" },
+        { "id": "opt2-2-c", "text": "Protests and movements during the colonial period" }
+      ]
+    },
+    "B(i). Rural and Agrarian Social Structure": {
+      "groupId": "opt2-3",
+      "topics": [
+        { "id": "opt2-3-a", "text": "The idea of Indian village and village studies" },
+        { "id": "opt2-3-b", "text": "Agrarian social structure - evolution of land system, land reforms" }
+      ]
+    },
+    "B(ii). Caste System": {
+      "groupId": "opt2-4",
+      "topics": [
+        { "id": "opt2-4-a", "text": "Perspectives: G. S. Ghurye, M. N. Srinivas, Louis Dumont, Andre Beteille" },
+        { "id": "opt2-4-b", "text": "Features of caste system" },
+        { "id": "opt2-4-c", "text": "Untouchability-forms and perspectives" }
+      ]
+    },
+    "B(iii). Tribal Communities in India": {
+      "groupId": "opt2-5",
+      "topics": [
+        { "id": "opt2-5-a", "text": "Definitional problems" },
+        { "id": "opt2-5-b", "text": "Geographical spread" },
+        { "id": "opt2-5-c", "text": "Colonial policies and tribes" },
+        { "id": "opt2-5-d", "text": "Issues of integration and autonomy" }
+      ]
+    },
+    "B(iv). Social Classes in India": {
+      "groupId": "opt2-6",
+      "topics": [
+        { "id": "opt2-6-a", "text": "Agrarian class structure" },
+        { "id": "opt2-6-b", "text": "Industrial class structure" },
+        { "id": "opt2-6-c", "text": "Middle classes in India" }
+      ]
+    },
+    "B(v). Systems of Kinship in India": {
+      "groupId": "opt2-7",
+      "topics": [
+        { "id": "opt2-7-a", "text": "Lineage and descent in India" },
+        { "id": "opt2-7-b", "text": "Types of kinship systems" },
+        { "id": "opt2-7-c", "text": "Family and marriage in India" },
+        { "id": "opt2-7-d", "text": "Household dimensions of the family" },
+        { "id": "opt2-7-e", "text": "Patriarchy, entitlements and sexual division of labour" }
+      ]
+    },
+    "B(vi). Religion and Society": {
+      "groupId": "opt2-8",
+      "topics": [
+        { "id": "opt2-8-a", "text": "Religious communities in India" },
+        { "id": "opt2-8-b", "text": "Problems of religious minorities" }
+      ]
+    },
+    "C(i). Visions of Social Change in India": {
+      "groupId": "opt2-9",
+      "topics": [
+        { "id": "opt2-9-a", "text": "Idea of development planning and mixed economy" },
+        { "id": "opt2-9-b", "text": "Constitution, law and social change" },
+        { "id": "opt2-9-c", "text": "Education and social change" }
+      ]
+    },
+    "C(ii). Rural and Agrarian Transformation": {
+      "groupId": "opt2-10",
+      "topics": [
+        { "id": "opt2-10-a", "text": "Programmes of rural development, CDP, cooperatives, poverty alleviation" },
+        { "id": "opt2-10-b", "text": "Green revolution and social change" },
+        { "id": "opt2-10-c", "text": "Changing modes of production in Indian agriculture" },
+        { "id": "opt2-10-d", "text": "Problems of rural labour, bondage, migration" }
+      ]
+    },
+    "C(iii). Industrialization and Urbanisation": {
+      "groupId": "opt2-11",
+      "topics": [
+        { "id": "opt2-11-a", "text": "Evolution of modern industry in India" },
+        { "id": "opt2-11-b", "text": "Growth of urban settlements in India" },
+        { "id": "opt2-11-c", "text": "Working class: structure, growth, class mobilization" },
+        { "id": "opt2-11-d", "text": "Informal sector, child labour" },
+        { "id": "opt2-11-e", "text": "Slums and deprivation in urban areas" }
+      ]
+    },
+    "C(iv). Politics and Society": {
+      "groupId": "opt2-12",
+      "topics": [
+        { "id": "opt2-12-a", "text": "Nation, democracy and citizenship" },
+        { "id": "opt2-12-b", "text": "Political parties, pressure groups, social and political elite" },
+        { "id": "opt2-12-c", "text": "Regionalism and decentralization of power" },
+        { "id": "opt2-12-d", "text": "Secularization" }
+      ]
+    },
+    "C(v). Social Movements in Modern India": {
+      "groupId": "opt2-13",
+      "topics": [
+        { "id": "opt2-13-a", "text": "Peasants and farmers movements" },
+        { "id": "opt2-13-b", "text": "Women's movement" },
+        { "id": "opt2-13-c", "text": "Backward classes & Dalit movements" },
+        { "id": "opt2-13-d", "text": "Environmental movements" },
+        { "id": "opt2-13-e", "text": "Ethnicity and Identity movements" }
+      ]
+    },
+    "C(vi). Population Dynamics": {
+      "groupId": "opt2-14",
+      "topics": [
+        { "id": "opt2-14-a", "text": "Population size, growth, composition and distribution" },
+        { "id": "opt2-14-b", "text": "Components of population growth: birth, death, migration" },
+        { "id": "opt2-14-c", "text": "Population Policy and family planning" },
+        { "id": "opt2-14-d", "text": "Emerging issues: ageing, sex ratios, mortality, reproductive health" }
+      ]
+    },
+    "C(vii). Challenges of Social Transformation": {
+      "groupId": "opt2-15",
+      "topics": [
+        { "id": "opt2-15-a", "text": "Crisis of development: displacement, environmental problems, sustainability" },
+        { "id": "opt2-15-b", "text": "Poverty, deprivation and inequalities" },
+        { "id": "opt2-15-c", "text": "Violence against women" },
+        { "id": "opt2-15-d", "text": "Caste conflicts" },
+        { "id": "opt2-15-e", "text": "Ethnic conflicts, communalism, religious revivalism" },
+        { "id": "opt2-15-f", "text": "Illiteracy and disparities in education" }
+      ]
+    }
+  },
+  "Current Affairs": {
+    "History": {
+      "groupId": "ca-hist",
+      "topics": [
+        { "id": "ca-hist-1", "text": "May 2026" }, { "id": "ca-hist-2", "text": "June 2026" }, { "id": "ca-hist-3", "text": "July 2026" }, { "id": "ca-hist-4", "text": "August 2026" }, { "id": "ca-hist-5", "text": "September 2026" }, { "id": "ca-hist-6", "text": "October 2026" }, { "id": "ca-hist-7", "text": "November 2026" }, { "id": "ca-hist-8", "text": "December 2026" }, { "id": "ca-hist-9", "text": "January 2027" }, { "id": "ca-hist-10", "text": "February 2027" }, { "id": "ca-hist-11", "text": "March 2027" }, { "id": "ca-hist-12", "text": "April 2027" }, { "id": "ca-hist-13", "text": "May 2027" }, { "id": "ca-hist-14", "text": "June 2027" }, { "id": "ca-hist-15", "text": "July 2027" }
+      ]
+    },
+    "Society": {
+      "groupId": "ca-soc",
+      "topics": [
+        { "id": "ca-soc-1", "text": "May 2026" }, { "id": "ca-soc-2", "text": "June 2026" }, { "id": "ca-soc-3", "text": "July 2026" }, { "id": "ca-soc-4", "text": "August 2026" }, { "id": "ca-soc-5", "text": "September 2026" }, { "id": "ca-soc-6", "text": "October 2026" }, { "id": "ca-soc-7", "text": "November 2026" }, { "id": "ca-soc-8", "text": "December 2026" }, { "id": "ca-soc-9", "text": "January 2027" }, { "id": "ca-soc-10", "text": "February 2027" }, { "id": "ca-soc-11", "text": "March 2027" }, { "id": "ca-soc-12", "text": "April 2027" }, { "id": "ca-soc-13", "text": "May 2027" }, { "id": "ca-soc-14", "text": "June 2027" }, { "id": "ca-soc-15", "text": "July 2027" }
+      ]
+    },
+    "Geography": {
+      "groupId": "ca-geo",
+      "topics": [
+        { "id": "ca-geo-1", "text": "May 2026" }, { "id": "ca-geo-2", "text": "June 2026" }, { "id": "ca-geo-3", "text": "July 2026" }, { "id": "ca-geo-4", "text": "August 2026" }, { "id": "ca-geo-5", "text": "September 2026" }, { "id": "ca-geo-6", "text": "October 2026" }, { "id": "ca-geo-7", "text": "November 2026" }, { "id": "ca-geo-8", "text": "December 2026" }, { "id": "ca-geo-9", "text": "January 2027" }, { "id": "ca-geo-10", "text": "February 2027" }, { "id": "ca-geo-11", "text": "March 2027" }, { "id": "ca-geo-12", "text": "April 2027" }, { "id": "ca-geo-13", "text": "May 2027" }, { "id": "ca-geo-14", "text": "June 2027" }, { "id": "ca-geo-15", "text": "July 2027" }
+      ]
+    },
+    "Polity": {
+      "groupId": "ca-pol",
+      "topics": [
+        { "id": "ca-pol-1", "text": "May 2026" }, { "id": "ca-pol-2", "text": "June 2026" }, { "id": "ca-pol-3", "text": "July 2026" }, { "id": "ca-pol-4", "text": "August 2026" }, { "id": "ca-pol-5", "text": "September 2026" }, { "id": "ca-pol-6", "text": "October 2026" }, { "id": "ca-pol-7", "text": "November 2026" }, { "id": "ca-pol-8", "text": "December 2026" }, { "id": "ca-pol-9", "text": "January 2027" }, { "id": "ca-pol-10", "text": "February 2027" }, { "id": "ca-pol-11", "text": "March 2027" }, { "id": "ca-pol-12", "text": "April 2027" }, { "id": "ca-pol-13", "text": "May 2027" }, { "id": "ca-pol-14", "text": "June 2027" }, { "id": "ca-pol-15", "text": "July 2027" }
+      ]
+    },
+    "Governance": {
+      "groupId": "ca-gov",
+      "topics": [
+        { "id": "ca-gov-1", "text": "May 2026" }, { "id": "ca-gov-2", "text": "June 2026" }, { "id": "ca-gov-3", "text": "July 2026" }, { "id": "ca-gov-4", "text": "August 2026" }, { "id": "ca-gov-5", "text": "September 2026" }, { "id": "ca-gov-6", "text": "October 2026" }, { "id": "ca-gov-7", "text": "November 2026" }, { "id": "ca-gov-8", "text": "December 2026" }, { "id": "ca-gov-9", "text": "January 2027" }, { "id": "ca-gov-10", "text": "February 2027" }, { "id": "ca-gov-11", "text": "March 2027" }, { "id": "ca-gov-12", "text": "April 2027" }, { "id": "ca-gov-13", "text": "May 2027" }, { "id": "ca-gov-14", "text": "June 2027" }, { "id": "ca-gov-15", "text": "July 2027" }
+      ]
+    },
+    "International Relations": {
+      "groupId": "ca-ir",
+      "topics": [
+        { "id": "ca-ir-1", "text": "May 2026" }, { "id": "ca-ir-2", "text": "June 2026" }, { "id": "ca-ir-3", "text": "July 2026" }, { "id": "ca-ir-4", "text": "August 2026" }, { "id": "ca-ir-5", "text": "September 2026" }, { "id": "ca-ir-6", "text": "October 2026" }, { "id": "ca-ir-7", "text": "November 2026" }, { "id": "ca-ir-8", "text": "December 2026" }, { "id": "ca-ir-9", "text": "January 2027" }, { "id": "ca-ir-10", "text": "February 2027" }, { "id": "ca-ir-11", "text": "March 2027" }, { "id": "ca-ir-12", "text": "April 2027" }, { "id": "ca-ir-13", "text": "May 2027" }, { "id": "ca-ir-14", "text": "June 2027" }, { "id": "ca-ir-15", "text": "July 2027" }
+      ]
+    },
+    "Economics": {
+      "groupId": "ca-eco",
+      "topics": [
+        { "id": "ca-eco-1", "text": "May 2026" }, { "id": "ca-eco-2", "text": "June 2026" }, { "id": "ca-eco-3", "text": "July 2026" }, { "id": "ca-eco-4", "text": "August 2026" }, { "id": "ca-eco-5", "text": "September 2026" }, { "id": "ca-eco-6", "text": "October 2026" }, { "id": "ca-eco-7", "text": "November 2026" }, { "id": "ca-eco-8", "text": "December 2026" }, { "id": "ca-eco-9", "text": "January 2027" }, { "id": "ca-eco-10", "text": "February 2027" }, { "id": "ca-eco-11", "text": "March 2027" }, { "id": "ca-eco-12", "text": "April 2027" }, { "id": "ca-eco-13", "text": "May 2027" }, { "id": "ca-eco-14", "text": "June 2027" }, { "id": "ca-eco-15", "text": "July 2027" }
+      ]
+    },
+    "Environment": {
+      "groupId": "ca-env",
+      "topics": [
+        { "id": "ca-env-1", "text": "May 2026" }, { "id": "ca-env-2", "text": "June 2026" }, { "id": "ca-env-3", "text": "July 2026" }, { "id": "ca-env-4", "text": "August 2026" }, { "id": "ca-env-5", "text": "September 2026" }, { "id": "ca-env-6", "text": "October 2026" }, { "id": "ca-env-7", "text": "November 2026" }, { "id": "ca-env-8", "text": "December 2026" }, { "id": "ca-env-9", "text": "January 2027" }, { "id": "ca-env-10", "text": "February 2027" }, { "id": "ca-env-11", "text": "March 2027" }, { "id": "ca-env-12", "text": "April 2027" }, { "id": "ca-env-13", "text": "May 2027" }, { "id": "ca-env-14", "text": "June 2027" }, { "id": "ca-env-15", "text": "July 2027" }
+      ]
+    },
+    "Science & Technology": {
+      "groupId": "ca-sci",
+      "topics": [
+        { "id": "ca-sci-1", "text": "May 2026" }, { "id": "ca-sci-2", "text": "June 2026" }, { "id": "ca-sci-3", "text": "July 2026" }, { "id": "ca-sci-4", "text": "August 2026" }, { "id": "ca-sci-5", "text": "September 2026" }, { "id": "ca-sci-6", "text": "October 2026" }, { "id": "ca-sci-7", "text": "November 2026" }, { "id": "ca-sci-8", "text": "December 2026" }, { "id": "ca-sci-9", "text": "January 2027" }, { "id": "ca-sci-10", "text": "February 2027" }, { "id": "ca-sci-11", "text": "March 2027" }, { "id": "ca-sci-12", "text": "April 2027" }, { "id": "ca-sci-13", "text": "May 2027" }, { "id": "ca-sci-14", "text": "June 2027" }, { "id": "ca-sci-15", "text": "July 2027" }
+      ]
+    },
+    "Internal Security": {
+      "groupId": "ca-sec",
+      "topics": [
+        { "id": "ca-sec-1", "text": "May 2026" }, { "id": "ca-sec-2", "text": "June 2026" }, { "id": "ca-sec-3", "text": "July 2026" }, { "id": "ca-sec-4", "text": "August 2026" }, { "id": "ca-sec-5", "text": "September 2026" }, { "id": "ca-sec-6", "text": "October 2026" }, { "id": "ca-sec-7", "text": "November 2026" }, { "id": "ca-sec-8", "text": "December 2026" }, { "id": "ca-sec-9", "text": "January 2027" }, { "id": "ca-sec-10", "text": "February 2027" }, { "id": "ca-sec-11", "text": "March 2027" }, { "id": "ca-sec-12", "text": "April 2027" }, { "id": "ca-sec-13", "text": "May 2027" }, { "id": "ca-sec-14", "text": "June 2027" }, { "id": "ca-sec-15", "text": "July 2027" }
+      ]
+    },
+    "Mapping": {
+      "groupId": "ca-map",
+      "topics": [
+        { "id": "ca-map-1", "text": "May 2026" }, { "id": "ca-map-2", "text": "June 2026" }, { "id": "ca-map-3", "text": "July 2026" }, { "id": "ca-map-4", "text": "August 2026" }, { "id": "ca-map-5", "text": "September 2026" }, { "id": "ca-map-6", "text": "October 2026" }, { "id": "ca-map-7", "text": "November 2026" }, { "id": "ca-map-8", "text": "December 2026" }, { "id": "ca-map-9", "text": "January 2027" }, { "id": "ca-map-10", "text": "February 2027" }, { "id": "ca-map-11", "text": "March 2027" }, { "id": "ca-map-12", "text": "April 2027" }, { "id": "ca-map-13", "text": "May 2027" }, { "id": "ca-map-14", "text": "June 2027" }, { "id": "ca-map-15", "text": "July 2027" }
+      ]
+    }
+  }
+}

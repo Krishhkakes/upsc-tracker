@@ -1,0 +1,652 @@
+[
+  {
+    "question": "With reference to the privileges of the Houses of Parliament, consider the following statements:\n1. A House can prohibit others from publishing its reports, debates and proceedings, but the press can publish true reports of its proceedings.\n2. The courts are prohibited from inquiring into the proceedings of a House or its committees.\n3. Within the precincts of the House, a member cannot be arrested without the permission of the presiding officer, but an outsider can be.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct",
+      "B) There are two correct statements, that include statement 2",
+      "C) There is only one correct statement",
+      "D) There is no correct statement"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: Each House of Parliament has the right to publish its reports, debates and proceedings and to prohibit others from publishing them. The 44th Constitutional Amendment Act, 1978 restored the freedom of the press to publish true reports of parliamentary proceedings without the prior permission of the House, but this does not apply to a secret sitting.\nStatement 2 is correct: The courts are prohibited from inquiring into the proceedings of a House or its committees. The validity of the proceedings cannot be questioned on the ground of an irregularity of procedure (Article 122).\nStatement 3 is incorrect: No person, whether a member or an outsider, can be arrested, and no legal process, civil or criminal, can be served within the precincts of the House without the permission of the presiding officer.",
+    "prelims_bytes": "About Parliamentary Privileges:\n• Freedom from arrest protects a member only in civil cases, during a session and 40 days before and after it, and not in criminal cases or preventive detention.\n• A House can punish members as well as outsiders for breach of privilege or contempt; it can also exclude strangers and hold secret sittings.\n• Privileges extend to persons entitled to speak in a House, such as the Attorney General and Union Ministers, but not to the President."
+  },
+  {
+    "question": "Under which doctrine does a court overrule an earlier ruling only for the future, leaving transactions already completed undisturbed?",
+    "options": [
+      "A) Doctrine of prospective overruling",
+      "B) Doctrine of eclipse",
+      "C) Doctrine of severability",
+      "D) Doctrine of harmonious construction"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Option (a) is correct: Under the doctrine of prospective overruling, the court declares a new rule of law that operates only for the future, so that settled past transactions are not reopened. The Supreme Court first applied it in Golaknath v. State of Punjab (1967), where it held that Parliament could not amend Fundamental Rights but left the earlier amendments intact. It is one of the doctrines the Court uses as the final interpreter of the Constitution.\nOptions (b), (c) and (d) are incorrect: Eclipse makes inconsistent pre-Constitution laws dormant, severability strikes out only the invalid part of a law, and harmonious construction reconciles conflicting provisions; none limits a ruling to the future.",
+    "prelims_bytes": "About Doctrines of Interpretation:\n• The doctrine of precedent makes earlier rulings binding on courts below.\n• The doctrine of implied powers lets a body do what is necessary to exercise an express power.\n• The doctrine of occupied field applies where a Union law already covers a Concurrent List subject."
+  },
+  {
+    "question": "Consider the following powers:\n1. Authorising Parliament to make a law on a subject in the State List\n2. Authorising Parliament to create a new All-India Service\n3. Initiating a resolution for the removal of the Vice-President\n4. Approving a proclamation of emergency on its own when the Lok Sabha stands dissolved\nHow many of the above are special powers of the Rajya Sabha?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Point 1 is correct: Under Article 249, the Rajya Sabha can by a resolution authorise Parliament to make a law on a State List subject in the national interest. The Lok Sabha has no such role.\nPoint 2 is correct: Under Article 312, the Rajya Sabha can authorise Parliament to create new All-India Services common to the Centre and the States.\nPoint 3 is correct: A resolution for the removal of the Vice-President can be introduced only in the Rajya Sabha under Article 67, though it must later be agreed to by the Lok Sabha.\nPoint 4 is correct: If a proclamation of National Emergency, President's Rule or Financial Emergency is issued when the Lok Sabha is dissolved, or it is dissolved during the period allowed for approval, the proclamation stays in force if the Rajya Sabha alone approves it, until the new Lok Sabha meets.",
+    "prelims_bytes": "About the Special Powers of the Rajya Sabha:\n• Four special powers reflect its role as the Council of States in the federal scheme.\n• Its position is stronger than the British House of Lords but weaker than the American Senate.\n• Rajya Sabha cannot remove the Council of Ministers, which is responsible only to the Lok Sabha."
+  },
+  {
+    "question": "Ranbir and Yash were debating the appellate jurisdiction of the Supreme Court. Ranbir argued that in a civil case, an appeal lies to the Supreme Court if the High Court certifies that the case involves a substantial question of law of general importance that needs to be decided by the Supreme Court, and that the old requirement of a minimum amount in dispute no longer applies. Yash argued that a litigant who fails to get such a certificate can still claim special leave to appeal from the Supreme Court as a matter of right.\nBased on the above, select the correct conclusion from the options given below:",
+    "options": [
+      "A) Ranbir is correct, including his view on the amount in dispute",
+      "B) The view of Yash on special leave to appeal is correct",
+      "C) The views of both Ranbir and Yash are correct",
+      "D) The view of only Yash is correct"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Option (a) is correct: Under Article 133, an appeal lies to the Supreme Court in a civil case if the High Court certifies that it involves a substantial question of law of general importance that needs to be decided by the Supreme Court. Originally only cases involving at least Rs 20,000 could be appealed, but this monetary limit was removed by the 30th Constitutional Amendment Act, 1972. Ranbir is therefore right on both points.\nOptions (b), (c) and (d) are incorrect: Special leave to appeal under Article 136 is a discretionary power of the Court and cannot be claimed as a right. It can be granted against any judgement, final or interlocutory, of any court or tribunal except a military one, so the view of Yash is wrong.",
+    "prelims_bytes": "About Appellate Jurisdiction:\n• In a constitutional case, an appeal lies if the High Court certifies that the case involves a substantial question of law as to the interpretation of the Constitution (Article 132).\n• In criminal cases, an appeal lies as of right where the High Court reverses an acquittal and sentences the accused to death.\n• Special leave covers matters such as income-tax, labour and revenue as well as civil and criminal cases."
+  },
+  {
+    "question": "Consider the following facts:\nI. Public Accounts Committee examines the appropriation accounts and the audit reports of the Comptroller and Auditor General, which relate to expenditure already incurred.\nII. Departmentally Related Standing Committees consider the demands for grants of ministries before they are discussed and voted in the Lok Sabha.\nIII. Estimates Committee examines the budget estimates only after they have been voted by Parliament.\nWhich of the following inferences can be drawn from the above facts?\n1. Of the three committees, only the Departmentally Related Standing Committees examine a demand before Parliament authorises the expenditure.\n2. The Lok Sabha cannot vote on a demand for grants until the Departmentally Related Standing Committee concerned has reported on it.\n3. The scrutiny of both the Public Accounts Committee and the Estimates Committee begins only after Parliament has voted the money.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 and 3 only",
+      "C) 1, 2 and 3",
+      "D) 1 and 3 only"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Fact II places the scrutiny of the Departmentally Related Standing Committees before the demands are voted, while Facts I and III place the work of the Public Accounts Committee and the Estimates Committee after Parliament has voted the money. Only the standing committees therefore see a demand before it is authorised.\nInference 2 cannot be drawn: Fact II says only when the committees consider the demands, not that their report is a precondition for the vote. In practice the House adjourns for a fixed period for the committees to report, but their reports are only persuasive and cannot suggest anything in the nature of cut motions.\nInference 3 can be drawn: The Public Accounts Committee examines accounts of money already spent (Fact I), and the Estimates Committee examines the estimates only after they have been voted (Fact III). Both therefore act after Parliament has voted the money, which is why their control is described as a post-mortem.",
+    "prelims_bytes": "About Financial Control through Committees:\n• The Public Accounts Committee has 22 members (15 Lok Sabha, 7 Rajya Sabha), and since 1967 its chairman has by convention come from the Opposition.\n• The CAG acts as the friend, philosopher and guide of the Public Accounts Committee.\n• The departmental standing committee system began in 1993 and was restructured in 2004."
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: Unlike in the USA, the Supreme Court of India can hear appeals from the High Courts on questions of State law.\nStatement II: India has an integrated judicial system, in which a single hierarchy of courts enforces both Central and State laws.\nStatement III: High Courts in India are under the administrative control of the Supreme Court.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement II and Statement III are correct and both of them explain Statement I",
+      "B) Both Statement II and Statement III are correct but only one of them explains Statement I",
+      "C) Only one of Statement II and Statement III is correct and that explains Statement I",
+      "D) Neither Statement II nor Statement III is correct"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement I is correct: The Supreme Court of India is the highest court of appeal for all cases, whether they arise under Central or State laws. In the USA, the federal Supreme Court mainly decides cases under federal law and the Constitution, and the highest State courts are final on questions of State law.\nStatement II is correct and explains Statement I: India has a single integrated judiciary, with the Supreme Court at the top, the High Courts below it and the subordinate courts below them; the same courts enforce Central and State laws. The USA has a double (separated) judicial system of federal and State courts. This is why the Indian Supreme Court can hear appeals on State law.\nStatement III is incorrect: The Supreme Court has appellate jurisdiction over the High Courts and its law binds them (Article 141), but the High Courts are not under its administrative control. Each High Court controls the subordinate courts in its State (Article 235), and its own administration rests with its Chief Justice.",
+    "prelims_bytes": "About Indian and American Supreme Courts Compared:\n• The Indian Supreme Court has advisory jurisdiction; the American Supreme Court does not.\n• The Indian Court protects rights according to procedure established by law, the American Court according to due process of law.\n• The jurisdiction of the Indian Court can be enlarged by Parliament, while the American Court's is limited to what its Constitution confers."
+  },
+  {
+    "question": "Consider the following statements about the Contingency Fund of India:\n1. It is held by the Secretary, Department of Economic Affairs, Ministry of Finance on behalf of the President.\n2. It was set up by an executive resolution, without any statutory backing.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The Contingency Fund of India is placed at the disposal of the President, who can make advances from it to meet unforeseen expenditure pending authorisation by Parliament. It is held on the President's behalf by the Secretary, Department of Economic Affairs, Ministry of Finance, and like the Public Account it is operated by executive action.\nStatement 2 is incorrect: Article 267 only authorised Parliament to establish the fund. Parliament did so through the Contingency Fund of India Act, 1950. Advances made from it are later authorised by Parliament and recouped from the Consolidated Fund of India.",
+    "prelims_bytes": "About the Funds of the Union:\n• All revenues, loans raised and loan repayments received by the Union form the Consolidated Fund of India under Article 266(1).\n• No money can be withdrawn from the Consolidated Fund except under an appropriation made by law.\n• Payments from the Public Account of India (Article 266(2)) need no parliamentary appropriation, as they are mostly banking transactions."
+  },
+  {
+    "question": "Consider the following information:\n1. Supreme Court | Article 141 | Law declared by it binds all courts in India, including itself\n2. High Court | Article 227 | Superintendence over all courts and tribunals in its territory, including military tribunals\n3. Lok Adalat | Legal Services Authorities Act, 1987 | Its award can be appealed before the District Court\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) None"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Row 1 is incorrectly matched: Under Article 141, the law declared by the Supreme Court is binding on all courts within the territory of India, but not on the Supreme Court itself. The Court can depart from its own earlier decisions.\nRow 2 is incorrectly matched: Under Article 227, every High Court has superintendence over all courts and tribunals in its territory, except those constituted under any law relating to the armed forces.\nRow 3 is incorrectly matched: A Lok Adalat works under the Legal Services Authorities Act, 1987, but its award is deemed to be a decree of a civil court, is final and binding on the parties, and no appeal lies against it to any court.",
+    "prelims_bytes": "About the Integrated Judiciary:\n• India has a single integrated judicial system that enforces both Central and State laws.\n• Below the High Courts are district courts and other subordinate courts under the High Court's control (Article 235).\n• Lok Adalats are an alternative dispute resolution mechanism, not regular courts."
+  },
+  {
+    "question": "Consider the following description of a motion in the Lok Sabha:\nThis motion seeks to express the disapproval of the House of specific policies or actions of the government. It can be moved against an individual Minister, a group of Ministers or the entire Council of Ministers, and it must state the grounds on which it is based. Even if the House adopts it, the Council of Ministers is not bound to resign.\nWhich one of the following motions is described above?",
+    "options": [
+      "A) No-confidence motion",
+      "B) Policy cut motion",
+      "C) Calling attention motion",
+      "D) Censure motion"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Option (d) is correct: A censure motion must state the reasons for its adoption, can be moved against an individual Minister, a group of Ministers or the whole Council of Ministers, and is moved to censure the government for specific policies and actions. If it is passed, the Council of Ministers need not resign, though it is a serious blow to the government.\nOptions (a), (b) and (c) are incorrect: A no-confidence motion need not state reasons, can be moved only against the entire Council of Ministers, and if it is passed the government must resign. A policy cut motion also expresses disapproval of a policy, but it is moved only on a demand for grants, seeking that the demand be reduced to Re 1. A calling attention motion only seeks a statement from a Minister on a matter of urgent public importance.",
+    "prelims_bytes": "About Censure and No-confidence Motions:\n• A no-confidence motion needs the support of 50 members to be admitted.\n• A no-confidence motion can be moved only in the Lok Sabha.\n• The Constitution does not mention a no-confidence motion; it flows from collective responsibility under Article 75."
+  },
+  {
+    "question": "With reference to the appointment of Union Ministers, consider the following statements:\n1. A person who is not a member of either House of Parliament can be appointed Prime Minister, but must become a member of either House within six months.\n2. Limit of 15 per cent of the total strength of the Lok Sabha on the size of the Council of Ministers was laid down by a Constitutional Amendment Act.\n3. A non-member appointed as a Minister who fails to get elected within six months cannot be reappointed as a Minister without being elected during the term of the same legislature.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The Constitution does not require the Prime Minister to be a member of Parliament at the time of appointment. A non-member can be appointed for six months, within which she/he must become a member of either House, failing which she/he ceases to be Prime Minister (Article 75(5)).\nStatement 2 is correct: The limit was laid down by an amendment to the Constitution: the 91st Constitutional Amendment Act, 2003 inserted Article 75(1A), under which the total number of Ministers, including the Prime Minister, cannot exceed 15 per cent of the total strength of the Lok Sabha.\nStatement 3 is correct: In S.R. Chaudhuri v. State of Punjab (2001), the Supreme Court held that a non-member who fails to get elected within six months cannot be reappointed as a Minister during the term of the same legislature without being elected, as repeated reappointment would defeat the constitutional scheme.",
+    "prelims_bytes": "About Appointment of Union Ministers:\n• Union Ministers are appointed by the President on the advice of the Prime Minister (Article 75(1)).\n• Indira Gandhi (1966) and Manmohan Singh (2004) were members of the Rajya Sabha when they became Prime Minister.\n• The ranks of Cabinet Ministers, Ministers of State and Deputy Ministers rest on convention, not on the Constitution."
+  },
+  {
+    "question": "Consider the following statements about a joint sitting of the two Houses of Parliament:\n1. Under Article 108, a joint sitting can be summoned to resolve a deadlock between the two Houses over a Money Bill or a Constitutional Amendment Bill.\n2. Under Article 118, a joint sitting is presided over by the Chairman of the Rajya Sabha in the absence of the Speaker of the Lok Sabha.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is incorrect: The joint sitting under Article 108 applies only to ordinary Bills and financial Bills. It does not apply to a Money Bill, where the Lok Sabha has overriding powers, or to a Constitutional Amendment Bill, which must be passed by each House separately by a special majority under Article 368.\nStatement 2 is incorrect: Under Article 118(4), the Speaker of the Lok Sabha presides over a joint sitting. In her/his absence, the Deputy Speaker presides, and if she/he too is absent, the Deputy Chairman of the Rajya Sabha. The Chairman of the Rajya Sabha does not preside, as she/he is not a member of either House.",
+    "prelims_bytes": "About Joint Sitting:\n• Joint sittings have been held only three times: in 1961 (Dowry Prohibition Bill), 1978 (Banking Service Commission (Repeal) Bill) and 2002 (Prevention of Terrorism Bill).\n• President can summon a joint sitting if the other House rejects a Bill, the Houses disagree on amendments, or more than six months pass without the Bill being passed. It is governed by the Rules of Procedure of the Lok Sabha.\n• Quorum is one-tenth of the total membership of the two Houses, and the Bill is passed by a majority of the members present and voting. A Bill does not lapse if the Lok Sabha is dissolved after the President has notified a joint sitting."
+  },
+  {
+    "question": "Consider the following facts:\nI. Right to move the Supreme Court under Article 32 is itself a Fundamental Right, so the availability of another remedy is no bar to relief under it.\nII. Article 32 cannot be invoked simply to determine the constitutionality of a law or an executive order unless it directly infringes a Fundamental Right.\nWhich of the following inferences can be drawn from the above facts?\n1. A petition challenging a tax law only on the ground of lack of legislative competence, without any Fundamental Right being affected, cannot be brought under Article 32.\n2. The Supreme Court cannot ask a petitioner to approach the High Court first, even where relief under Article 226 is equally available.\n3. Parliament can empower the Supreme Court to issue writs for purposes other than the enforcement of Fundamental Rights only by amending the Constitution.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Fact II requires a direct infringement of a Fundamental Right before Article 32 can be used. A challenge resting only on legislative competence, with no right affected, falls outside it and must go through another route, such as Article 226 or a suit.\nInference 2 cannot be drawn: Fact I makes an alternative remedy no bar to relief, but it does not take away the Court's discretion over how it deals with a petition. In practice the Supreme Court has often asked petitioners to approach the High Court first under Article 226, as a rule of convenience rather than a bar on its power.\nInference 3 cannot be drawn: Neither fact deals with Parliament's power over the Court's writ jurisdiction. In fact, Article 139 lets Parliament, by an ordinary law, confer on the Supreme Court the power to issue writs for purposes other than the enforcement of Fundamental Rights, so no constitutional amendment is needed.",
+    "prelims_bytes": "About Article 32:\n• The writ jurisdiction of both the Supreme Court and the High Courts is part of the basic structure (L. Chandra Kumar, 1997).\n• Parliament can empower any other court to issue writs under Article 32(3), though it has not done so.\n• The right under Article 32 may be suspended during a National Emergency under Article 359."
+  },
+  {
+    "question": "The Chairman of the Rajya Sabha is the ex-officio President of which one of the following Parliamentary Forums?",
+    "options": [
+      "A) Parliamentary Forum on Water Conservation and Management",
+      "B) Parliamentary Forum on Children",
+      "C) Parliamentary Forum on Disaster Management",
+      "D) Parliamentary Forum on Population and Public Health"
+    ],
+    "answer": "D",
+    "level": "Easy",
+    "explanation": "Option (d) is correct: The Speaker of the Lok Sabha is the ex officio President of all the Parliamentary Forums except the Parliamentary Forum on Population and Public Health. In that forum, the Chairman of the Rajya Sabha is the ex officio President and the Speaker is the ex officio Co-President. The forums give members a platform to interact with Ministers, experts and officials on critical issues without encroaching on the work of the standing committees.\nOptions (a), (b) and (c) are incorrect: The Speaker is the President of the forums on water conservation, children and disaster management.",
+    "prelims_bytes": "About Parliamentary Forums:\n• The first forum, on Water Conservation and Management, was constituted in 2005.\n• Each forum has not more than 31 members (21 Lok Sabha, 10 Rajya Sabha), besides its office-bearers.\n• The Secretary-General of the Lok Sabha is the Secretary to the forums."
+  },
+  {
+    "question": "Consider the following statements about a Union Minister who is a member of the Rajya Sabha:\n1. She/He can speak and take part in the proceedings of the Lok Sabha.\n2. She/He can vote in the Lok Sabha on a Bill which was introduced in the Rajya Sabha first.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": "Easy",
+    "explanation": "Statement 1 is correct: Under Article 88, every Union Minister has the right to speak and take part in the proceedings of either House, a joint sitting and any parliamentary committee of which she/he is named a member.\nStatement 2 is incorrect: Article 88 does not give the right to vote in a House of which the Minister is not a member. A Rajya Sabha Minister piloting a Bill in the Lok Sabha can move it and reply to the debate, but cannot vote on it.",
+    "prelims_bytes": "About Ministers in Parliament:\n• A non-member can be a Minister for up to six consecutive months, after which she/he must enter Parliament or cease to be a Minister.\n• The salaries and allowances of Union Ministers are determined by Parliament (Article 75(6)); Ministers also get a sumptuary allowance and free accommodation.\n• The Attorney General has the same right to speak but not vote under Article 88."
+  },
+  {
+    "question": "The allocation of Lok Sabha seats among the States has been frozen on the basis of which Census until the first Census taken after 2026?",
+    "options": [
+      "A) 1971 Census",
+      "B) 1961 Census",
+      "C) 1991 Census",
+      "D) 2001 Census"
+    ],
+    "answer": "A",
+    "level": "Easy",
+    "explanation": "Option (a) is correct: The 42nd Constitutional Amendment Act, 1976 froze the allocation of Lok Sabha seats to the States, and the division of each State into constituencies, at the 1971 level until the year 2000. The 84th Constitutional Amendment Act, 2001 extended this freeze for another 25 years, until the first Census after 2026, to encourage population control. The 87th Constitutional Amendment Act, 2003 allowed constituency boundaries to be redrawn on the basis of the 2001 Census without changing the number of seats of any State.\nOptions (b), (c) and (d) are incorrect: The 1961 Census was the basis of an earlier readjustment, 1991 was the base first allowed by the 84th Constitutional Amendment Act, 2001 for redrawing boundaries, and 2001 is the base for the present boundaries; none of them decides the allocation of seats now.",
+    "prelims_bytes": "About Readjustment after each Census:\n• Parliament has enacted Delimitation Commission Acts in 1952, 1962, 1972 and 2002.\n• Seats are allotted so that the ratio between seats and population is the same for all States, except States with a population below six million.\n• The same freeze applies to the total number of seats in each State Legislative Assembly."
+  },
+  {
+    "question": "With reference to the conduct of business of the Government of India, consider the following statements:\n1. Rules for the allocation of business among Ministers are made by the Prime Minister.\n2. All executive action of the Government of India is expressed to be taken in the name of the President.\n3. An order authenticated in the manner specified by rules cannot be questioned on the ground that it was not made by the President.\n4. Cabinet Secretariat functions under the direct charge of the Prime Minister.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 2 and 3 only",
+      "C) 1, 2, 3 and 4",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is incorrect: Under Article 77(3), the President makes rules for the more convenient transaction of the business of the Government of India and for its allocation among Ministers. In practice she/he does so on ministerial advice. The Government of India (Allocation of Business) Rules, 1961 and the Government of India (Transaction of Business) Rules, 1961 have been made under this provision.\nStatement 2 is correct: Article 77(1) says that all executive action of the Government of India shall be expressed to be taken in the name of the President, reflecting her/his position as the formal head of the executive.\nStatement 3 is correct: Under Article 77(2), orders made in the President's name are authenticated as specified by rules. The validity of an order so authenticated cannot be questioned on the ground that it was not made or executed by the President.\nStatement 4 is correct: The Cabinet Secretariat functions under the direct charge of the Prime Minister. Its administrative head is the Cabinet Secretary, and it assists decision-making in the government by ensuring coordination among ministries and departments.",
+    "prelims_bytes": "About Conduct of Government Business:\n• Article 166 is the State counterpart, under which the Governor makes rules for the State government.\n• The President allocates portfolios among Ministers on the advice of the Prime Minister.\n• The advice tendered by Ministers to the President cannot be inquired into by any court (Article 74(2))."
+  },
+  {
+    "question": "Who appoints the Speaker Pro Tem of a newly elected Lok Sabha?",
+    "options": [
+      "A) President",
+      "B) Outgoing Speaker",
+      "C) Vice-President",
+      "D) Secretary-General of the Lok Sabha"
+    ],
+    "answer": "A",
+    "level": "Easy",
+    "explanation": "Option (a) is correct: The Speaker of the last Lok Sabha vacates office immediately before the first meeting of the new House. The President therefore appoints a member, usually the senior-most, as Speaker Pro Tem, and personally administers the oath to her/him. The Speaker Pro Tem presides over the first sitting, administers the oath to the new members and enables the House to elect its Speaker, after which the office ends.\nOptions (b), (c) and (d) are incorrect: The outgoing Speaker, the Vice-President and the Secretary-General have no role in this appointment.",
+    "prelims_bytes": "About Speaker Pro Tem:\n• The Speaker Pro Tem has all the powers of the Speaker while she/he holds office.\n• When the offices of both Speaker and Deputy Speaker fall vacant, a member appointed by the President performs the Speaker's duties.\n• A member of the panel of chairpersons cannot preside when the office of Speaker or Deputy Speaker is vacant."
+  },
+  {
+    "question": "Consider the following:\n1. Attorney General of India in the Lok Sabha\n2. Advocate General of a State in its Legislative Assembly\n3. Solicitor General of India in the Rajya Sabha\n4. Comptroller and Auditor General of India in the Lok Sabha\nHow many of the above have a constitutional right to speak in the House mentioned, though not members of it?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Easy",
+    "explanation": "Point 1 is correct: Under Article 88, the Attorney General has the right to speak and take part in the proceedings of either House of Parliament, a joint sitting and any committee she/he is named to, but she/he cannot vote.\nPoint 2 is correct: Under Article 177, the Advocate General of a State has the right to speak and take part in the proceedings of the Legislative Assembly or either House of the State Legislature, without the right to vote.\nPoint 3 is incorrect: The Solicitor General is a statutory law officer and has no constitutional right to speak in either House of Parliament.\nPoint 4 is incorrect: The CAG has no right to speak in Parliament. Her/His audit reports are laid before Parliament by the President and examined by the Public Accounts Committee.",
+    "prelims_bytes": "About Non-members with a Right to Speak:\n• Ministers have a similar right in both Houses (Article 88 at the Centre, Article 177 in States).\n• Parliamentary privileges extend to the Attorney General as a person entitled to take part in proceedings.\n• The Advocate General is appointed by the Governor and holds office during the pleasure of the Governor (Article 165)."
+  },
+  {
+    "question": "Consider the following statements about Cabinet Committees:\n1. They are set up by the Prime Minister under the Rules of Business, and their number, names and composition vary from time to time.\n2. Only Cabinet Ministers can be members of a Cabinet Committee.\n3. The decisions of a Cabinet Committee are final and cannot be reviewed by the Cabinet.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct",
+      "B) There are two correct statements, that include statement 2",
+      "C) There is only one correct statement",
+      "D) There is no correct statement"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: Cabinet Committees are extra-constitutional: they are not mentioned in the Constitution. The Rules of Business provide for their establishment, and the Prime Minister sets them up according to the needs of the time, so their number, nomenclature and composition change from time to time.\nStatement 2 is incorrect: Cabinet Committees usually include only Cabinet Ministers, but non-cabinet Ministers are not debarred from their membership. Besides the Ministers in charge of the subjects covered, other senior Ministers may also be included.\nStatement 3 is incorrect: Cabinet Committees not only sort out issues and frame proposals for the Cabinet but also take decisions. The Cabinet can, however, review those decisions.",
+    "prelims_bytes": "About Cabinet Committees:\n• They are of two types, standing and ad hoc; the ad hoc ones are disbanded once their task is done.\n• The Political Affairs, Economic Affairs and Appointments Committees are chaired by the Prime Minister; the Parliamentary Affairs Committee at present by the Defence Minister.\n• They rest on the principles of division of labour and effective delegation."
+  },
+  {
+    "question": "Consider the following in respect of the pardoning power:\n1. Granting a pardon for an offence against a law on a matter in the Union List\n2. Suspending the execution of a death sentence\n3. Granting a remission of a sentence awarded by a court-martial\n4. Granting a respite to a pregnant woman sentenced for an offence against a State law\nHow many of the above can be exercised by the President but not by the Governor of a State?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Point 1 is correct: The President's pardoning power extends to offences against any law on a matter to which the executive power of the Union extends (Article 72). The Governor's power covers only offences against laws on matters to which the executive power of the State extends (Article 161), so a Union List offence lies outside it.\nPoint 2 is incorrect: The Governor too can suspend, remit or commute a death sentence. In these respects the President and the Governor have concurrent power, so suspension is not exclusive to the President.\nPoint 3 is correct: The President can grant pardon, reprieve, respite, suspension, remission or commutation for a sentence by a court-martial. The Governor has no such power.\nPoint 4 is incorrect: Respite means awarding a lesser sentence in place of the original one because of a special fact, such as the pregnancy of a woman offender. The Governor can grant it for an offence against a State law, just as the President can for a Central law.",
+    "prelims_bytes": "About Pardoning Powers:\n• The pardoning power is exercised on the advice of the Council of Ministers, as held in Maru Ram (1980).\n• A petitioner for mercy has no right to an oral hearing by the President (Kehar Singh, 1989).\n• The President's decision on mercy is open to limited judicial review if it is arbitrary or mala fide."
+  },
+  {
+    "question": "With reference to the 106th Constitutional Amendment Act, 2023, consider the following statements:\n1. It provides for the reservation of one-third of the seats for women in the Lok Sabha, the State Legislative Assemblies and the Legislative Assembly of the NCT of Delhi.\n2. Reservation takes effect only after a delimitation exercise based on the first Census taken after the commencement of the Act.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The 106th Constitutional Amendment Act, 2023, called the Nari Shakti Vandan Adhiniyam, reserves one-third of the seats for women in the Lok Sabha, every State Legislative Assembly and the Legislative Assembly of the NCT of Delhi, including one-third of the seats already reserved for SCs and STs.\nStatement 2 is correct: The new Article 334A makes the reservation operative only after delimitation on the basis of the figures of the first Census taken after the Act's commencement. It will then last for 15 years, extendable by law.",
+    "prelims_bytes": "About Women's Reservation:\n• Seats reserved for women will rotate after each delimitation.\n• The reservation does not apply to the Rajya Sabha or the State Legislative Councils.\n• Women already have one-third reservation in panchayats and municipalities under the 73rd and 74th Constitutional Amendment Acts, 1992."
+  },
+  {
+    "question": "Consider the following:\n1. Doctrine of separation of powers\n2. Original intent of the framers of the Constitution cannot be known\n3. Absence of a law on a subject affecting Fundamental Rights\n4. Failure of the legislature and the executive to discharge their duties\nHow many of the above are cited as grounds for judicial restraint?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Point 1 is correct: Judicial restraint means that the courts confine themselves to interpreting the law and do not encroach on the functions of the legislature and the executive. It rests on the separation of powers: judges should say what the law is and leave law-making to the legislature and administration to the executive.\nPoint 2 is incorrect: The restraint school holds that the original intent of the framers is knowable and must guide the courts. The view that it cannot be known is used by the activist school to justify a creative reading of the Constitution.\nPoint 3 is incorrect: A legislative vacuum is a justification for judicial activism. In the Vishaka case (1997), for instance, the Supreme Court framed guidelines because there was no law on sexual harassment at the workplace.\nPoint 4 is incorrect: The failure of the other organs to do their jobs is the main justification for judicial activism, not for restraint. In 2007 the Supreme Court in fact rejected it as a ground for encroaching on the domain of the other organs.",
+    "prelims_bytes": "About Judicial Restraint:\n• Other assumptions of restraint include deference to the States under federalism and the non-elective character of the courts.\n• Most of its assumptions, except the questionable origin of judicial review, hold good in India too.\n• Restraint is the antithesis of judicial activism (judicial dynamism)."
+  },
+  {
+    "question": "With reference to the presiding officers of Parliament, consider the following statements:\n1. The Speaker of the Lok Sabha vacates her/his office as soon as the Lok Sabha is dissolved.\n2. The Speaker of the Lok Sabha does not vote in the first instance but exercises a casting vote in the case of a tie.\n3. The Chairman of the Rajya Sabha, though not a member of the House, can exercise a casting vote.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statement 1 is incorrect: Whenever the Lok Sabha is dissolved, the Speaker does not vacate her/his office and continues till immediately before the first meeting of the newly elected Lok Sabha (Article 94).\nStatement 2 is correct: The Speaker does not vote in the first instance, which keeps her/him neutral in ordinary divisions. When there is an equality of votes, she/he exercises a casting vote to resolve the deadlock.\nStatement 3 is correct: The Chairman of the Rajya Sabha, who is the Vice-President, is not a member of the House. Even so, like the Speaker, she/he cannot vote in the first instance but can cast a vote in the case of a tie.",
+    "prelims_bytes": "About Presiding Officers:\n• The Speaker alone decides finally whether a Bill is a Money Bill and presides over a joint sitting; the Chairman has neither power.\n• The Chairman can be removed from office only if she/he is removed as Vice-President.\n• While a resolution for her/his removal is under consideration, the Speaker may vote in the first instance but not cast a deciding vote."
+  },
+  {
+    "question": "Consider the following facts about a bicameral State Legislature:\nI. On the dissolution of the Legislative Assembly, a Bill pending in the Assembly lapses, and so does a Bill passed by the Assembly but pending in the Legislative Council.\nII. A Bill pending in the Council that has not been passed by the Assembly does not lapse, nor does a Bill passed by both Houses that is awaiting the assent of the Governor or the President.\nWhich of the following inferences can be drawn from the above facts?\n1. A Bill that originated in the Council and is still pending there survives the dissolution of the Assembly.\n2. A Bill passed by the Assembly and pending in the Council has to be introduced afresh after the new Assembly is constituted.\n3. Once a Bill has been passed by both Houses, the dissolution of the Assembly does not affect it.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1, 2 and 3",
+      "C) 2 and 3 only",
+      "D) 1 and 2 only"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Inference 1 can be drawn: Fact II says a Bill pending in the Council and not yet passed by the Assembly does not lapse. A Bill that originated in the Council and is still pending there is such a Bill, so it survives; the Council is a permanent House.\nInference 2 can be drawn: Fact I says a Bill passed by the Assembly but pending in the Council lapses. It therefore has to be introduced and passed again once the new Assembly is formed.\nInference 3 can be drawn: Fact II says a Bill passed by both Houses and awaiting the assent of the Governor or the President does not lapse. Once both Houses have passed it, dissolution no longer affects it.",
+    "prelims_bytes": "About Lapsing of Bills:\n• A Bill returned by the President for reconsideration also does not lapse on dissolution.\n• Prorogation does not cause any Bill to lapse; only dissolution of the Assembly does.\n• The rules mirror those for Parliament on dissolution of the Lok Sabha."
+  },
+  {
+    "question": "Consider the following statements about the reservation of State Bills:\n1. Governor must reserve for the consideration of the President a Bill that would endanger the position of the State High Court.\n2. A Money Bill reserved by the Governor can be returned by the President to the State Legislature for reconsideration.\n3. Governor can reserve for the consideration of the President a Bill that is opposed to the Directive Principles of State Policy.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The Governor may reserve a Bill for the President in her/his discretion, but in one case reservation is obligatory: where the Bill, if it became law, would derogate from the powers of the High Court so as to endanger its constitutional position.\nStatement 2 is incorrect: When a Money Bill is reserved, the President may either give or withhold assent, but cannot return it for reconsideration. Only a non-Money Bill can be returned, and the Legislature must reconsider it within six months.\nStatement 3 is correct: Besides the obligatory case, the Governor can reserve a Bill that is ultra vires, opposed to the Directive Principles of State Policy, against the larger interest of the country, of grave national importance or dealing with compulsory acquisition of property under Article 31A.",
+    "prelims_bytes": "About Assent to State Bills:\n• The Governor cannot return a Money Bill to the Legislature, since it is introduced with her/his prior recommendation.\n• Even if a returned Bill is passed again, the President is not bound to give assent.\n• Reservation of a Bill is one of the Governor's constitutional discretions."
+  },
+  {
+    "question": "With reference to the jurisdiction of the Supreme Court, consider the following statements:\n1. A private citizen challenging the validity of a Central law can file a suit against the Government of India directly under the exclusive original jurisdiction of the Supreme Court.\n2. Like its jurisdiction in federal disputes, the original jurisdiction of the Supreme Court in the enforcement of Fundamental Rights is exclusive.\n3. The Supreme Court can withdraw to itself cases involving the same substantial questions of law pending before it and one or more High Courts only on an application by the Attorney General of India.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct",
+      "B) There are two correct statements, that include statement 2",
+      "C) There is only one correct statement",
+      "D) There is no correct statement"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Statement 1 is incorrect: The exclusive original jurisdiction under Article 131 covers only federal disputes, that is, disputes between the Centre and one or more States, or between States. A private citizen cannot bring a suit under it; she/he must seek a remedy through a writ petition or the ordinary courts.\nStatement 2 is incorrect: In federal disputes the Supreme Court's original jurisdiction is exclusive, but in the enforcement of Fundamental Rights it is original but not exclusive. It is concurrent with the High Courts under Article 226, so an aggrieved person may approach either.\nStatement 3 is incorrect: Under Article 139A, the Supreme Court may withdraw to itself cases involving the same or substantially the same questions of law, pending before it and one or more High Courts or before two or more High Courts, on its own motion, or on an application by the Attorney General of India or by a party to any such case, and dispose of them itself.",
+    "prelims_bytes": "About Original and Writ Jurisdiction:\n• In federal disputes under Article 131 the Supreme Court's original jurisdiction is exclusive; in Fundamental Rights cases it is concurrent.\n• Federal disputes are between units of the federation, while writ cases are between a citizen and the government.\n• Article 131 does not extend to disputes arising out of a pre-Constitution treaty or agreement that excludes such disputes."
+  },
+  {
+    "question": "A member of the Lok Sabha was elected to the Public Accounts Committee in May. In August he was appointed a Minister in the Union Government. Which one of the following is the position under the Rules of Procedure of the Lok Sabha?",
+    "options": [
+      "A) He ceases to be a committee member from the date of his appointment.",
+      "B) He continues as a member of the committee until his one-year term ends.",
+      "C) He continues as a member, but cannot vote on reports concerning his own Ministry.",
+      "D) The Speaker decides whether he should continue as a member of the committee or not."
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Option (a) is correct: Rule 309 of the Rules of Procedure and Conduct of Business in the Lok Sabha says that a Minister shall not be elected a member of the Public Accounts Committee. If a member is appointed a Minister after her/his election to the committee, she/he ceases to be a member from the date of such appointment. The principle is that the committee scrutinises the accounts of the executive, so a member of the executive cannot sit in judgement over the government's own spending. The same rule applies to the Estimates Committee under Rule 311.\nOptions (b), (c) and (d) are incorrect: The rule leaves no room for continuing until the end of the term, for partial participation, or for a decision by the Speaker.",
+    "prelims_bytes": "About Membership of Financial Committees:\n• Members of the Public Accounts Committee and the Estimates Committee are elected every year by proportional representation by single transferable vote.\n• The term of office of members of these committees does not exceed one year.\n• The chairman of each committee is appointed by the Speaker from among its members."
+  },
+  {
+    "question": "Which one of the following resigned without ever attending the Lok Sabha as the Prime Minister after his appointment?",
+    "options": [
+      "A) Chandra Shekhar",
+      "B) H.D. Deve Gowda",
+      "C) Gulzarilal Nanda",
+      "D) Charan Singh"
+    ],
+    "answer": "D",
+    "level": "Easy",
+    "explanation": "Option (d) is correct: Charan Singh was sworn in as Prime Minister in July 1979 and asked to prove his majority in the Lok Sabha. When support was withdrawn before the floor test, he resigned in August 1979 and never faced the House as Prime Minister. He continued as caretaker until the election of 1980.\nOptions (a), (b) and (c) are incorrect: Chandra Shekhar and Deve Gowda each faced the Lok Sabha, and Gulzarilal Nanda served twice as an acting (interim) Prime Minister. Each of his two 13-day terms, after the deaths of Nehru and Shastri, ended when the Congress parliamentary party elected a new leader, not by a resignation after losing support.",
+    "prelims_bytes": "About the Prime Minister and the Lok Sabha:\n• The President appoints as Prime Minister the leader of the majority party, or the person most likely to win the confidence of the Lok Sabha.\n• A Prime Minister may be asked to prove her/his majority within a reasonable period.\n• The resignation or death of the Prime Minister dissolves the Council of Ministers."
+  },
+  {
+    "question": "Consider the following matters:\n1. Introduction and passage of ordinary Bills\n2. Approval of ordinances issued by the Governor\n3. Selection of Ministers, including the Chief Minister\n4. Consideration of the reports of the State Public Service Commission\n5. Voting on demands for grants\nIn how many of the above matters is the position of the Legislative Council broadly equal to that of the Legislative Assembly?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Point 1 is correct: In the introduction and passage of ordinary Bills the Council is broadly equal to the Assembly, though in case of disagreement the will of the Assembly finally prevails.\nPoint 2 is correct: Both Houses must approve ordinances issued by the Governor, so the Council's role here is equal.\nPoint 3 is correct: Ministers, including the Chief Minister, can be members of either House, so both Houses are equal in this respect, though Ministers are responsible only to the Assembly.\nPoint 4 is correct: The Council considers the reports of constitutional bodies such as the State Public Service Commission, the State Finance Commission and the CAG on an equal footing with the Assembly.\nPoint 5 is incorrect: Voting on demands for grants is the exclusive power of the Assembly. The Council can only discuss the budget.",
+    "prelims_bytes": "About Position of the Legislative Council:\n• Council cannot remove the Council of Ministers by a no-confidence motion.\n• It cannot take part in the election of the President or of members of the Rajya Sabha.\n• It has no effective say in ratifying a constitutional amendment, which is done by State Assemblies."
+  },
+  {
+    "question": "With reference to the 91st Constitutional Amendment Act, 2003, consider the following statements:\n1. In a bicameral State, the limit of 15 per cent on the size of the Council of Ministers is calculated on the combined strength of the Assembly and the Council.\n2. The number of Ministers, including the Chief Minister, in a State cannot be less than 12.\n3. A member of either House of a State Legislature disqualified on the ground of defection is also disqualified from being appointed a Minister.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statement 1 is incorrect: 91st Constitutional Amendment Act, 2003 inserted Article 164(1A), under which the total number of Ministers, including the Chief Minister, shall not exceed 15 per cent of the total strength of the Legislative Assembly alone, not of the combined strength of both Houses.\nStatement 2 is correct: The same provision fixes a minimum of 12 Ministers, including the Chief Minister, so that small States can still form a working government.\nStatement 3 is correct: A member of either House of a State Legislature who is disqualified for defection is also disqualified from being appointed a Minister, and from holding any remunerative political post.",
+    "prelims_bytes": "About the 91st Constitutional Amendment Act, 2003:\n• At the Centre, the Council of Ministers cannot exceed 15 per cent of the strength of the Lok Sabha.\n• It deleted the exemption from disqualification for a split by one-third of a legislature party.\n• A 'remunerative political post' means an office whose salary is paid from public revenue or by a government-owned body."
+  },
+  {
+    "question": "Consider the following facts:\nI. In the Vishaka case (1997), with no law in force on the subject, the Supreme Court laid down guidelines to prevent sexual harassment of women at the workplace.\nII. Parliament later enacted the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.\nWhich of the following inferences can be drawn from the above facts?\n1. The Supreme Court can issue guidelines to fill a legislative vacuum for the time being.\n2. Parliament remains free to make a law even after the Supreme Court issues guidelines on a subject.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Inference 1 can be drawn: Fact I says the Court laid down guidelines when there was no law on the subject, and Fact II shows that Parliament legislated on it later. The guidelines therefore filled a legislative vacuum on a temporary basis, a classic instance of judicial activism.\nInference 2 can be drawn: Fact II shows Parliament legislating on the same subject in 2013. The guidelines did not take away Parliament's power; they were designed to yield to legislation, and once the Act occupied the field the statute governs.",
+    "prelims_bytes": "About Judicial Activism through Guidelines:\n• Such guidelines bind as law declared by the Supreme Court under Article 141 until replaced.\n• Critics call this judicial legislation, since courts normally only interpret laws.\n• Supporters justify it where the other organs fail to protect Fundamental Rights."
+  },
+  {
+    "question": "Consider the following information with regard to devices of parliamentary proceedings:\n1. Starred question | Marked with an asterisk | Oral; supplementary questions can follow\n2. Unstarred question | Not marked with an asterisk | Written; supplementary questions can follow\n3. Short notice question | Notice of less than ten days | Oral\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Row 1 is correctly matched: A starred question is distinguished by an asterisk. It requires an oral answer, so members can follow it up with supplementary questions.\nRow 2 is incorrectly matched: An unstarred question requires a written answer, which is laid on the Table. Since there is no oral reply, supplementary questions cannot follow.\nRow 3 is correctly matched: A short notice question is asked by giving a notice of less than ten days, on a matter of urgent public importance, and it is answered orally.",
+    "prelims_bytes": "About Question Hour and Zero Hour:\n• Question Hour is the first hour of every sitting of Parliament.\n• Lists of starred, unstarred, short notice and private member questions are printed in green, white, light pink and yellow respectively.\n• Zero Hour is regarded as an Indian innovation in parliamentary procedure."
+  },
+  {
+    "question": "Consider the following statements about parliamentary committees:\n1. Committee on Public Undertakings examines the reports of the Comptroller and Auditor General on public undertakings.\n2. Committee on Subordinate Legislation is constituted only in the Lok Sabha.\n3. Business Advisory Committee of the Lok Sabha is chaired by the Speaker.\n4. Rules Committee of the Rajya Sabha is chaired by the Deputy Chairman.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 4 only",
+      "D) 1, 3 and 4 only"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: The Committee on Public Undertakings, besides the reports and accounts of public undertakings, examines the reports of the Comptroller and Auditor General on them and checks whether they are run on sound business principles.\nStatement 2 is incorrect: Each House has its own Committee on Subordinate Legislation, with 15 members in each.\nStatement 3 is correct: The Business Advisory Committee of the Lok Sabha has 15 members, with the Speaker as its chairman. In the Rajya Sabha, it has 11 members, with the Chairman as its ex officio chairman.\nStatement 4 is incorrect: The Rules Committee of the Rajya Sabha has 16 members, with the Chairman, not the Deputy Chairman, as its ex officio chairman. In the Lok Sabha, the Speaker heads it.",
+    "prelims_bytes": "About Parliamentary Committees:\n• The Committee on Public Undertakings has 22 members (15 from the Lok Sabha, 7 from the Rajya Sabha), and a Minister cannot be its member.\n• The Committee on Subordinate Legislation examines whether the powers to make rules, regulations and bye-laws delegated by Parliament are being properly exercised.\n• The Business Advisory Committee regulates the programme and time-table of the House."
+  },
+  {
+    "question": "After the expiry of fifteen years from the commencement of the Constitution, English can continue to be used for transacting business in a State Legislature only if:",
+    "options": [
+      "A) the President issues a direction to that effect",
+      "B) the Governor issues an order permitting it",
+      "C) the State Legislature by law so provides",
+      "D) the Speaker allows it at each session"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Option (c) is correct: Under Article 210, business in a State Legislature is transacted in the official language of the State or in Hindi or English. The use of English was to end after fifteen years from the commencement of the Constitution, that is from 1965, unless the State Legislature by law provides for its continuance. The presiding officer may still permit a member who cannot speak these languages to address the House in her/his mother tongue.\nOptions (a), (b) and (d) are incorrect: The decision rests with the State Legislature, not with the Governor, the President or the Speaker.",
+    "prelims_bytes": "About Language in Legislatures:\n• Parallel provision for Parliament is Article 120, which allows Hindi or English.\n• Parliament has continued English through the Official Languages Act, 1963.\n• Article 210 gave a longer period of 25 years for Himachal Pradesh, Goa and some smaller States in the north-east."
+  },
+  {
+    "question": "Consider the following statements about the National Capital Territory of Delhi:\n1. President can suspend the special constitutional provisions for Delhi only on a report of the Lieutenant Governor.\n2. An ordinance promulgated by the Lieutenant Governor must be approved by the Assembly within six weeks of its reassembly.\n3. The Lieutenant Governor can promulgate an ordinance even when the Assembly is dissolved, provided the prior permission of the President is obtained.\nWhich of the statements given above are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement 1 is incorrect: Under Article 239AB, when the administration of Delhi cannot be carried on according to the special provisions, the President can suspend them on the report of the Lieutenant Governor or otherwise. A report is therefore not necessary. This resembles the President's Rule under Article 356.\nStatement 2 is correct: An ordinance has the same force as an Act of the Assembly, but it must be approved by the Assembly within six weeks of its reassembly; otherwise it ceases to operate.\nStatement 3 is incorrect: The Lieutenant Governor can promulgate ordinances only during the recess of the Assembly and cannot do so when the Assembly is dissolved or suspended. The prior permission of the President is needed for every ordinance, but it does not remove this bar.",
+    "prelims_bytes": "About the Lieutenant Governor of Delhi:\n• She/He acts on the aid and advice of the Council of Ministers, except where she/he is required to act in her/his discretion.\n• In case of difference with her/his Ministers, she/he refers the matter to the President.\n• Ordinance power for Puducherry's administrator is provided under Article 239B."
+  },
+  {
+    "question": "Consider the following statements with regard to the Cabinet Secretariat:\n1. It is neither a constitutional nor a statutory body and owes its existence to the executive.\n2. It functions directly under the Prime Minister.\n3. Its administrative head is the Cabinet Secretary.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The Cabinet Secretariat is neither a constitutional nor a statutory body. It was set up by the executive and works under the Government of India (Allocation of Business) Rules, 1961 and the Transaction of Business Rules, which the President makes under Article 77.\nStatement 2 is correct: The Cabinet Secretariat functions directly under the Prime Minister. It prepares the agenda of Cabinet meetings and gives secretarial help to the Cabinet and its committees.\nStatement 3 is correct: Its administrative head is the Cabinet Secretary, the senior-most civil servant, who is also the ex officio Chairman of the Civil Services Board.",
+    "prelims_bytes": "About Cabinet Secretariat:\n• It gives secretarial assistance to the Cabinet and the Cabinet Committees.\n• It helps in coordination among ministries and in monitoring the implementation of Cabinet decisions.\n• It does not allocate financial resources to Ministries; that is done through the budget."
+  },
+  {
+    "question": "With reference to the passage of an ordinary Bill in Parliament, consider the following statements:\n1. If a Bill is published in the Gazette before its introduction, the leave of the House to introduce it is not necessary.\n2. Reference of the Bill to a Select Committee is compulsory before the consideration stage.\n3. At the third reading of the Bill, only amendments that are formal, verbal or consequential can be moved.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Normally the mover asks for the leave of the House and then introduces the Bill by reading its title and objectives. If the Bill has already been published in the Gazette before introduction, this leave is not necessary. Introduction and publication together make up the first reading.\nStatement 2 is incorrect: At the stage of general discussion the House has four options: take the Bill into consideration, refer it to a Select Committee, refer it to a Joint Committee of both Houses, or circulate it to elicit public opinion. Reference to a Select Committee is the usual practice but not compulsory.\nStatement 3 is correct: At the third reading the debate is confined to accepting or rejecting the Bill as a whole, and no substantive amendments are allowed, since its details were settled during the second reading. Only amendments that are formal, verbal or consequential can be moved.",
+    "prelims_bytes": "About Stages of an Ordinary Bill:\n• The second reading has three sub-stages: general discussion, committee stage and consideration stage; it is the most important stage.\n• In the second House the Bill again passes through all three readings, and that House may pass, amend, reject or keep it pending.\n• If the second House keeps the Bill pending for six months, a deadlock is deemed to have arisen and a joint sitting may be summoned."
+  },
+  {
+    "question": "With reference to the Council of Ministers and the Cabinet, consider the following statements:\n1. The Council of Ministers, unlike the Cabinet, generally has no collective functions, yet it is the Council of Ministers and not the Cabinet that is collectively responsible to the Lok Sabha.\n2. The power of the Cabinet to direct the Council of Ministers through binding policy decisions is laid down in the Constitution, which has mentioned the Cabinet since the 44th Constitutional Amendment Act, 1978.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: The Council of Ministers does not meet as a body and has no collective functions; it is the Cabinet that meets and takes decisions. Yet under Article 75(3) it is the Council of Ministers that is collectively responsible to the Lok Sabha, and the Cabinet enforces this collective responsibility.\nStatement 2 is incorrect: The 44th Constitutional Amendment Act, 1978 inserted the word 'Cabinet' only in Article 352, while defining it for the proclamation of a National Emergency. The Constitution does not lay down the powers and functions of the Cabinet; its role in directing the Council of Ministers rests on parliamentary conventions borrowed from Britain.",
+    "prelims_bytes": "About the Role of the Cabinet:\n• The Cabinet is the highest decision-making authority and the chief policy-formulating body of the Central government.\n• It is the chief crisis manager and deals with all emergency situations.\n• It exercises control over higher appointments and deals with all foreign policy matters."
+  },
+  {
+    "question": "With reference to the principles evolved by the Supreme Court for Public Interest Litigation, consider the following statements:\n1. Once the court is prima facie satisfied that the constitutional rights of a disadvantaged group are violated, it may not allow the State to question the maintainability of the petition.\n2. Procedural laws, including the principle of res judicata, do not apply to a Public Interest Litigation.\n3. Where injustice is done to a large number of people, the court may invoke the rights to equality and to life along with international conventions on human rights.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: One of the principles laid down in Guruvayur Devaswom Managing Committee v. C.K. Rajan (2003) is that when the court is prima facie satisfied about the violation of constitutional rights of a disadvantaged group, it may not allow the State or the government to raise the question of maintainability of the petition.\nStatement 2 is incorrect: The same principles say that procedural laws do apply to PIL. Whether res judicata or principles analogous to it apply depends on the nature of the petition and the facts of the case.\nStatement 3 is correct: Whenever injustice is meted out to a large number of people, the court will not hesitate to invoke Articles 14 and 21 and the international conventions on human rights that provide for a reasonable and fair trial.",
+    "prelims_bytes": "About Principles of PIL:\n• The court can entertain a PIL under Articles 32 and 226 from any person interested in the welfare of the disadvantaged.\n• The common rule of locus standi is relaxed for the poor, illiterate and disabled.\n• In Balwant Singh Chaufal (2010), the Court laid down guidelines to curb the misuse of PIL."
+  },
+  {
+    "question": "Which Constitutional Amendment Act made it possible for the same person to be appointed Governor of two or more States?",
+    "options": [
+      "A) 6th Constitutional Amendment Act, 1956",
+      "B) 7th Constitutional Amendment Act, 1956",
+      "C) 8th Constitutional Amendment Act, 1959",
+      "D) 9th Constitutional Amendment Act, 1960"
+    ],
+    "answer": "B",
+    "level": "Easy",
+    "explanation": "Option (b) is correct: Article 153 originally provided for a Governor for each State. The 7th Constitutional Amendment Act, 1956 added a proviso that the same person can be appointed Governor of two or more States. When a Governor holds charge of two States, her/his emoluments are shared between them in the proportion the President decides.\nOptions (a), (c) and (d) are incorrect: The 6th Constitutional Amendment Act, 1956 added an entry to the Union List on taxes on the inter-State sale and purchase of goods. The 8th Constitutional Amendment Act, 1959 extended the reservation of seats for SCs and STs and the nomination of Anglo-Indians up to 1970. The 9th Constitutional Amendment Act, 1960 gave effect to the transfer of the Berubari Union to Pakistan under the Nehru-Noon Agreement.",
+    "prelims_bytes": "About the Office of Governor:\n• The Governor is appointed by the President by warrant under her/his hand and seal (Article 155).\n• She/He must be a citizen of India and at least 35 years old.\n• She/He holds office during the pleasure of the President, normally for five years."
+  },
+  {
+    "question": "Consider the following statements:\n1. A House of a State Legislature can declare the seat of a member vacant if she/he is absent from all its meetings for sixty days without its permission, and the days on which the House stands prorogued are also counted for this purpose.\n2. The resignation of a member of a State Legislature takes effect as soon as she/he writes to the presiding officer, whether or not it is accepted.\n3. If a person elected to both Parliament and a State Legislature does not resign her/his State seat within 14 days, her/his seat in the State Legislature becomes vacant.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct",
+      "B) There are two correct statements, that include statement 2",
+      "C) There is only one correct statement",
+      "D) There is no correct statement"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Statement 1 is incorrect: Under Article 190(4), a House can declare a member's seat vacant if she/he is absent from all its meetings for sixty days without its permission. But in computing this period, no account is taken of any period during which the House is prorogued or adjourned for more than four consecutive days.\nStatement 2 is incorrect: A member resigns by writing to the Speaker or Chairman, but the seat falls vacant only when the resignation is accepted. The presiding officer may refuse to accept it if she/he is satisfied that it is not voluntary or genuine.\nStatement 3 is incorrect: A person cannot be a member of both Parliament and a State Legislature at the same time. Under the rules made by the President, if she/he does not resign her/his State seat within 14 days, it is her/his seat in Parliament that becomes vacant, not the State seat.",
+    "prelims_bytes": "About Vacation of Seats:\n• A person elected to both Houses of a State Legislature loses one seat as provided by a law of the State Legislature.\n• A seat also falls vacant if the member is elected President or Vice-President or appointed Governor.\n• The House can also expel a member, and a court can declare her/his election void."
+  },
+  {
+    "question": "Consider the following facts:\nI. The Chief Minister holds office during the pleasure of the Governor.\nII. The Chief Minister cannot be dismissed from office so long as she/he enjoys majority support in the Legislative Assembly; if she/he loses its confidence, she/he must resign or she/he can be dismissed.\nWhich of the following inferences can be drawn from the above facts?\n1. The Governor's pleasure is in practice limited by the majority support of the Chief Minister in the Assembly.\n2. The Governor can dismiss a Chief Minister who has a majority because the Governor disagrees with a policy of the government.\n3. A Chief Minister who loses the confidence of the Assembly and refuses to resign can be dismissed by the Governor.\n4. The Governor must test the majority of the Chief Minister on the floor of the Assembly before dismissing her/him.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 2 and 4 only",
+      "C) 1, 3 and 4 only",
+      "D) 1, 2, 3 and 4"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Fact I speaks of the Governor's pleasure, but Fact II says that pleasure cannot be used against a Chief Minister who has a majority. So in practice the pleasure is limited by the confidence of the Assembly.\nInference 2 cannot be drawn: Fact II rules out dismissal so long as the Chief Minister enjoys majority support. A disagreement over policy is no ground; the Governor acts on ministerial advice in such matters.\nInference 3 can be drawn: Fact II says that once the Chief Minister loses the confidence of the Assembly, she/he must resign or she/he can be dismissed. Since she/he holds office during the pleasure of the Governor (Fact I), a refusal to resign leaves dismissal open to the Governor.\nInference 4 cannot be drawn: The facts are silent on how the loss of confidence is to be established. The requirement of a floor test comes from the Supreme Court's judgement in S.R. Bommai (1994), not from the facts given.",
+    "prelims_bytes": "About the Chief Minister's Tenure:\n• The term of the Chief Minister is not fixed.\n• The Council of Ministers is collectively responsible to the Legislative Assembly under Article 164(2).\n• Dismissal of a ministry that cannot prove confidence is part of the Governor's situational discretion."
+  },
+  {
+    "question": "A judge of a High Court finds that a case listed before her involves a company in which she holds shares. Under the code of judicial conduct adopted by the Supreme Court, which one of the following is the most appropriate course of action for her?",
+    "options": [
+      "A) Recuse herself at once, since a judge can never hear a case involving a company in which she holds shares",
+      "B) Disclose her interest and hear the case only if no objection to her hearing it is raised",
+      "C) Hear the case without disclosure, since her shareholding is too small to influence her judgement",
+      "D) Hear the case only after obtaining the permission of the Chief Justice of the High Court"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Option (b) is correct: The Restatement of Values of Judicial Life, adopted by the Supreme Court in 1997, says that a judge shall not hear and decide a matter in which a company in which she/he holds shares is concerned unless she/he has disclosed her/his interest and no objection to her/his hearing the matter is raised. This rests on the principle that no one should be a judge in her/his own cause, and that justice must not only be done but also be seen to be done.\nOptions (a), (c) and (d) are incorrect: The code does not impose an absolute bar, so automatic recusal is not required; disclosure lets the parties decide. Hearing the case without disclosure defeats the very purpose of the rule, whatever the size of the holding. There is no requirement of permission from the Chief Justice; the safeguard is disclosure and the consent of the parties.",
+    "prelims_bytes": "About Judicial Ethics:\n• The Restatement of Values of Judicial Life lists 16 values to guide the conduct of judges.\n• A judge should not contest an election to any office of a club or society, except one connected with the law.\n• Complaints against judges of the higher judiciary are examined under the in-house procedure adopted by the Supreme Court in 1999."
+  },
+  {
+    "question": "Consider the following kinds of petitions:\n1. Petitions relating to family pension\n2. Petitions from riot victims\n3. Landlord-tenant disputes\n4. Petitions for early hearing of cases pending in High Courts\n5. Petitions relating to pension and gratuity\nHow many of the above are ordinarily entertained as Public Interest Litigation under the Supreme Court's guidelines?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Point 1 is correct: Family pension is one of the categories listed in the Supreme Court's guidelines as ordinarily fit to be entertained as PIL.\nPoint 2 is correct: Petitions from riot victims are also expressly listed, since such victims are often unable to approach the court themselves.\nPoint 3 is incorrect: Landlord-tenant matters are expressly listed among cases that will not be entertained as PIL; they are private disputes with ordinary remedies.\nPoint 4 is incorrect: Petitions for early hearing of cases pending in High Courts and subordinate courts are also excluded from PIL.\nPoint 5 is incorrect: Service matters and those pertaining to pension and gratuity are excluded. Only family pension figures among the entertained categories.",
+    "prelims_bytes": "About Categories for PIL:\n• Other entertained categories include bonded labour, neglected children, food adulteration and complaints of custodial death.\n• Service matters and admission to educational institutions are also excluded.\n• The guidelines were framed for entertaining letters and petitions received by the Court."
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: The Union Council of Ministers is not collectively responsible to the Rajya Sabha.\nStatement II: Rajya Sabha is a permanent House and is not subject to dissolution.\nStatement III: Members of the Rajya Sabha are not directly elected by the people.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement II and Statement III are correct and both of them explain Statement I",
+      "B) Both Statement II and Statement III are correct but only one of them explains Statement I",
+      "C) Only one of Statement II and Statement III is correct and that explains Statement I",
+      "D) Neither Statement II nor Statement III is correct"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Statement I is correct: Under Article 75(3), the Council of Ministers is collectively responsible to the Lok Sabha only. The Rajya Sabha can discuss and criticise the government, but it cannot remove the Council of Ministers by a no-confidence motion.\nStatement II is correct: The Rajya Sabha is a continuing chamber: it is never dissolved and one-third of its members retire every second year. This is a true statement, but it describes the tenure of the House and is not the reason why the government is not answerable to it.\nStatement III is correct: Its elected members are chosen by the elected members of the State Legislative Assemblies, and 12 are nominated by the President. Because the Rajya Sabha is not chosen directly by the people, the government, which must rest on popular mandate, is made answerable to the directly elected Lok Sabha instead. So only Statement III explains Statement I.",
+    "prelims_bytes": "About the Position of the Rajya Sabha:\n• The Rajya Sabha cannot vote on demands for grants and can only make recommendations on a Money Bill within 14 days.\n• A resolution to discontinue a National Emergency can be passed only by the Lok Sabha.\n• Outside financial matters and control over the ministry, its powers are broadly equal to those of the Lok Sabha."
+  },
+  {
+    "question": "Consider the following statements about the conduct of business in a State Legislative Assembly:\n1. The quorum is ten members or one-tenth of the total number of members, including the presiding officer, whichever is greater.\n2. Proceedings become invalid if it is later found that a person not entitled to do so sat or voted in the House.\n3. Ordinarily, matters are decided by a majority of the members present and voting, excluding the presiding officer.\n4. If there is no quorum, it is the duty of the Speaker to adjourn the House or suspend the sitting.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 4 only",
+      "B) 1, 2, 3 and 4",
+      "C) 2, 3 and 4 only",
+      "D) 1, 3 and 4 only"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Article 189(3), the quorum of a House of a State Legislature is ten members or one-tenth of the total membership, including the presiding officer, whichever is greater.\nStatement 2 is incorrect: Article 189(2) expressly says the proceedings shall be valid notwithstanding that a person not entitled to do so sat, voted or took part. A House can also act despite vacancies in its membership.\nStatement 3 is correct: Matters are decided by a majority of members present and voting, excluding the presiding officer. The Speaker does not vote in the first instance but has a casting vote in the case of an equality of votes.\nStatement 4 is correct: If there is no quorum during a meeting, it is the duty of the presiding officer either to adjourn the House or to suspend the meeting until there is a quorum.",
+    "prelims_bytes": "About Voting and Language in a State Legislature:\n• Some matters, such as the removal of the Speaker, need a special majority rather than an ordinary majority.\n• Business is transacted in the official language of the State, Hindi or English; the presiding officer may allow a member to speak in her/his mother tongue.\n• The same quorum rule applies to Parliament under Article 100."
+  },
+  {
+    "question": "Consider the following statements with regard to a motion in the Lok Sabha:\n1. It is moved when a demand for grants is taken up and must relate to one demand only.\n2. It states that the amount of the demand be reduced to Re 1.\n3. During its discussion, members may advocate an alternative approach to the one underlying the demand.\nThe above description best fits which one of the following?",
+    "options": [
+      "A) Economy Cut",
+      "B) Token Cut",
+      "C) Policy Cut",
+      "D) Guillotine"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Option (c) is correct: A Policy Cut (called 'Disapproval of Policy Cut' in Rule 209 of the Rules of Procedure and Conduct of Business in Lok Sabha) represents disapproval of the policy behind a demand. It moves that the demand be reduced to Re 1, and members may advocate an alternative policy. Like every cut motion, it must relate to one demand only.\nOptions (a), (b) and (d) are incorrect: An economy cut moves that the demand be reduced by a specified amount, and debate is confined to how economy can be effected. A token cut moves a reduction of Rs 100 to ventilate a specific grievance. The guillotine is not a cut motion: on the last day allotted for discussion, the Speaker puts all the remaining demands to vote, whether discussed or not.",
+    "prelims_bytes": "About Cut Motions:\n• A cut motion must relate to one demand only and be confined to one specific matter.\n• It cannot suggest amendment or repeal of an existing law, or relate to a matter under adjudication by a court.\n• A cut motion is admissible only on the votable part of the budget, not on expenditure charged on the Consolidated Fund of India."
+  },
+  {
+    "question": "Consider the following statements with regard to the powers of the Supreme Court:\n1. It decides disputes regarding the election of the President and the Vice-President with original, exclusive and final authority.\n2. Its advice to the President after an inquiry into the conduct of a member of the Union Public Service Commission is binding on her/him.\n3. It can transfer a case pending before one High Court to another High Court.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: The Supreme Court has original, exclusive and final authority to decide disputes regarding the election of the President and the Vice-President.\nStatement 2 is correct: On a reference by the President, the Court inquires into the conduct of the Chairman or members of the Union Public Service Commission. If it finds them guilty of misbehaviour and recommends removal, its advice is binding on the President.\nStatement 3 is correct: Under Article 139A, the Court can transfer a case or appeal pending before one High Court to another, in the interest of justice.",
+    "prelims_bytes": "About Other Powers of the Supreme Court:\n• It is a self-correcting agency: it can review its own judgements and depart from earlier decisions.\n• It has the power of judicial superintendence over all courts and tribunals in India.\n• Parliament can enlarge its jurisdiction on Union List matters; on other matters, only by a special agreement of the Centre and the States."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Chandigarh: Punjab and Haryana High Court\n2. Puducherry: Kerala High Court\n3. Andaman and Nicobar Islands: Calcutta High Court\n4. Dadra and Nagar Haveli and Daman and Diu: Bombay High Court\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Pair 1 is correctly matched: Chandigarh, the joint capital of Punjab and Haryana, is placed under the Punjab and Haryana High Court.\nPair 2 is incorrectly matched: Puducherry is under the Madras High Court. It is Lakshadweep that falls under the Kerala High Court.\nPair 3 is correctly matched: The Andaman and Nicobar Islands are placed under the Calcutta High Court.\nPair 4 is correctly matched: Dadra and Nagar Haveli and Daman and Diu come under the Bombay High Court, which also serves Maharashtra and Goa.",
+    "prelims_bytes": "About Judiciary in Union Territories:\n• Under Article 241, Parliament may by law constitute a High Court for a Union Territory or declare any court in it to be a High Court.\n• Delhi is the only Union Territory with a High Court of its own.\n• Jammu and Kashmir and Ladakh share a common High Court."
+  },
+  {
+    "question": "Consider the following facts:\nI. The President has no constitutional discretion, but she/he has a situational discretion in certain cases.\nII. The President has situational discretion in deciding whether to dissolve the Lok Sabha when the Council of Ministers has lost its majority.\nWhich of the following inferences can be drawn from the above facts?\n1. When a Prime Minister who has lost her/his majority advises dissolution, the President is not bound to accept the advice.\n2. Whenever the Council of Ministers loses its majority, the President must dissolve the Lok Sabha.\n3. The President's discretion in this matter arises from the political situation rather than from an express provision.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Inference 1 can be drawn: Fact II gives the President discretion precisely when the Council of Ministers has lost its majority. In that situation the advice of the Prime Minister to dissolve is not binding, and the President may explore other options.\nInference 2 cannot be drawn: A discretion means a choice, not a duty. Fact II only says the President may decide on dissolution in this situation; she/he may instead explore the formation of an alternative government that can command a majority.\nInference 3 can be drawn: Fact I says the President has no constitutional discretion but a situational one. Such discretion springs from the exigencies of a political situation, not from an express provision of the Constitution.",
+    "prelims_bytes": "About President's Situational Discretion:\n• It also covers the appointment of a Prime Minister when no party has a clear majority or the incumbent dies suddenly.\n• It covers the dismissal of a Council of Ministers that cannot prove the confidence of the Lok Sabha.\n• Under the 44th Constitutional Amendment Act, 1978, the President may return advice once for reconsideration, but the reconsidered advice binds her/him."
+  }
+]

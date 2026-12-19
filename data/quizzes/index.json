@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sarrthi-pol-LMS1",
+    "name": "LMS 1",
+    "category": "Prelims",
+    "source": "Sarrthi IAS",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Sarrthi IAS/Polity/LMS1.json"
+  },
+  {
+    "id": "sarrthi-pol-Weekly-Test1",
+    "name": "Polity WT 1",
+    "category": "Prelims",
+    "source": "Sarrthi IAS",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Sarrthi IAS/Polity/WeeklyTest1.json"
+  },
+  {
+    "id": "sarrthi-pol-Weekly-Test2",
+    "name": "Polity WT 2",
+    "category": "Prelims",
+    "source": "Sarrthi IAS",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Sarrthi IAS/Polity/WeeklyTest2.json"
+  },
+  {
+    "id": "sarrthi-pol-Weekly-Test3",
+    "name": "Polity WT 3",
+    "category": "Prelims",
+    "source": "Sarrthi IAS",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Sarrthi IAS/Polity/WeeklyTest3.json"
+  },
+  {
+    "id": "Understand-pol-Test1",
+    "name": "Polity T1",
+    "category": "Prelims",
+    "source": "Understand UPSC",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Understand UPSC/PolityT1.json"
+  },
+  {
+    "id": "Understand-env-Test1",
+    "name": "Environment T1",
+    "category": "Prelims",
+    "source": "Understand UPSC",
+    "subject": "Environment",
+    "file": "data/quizzes/prelims/Understand UPSC/EnvT1.json"
+  },
+  {
+    "id": "Understand-env-Test2",
+    "name": "Environment T2",
+    "category": "Prelims",
+    "source": "Understand UPSC",
+    "subject": "Environment",
+    "file": "data/quizzes/prelims/Understand UPSC/EnvT2.json"
+  }
+]

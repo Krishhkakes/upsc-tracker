@@ -1,0 +1,652 @@
+[
+  {
+    "question": "Consider the following statements with regard to the freedom of speech and expression in India:\n1. It is guaranteed to all citizens.\n2. It can be restricted on grounds such as public order, decency or morality.\n3. The courts can strike down a restriction if they find it unreasonable.\nWhich one of the following inferences can be drawn from the above statements?",
+    "options": [
+      "A) Freedom of speech in India is absolute and cannot be restricted by the State",
+      "B) State may restrict freedom of speech on any ground that it thinks fit",
+      "C) Freedom of speech is available equally to citizens and to foreigners in India",
+      "D) Freedom of speech is limited, and its limits are subject to judicial scrutiny"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Option (d) is correct: Statement 1 grants the freedom, and Statement 2 allows reasonable restrictions on it, so it is not absolute. Statement 3 shows that the courts decide whether a restriction is reasonable, so the limits on the freedom are themselves open to judicial scrutiny.\nOption (a) is incorrect: Statement 2 allows the State to restrict the freedom, so it cannot be absolute.\nOption (b) is incorrect: Statement 2 allows only reasonable restrictions on specified grounds, and Statement 3 lets the courts strike down restrictions that are unreasonable.\nOption (c) is incorrect: Statement 1 guarantees the freedom only to citizens; foreigners do not enjoy the rights under Article 19.",
+    "prelims_bytes": "About Freedom of Speech and Expression:\n• Article 19(1)(a) guarantees freedom of speech and expression to citizens only, and not to foreigners.\n• Article 19(2) lists the grounds for reasonable restrictions: sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation and incitement to an offence.\n• A restriction must be reasonable and must rest on one of these grounds; the courts decide whether it is.\n• Harm principle (J.S. Mill): interference with liberty is justified only to prevent harm to others."
+  },
+  {
+    "question": "The Lok Sabha has a total membership of 543 and no seat is vacant. Three Constitution Amendment Bills, X, Y and Z, are put to vote under Article 368, and every member present votes. The voting is as follows:\n1. Bill X: 360 votes in favour and 180 against\n2. Bill Y: 270 votes in favour and 10 against\n3. Bill Z: 290 votes in favour and 60 against\nWhich of the above Bills is/are passed by the Lok Sabha?",
+    "options": [
+      "A) X only",
+      "B) X and Z only",
+      "C) Y and Z only",
+      "D) X, Y and Z"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Under Article 368, a Constitution Amendment Bill must be passed in each House by a majority of the total membership of the House and by a majority of not less than two-thirds of the members present and voting. The majority of the total membership of 543 is 272.\nBill X is passed: 540 members voted, and two-thirds of 540 is exactly 360, so the Bill meets the two-thirds test. Its 360 votes are also more than 272.\nBill Y is not passed: 270 of 280 votes is more than two-thirds, but 270 is less than 272, the majority of the total membership.\nBill Z is passed: 290 of 350 votes is more than two-thirds (about 233), and 290 is more than 272.",
+    "prelims_bytes": "About Special Majority:\n• Article 368 requires two tests: a majority of the total membership of the House, and two-thirds of the members present and voting.\n• Total membership counts all seats, whether vacant or not.\n• The same special majority is used for the removal of judges of the Supreme Court and High Courts (Articles 124 and 217)."
+  },
+  {
+    "question": "Which one of the following statements about the basic structure doctrine is correct?",
+    "options": [
+      "A) The doctrine was first laid down in Golaknath case (1967) and only reaffirmed in Kesavananda Bharati case (1973)",
+      "B) The elements of the basic structure are listed in Article 368 of the Constitution",
+      "C) The doctrine limits only those amendments that affect the Fundamental Rights in Part III",
+      "D) The doctrine limits the amending power of Parliament, but is not a direct test for ordinary laws"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Option (d) is correct: The basic structure doctrine, laid down in Kesavananda Bharati (1973), limits the amending power of Parliament under Article 368. Ordinary laws are tested against the Fundamental Rights and the distribution of legislative powers; in Indira Gandhi v Raj Narain (1975), the majority held that the doctrine does not apply directly to ordinary legislation.\nOption (a) is incorrect: Golaknath (1967) held that Parliament cannot amend the Fundamental Rights. The basic structure doctrine was first laid down in Kesavananda Bharati (1973), which overruled Golaknath.\nOption (b) is incorrect: The Constitution does not list the basic structure; it has been identified case by case. Clause (4) of Article 368, inserted by the 42nd Constitutional Amendment Act, 1976 to bar judicial review of amendments, was struck down in Minerva Mills (1980).\nOption (c) is incorrect: The doctrine applies to any amendment, including those not relating to Part III, such as clause (4) of Article 329A on the election of the Prime Minister, struck down in Indira Gandhi v Raj Narain (1975).",
+    "prelims_bytes": "About Basic Structure:\n• Kesavananda Bharati v State of Kerala (1973): a 13-judge Bench held by 7:6 that Parliament can amend any part of the Constitution, but not its basic structure; it overruled Golaknath (1967).\n• Indira Gandhi v Raj Narain (1975): clause (4) of Article 329A struck down; free and fair elections treated as a basic feature.\n• Minerva Mills (1980): clauses (4) and (5) of Article 368 struck down; limited amending power and judicial review held to be basic features.\n• Waman Rao (1981): the doctrine applies to amendments made after 24 April 1973, the date of the Kesavananda judgment.\n• I.R. Coelho (2007): laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure.\n• Elements identified include the supremacy of the Constitution, rule of law, separation of powers, federalism, secularism, judicial review and free and fair elections."
+  },
+  {
+    "question": "During a discussion on the right to equality under Article 14 of the Constitution of India, 'X' explained that the guarantee of equality before the law is available only to the citizens of India, and that no person, not even the President or a Governor, is exempt from it. 'Y' pointed out that Article 14 does not forbid the State from classifying persons, so long as the classification is reasonable and not arbitrary, with which 'X' did not agree.\nBased on the above, select the correct conclusion from the options given below:",
+    "options": [
+      "A) 'X' is correct about both the persons covered and the exceptions to the guarantee",
+      "B) 'X' is correct about the exceptions, but not about the persons covered",
+      "C) Only the view of 'Y' is correct",
+      "D) The views of both 'X' and 'Y' are correct"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Option (c) is correct: Article 14 guarantees equality before the law and equal protection of the laws to any person, so it covers foreigners and legal persons such as companies, and not only citizens. It is also not absolute: the President and the Governors enjoy personal immunity under Article 361. 'Y' is correct, as Article 14 forbids class legislation but permits reasonable classification, based on an intelligible differentia having a rational nexus with the object sought to be achieved. The classification must not be arbitrary (E.P. Royappa, 1974).\nOptions (a), (b) and (d) are incorrect: 'X' is wrong about both the persons covered and the exceptions to the guarantee, and wrong in rejecting reasonable classification.",
+    "prelims_bytes": "About Article 14:\n• Equality before law is a negative concept; equal protection of laws is a positive concept.\n• Anwar Ali Sarkar (1952): a classification is valid only if it rests on an intelligible differentia having a rational nexus with the object of the law.\n• Rule of law (A.V. Dicey), of which equality before the law is an element, is a part of the basic structure.\n• Doctrine of manifest arbitrariness: applied in Shayara Bano (2017) to strike down instant triple talaq, and in Navtej Singh Johar and Joseph Shine (2018)."
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: The Preamble's promise of 'equality of opportunity' is understood in India as substantive, and not merely formal equality.\nStatement II: Article 15(4) enables the State to make special provisions for the advancement of the socially and educationally backward classes, the Scheduled Castes and the Scheduled Tribes.\nStatement III: Article 51A(e) makes it a duty of every citizen to promote harmony and the spirit of common brotherhood amongst all the people of India.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement II and Statement III are correct and both of them explain Statement I",
+      "B) Both Statement II and Statement III are correct but only one of them explains Statement I",
+      "C) Only one of the Statements II and III is correct and that explains Statement I",
+      "D) Neither Statement II nor Statement III is correct"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statement I is correct: The Supreme Court has held that equality of opportunity under the Preamble and Articles 14 to 16 is substantive equality, which allows the State to treat unequals differently to bring them on a par (State of Kerala v N.M. Thomas, 1976; Indra Sawhney, 1992).\nStatement II is correct and explains Statement I: Article 15(4), inserted by the 1st Constitutional Amendment Act, 1951, permits special provisions for the backward classes, the SCs and the STs. Such protective discrimination is a means of securing substantive equality of opportunity.\nStatement III is correct but does not explain Statement I: Article 51A(e) is a Fundamental Duty that relates to the ideal of fraternity, and not to equality of opportunity.",
+    "prelims_bytes": "About Ideals of the Preamble:\n• Justice: social, economic and political.\n• Liberty of thought, expression, belief, faith and worship.\n• Equality of status and of opportunity; fraternity assuring the dignity of the individual and the unity and integrity of the Nation.\n• Protective discrimination under Articles 15(4), 15(5), 16(4) and 16(4A) is treated as a facet of equality of opportunity, and not as an exception to it."
+  },
+  {
+    "question": "Ajay and Raj are discussing the veto powers of the President of India:\n1. Ajay: \"If the President returns an ordinary Bill to Parliament for reconsideration and Parliament passes it again, he is bound to give his assent.\"\n2. Raj: \"He cannot return a Money Bill, but he can withhold his assent from a Constitutional Amendment Bill, just as from any other Bill.\"\n3. Ajay: \"The President of India cannot use a pocket veto, as the Constitution requires him to decide on a Bill within six months.\"\n4. Raj: \"If a Governor reserves a State Bill for the President and the State Legislature passes it again after reconsideration, the President is bound to give his assent.\"\nHow many of the above claims are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Claim 1 is correct: Under the proviso to Article 111, the President can return a Bill, other than a Money Bill, once for reconsideration. If Parliament passes it again, with or without amendments, he must give his assent. This is the suspensive veto.\nClaim 2 is incorrect: A Money Bill indeed cannot be returned, as it is introduced with the President's prior recommendation. But under Article 368(2), as amended by the 24th Constitutional Amendment Act, 1971, the President must give his assent to a Constitutional Amendment Bill and cannot withhold it.\nClaim 3 is incorrect: The Constitution prescribes no time limit for the President's decision on a Bill under Article 111, which gives him a pocket veto; it was used for the Indian Post Office (Amendment) Bill, 1986. The six-month period in Article 201 is the time within which a State Legislature must reconsider a Bill returned to it.\nClaim 4 is incorrect: Under Article 201, even if the State Legislature passes the reserved Bill again after reconsideration, the President is not bound to give his assent.",
+    "prelims_bytes": "About Veto Powers of the President:\n• Three vetoes: absolute (withholding assent), suspensive (returning a Bill) and pocket (taking no action); no qualified veto, which a higher majority can override, as in the USA.\n• Money Bill: the President can give or withhold assent but cannot return it; Constitutional Amendment Bill: he must give assent (24th Constitutional Amendment Act, 1971).\n• Pocket veto: used by President Zail Singh for the Indian Post Office (Amendment) Bill, 1986; absolute veto was used, for example, for the PEPSU Appropriation Bill, 1954.\n• State Bills reserved under Article 201: the President can withhold assent or, for a non-Money Bill, direct the Governor to return it; he is not bound to give assent even after reconsideration."
+  },
+  {
+    "question": "During a discussion on the use of President's Rule under Article 356 of the Constitution of India, 'A' explained that, as held by the Supreme Court in the S.R. Bommai case (1994), President's Rule is properly imposed where the Assembly is hung and the Governor, after exploring all possibilities, finds that no party or coalition is able to form a government; where the State government deliberately acts against the Constitution; or where it wilfully refuses to discharge its constitutional duties. 'B' pointed out that President's Rule can also be properly imposed where the State ministry faces serious charges of corruption and maladministration, even if the State government has not been given any prior warning to rectify itself, with which 'A' did not agree.\nBased on the above, select the correct conclusion from the options given below:",
+    "options": [
+      "A) 'A' is correct about the proper use of Article 356, and also in rejecting the view of 'B'",
+      "B) 'A' is correct about the proper use of Article 356, but not in rejecting the view of 'B'",
+      "C) The views of both 'A' and 'B' are correct",
+      "D) Only the view of 'B' is correct"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Option (a) is correct: In S.R. Bommai v Union of India (1994), the Supreme Court, drawing on the Sarkaria Commission (1988), listed the cases in which the use of Article 356 would be proper: a hung Assembly, where the Governor cannot find any party or coalition able to form a government; internal subversion, where the State government deliberately acts against the Constitution; and physical breakdown, where the government wilfully refuses to discharge its constitutional duties. 'A' is therefore correct. The Court also listed the cases of improper use: the Governor failing to probe the possibility of an alternative government; the Governor not allowing the ministry to prove its majority on the floor of the House; maladministration in the State or corruption charges against the ministry; and the State government not being given a prior warning to rectify its mistakes. So 'A' is right in rejecting the view of 'B'.\nOptions (b), (c) and (d) are incorrect: The situation described by 'B' is an improper use of Article 356, so any option that accepts the view of 'B' is wrong.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following:\n1. President\n2. Vice-President\n3. Members of the Rajya Sabha\n4. Speaker of the Lok Sabha\nThe anti-defection Law does not apply to voting in the election of how many of the above?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Points 1, 2 and 3 are correct: The Tenth Schedule disqualifies a member who votes or abstains contrary to the direction of his party only in respect of voting in the House. The President (Article 54) and the Vice-President (Article 66) are elected by an electoral college by secret ballot, outside the proceedings of the House, so a party whip has no binding force and cross-voting does not attract disqualification. Rajya Sabha elections have been held by open ballot since 2003, but in Kuldip Nayar v Union of India (2006), the Supreme Court held that voting against the party candidate does not attract disqualification under the Tenth Schedule; it may only lead to disciplinary action by the party.\nPoint 4 is incorrect: The Speaker is elected by the Lok Sabha from among its members under Article 93, and the voting takes place in the House. A member who votes contrary to the party whip in this election can be disqualified under the Tenth Schedule.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nI. Article 18 prohibits the State from conferring any title, except a military or academic distinction, and prohibits a citizen of India from accepting any title from a foreign State.\nII. The Supreme Court has held that the Bharat Ratna and the Padma awards are not titles within the meaning of Article 18, but they cannot be used as a prefix or suffix to the name of the recipient.\nIII. A person who is not a citizen but holds an office of profit or trust under the State cannot accept any title from a foreign State without the consent of the President.\nWhich of the following inferences can be drawn from the above statements?\n1. A Padma Shri awardee who prints 'Padma Shri' before his name on his letterhead acts against the ruling of the Supreme Court.\n2. An IAS officer can accept a title from a foreign State with the consent of the President.\n3. A State university does not violate Article 18 by conferring an honorary doctorate on a citizen.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Inference 1 can be drawn: Statement II says the awards cannot be used as a prefix or suffix to the name of the recipient. Writing 'Padma Shri' before one's name is such a use.\nInference 2 cannot be drawn: An IAS officer must be a citizen of India, and Statement I bars a citizen absolutely from accepting a title from a foreign State. President's consent in Statement III applies only to a non-citizen holding an office of profit or trust under the State.\nInference 3 can be drawn: Statement I exempts academic distinctions from the ban, so an honorary degree conferred by a State university does not violate Article 18.",
+    "prelims_bytes": "About Article 18:\n• State shall not confer any title, except a military or academic distinction, and a citizen shall not accept any title from a foreign State.\n• A non-citizen holding an office of profit or trust under the State needs the President's consent to accept a title from a foreign State; clause (4): no holder of such an office can accept any present, emolument or office from a foreign State without that consent.\n• National awards were discontinued in 1977 and revived in 1980; their validity was upheld by the Supreme Court in the Balaji Raghavan case.\n• Article 18 is a part of the right to equality (Articles 14-18)."
+  },
+  {
+    "question": "Consider the following statements:\nI. Article 19(1)(b) guarantees to all citizens the right to assemble peaceably and without arms, subject to reasonable restrictions in the interests of the sovereignty and integrity of India and public order.\nII. In Ramlila Maidan Incident (2012), the Supreme Court held that citizens have a fundamental right to assemble peaceably and to protest, which cannot be taken away by arbitrary executive or legislative action.\nIII. In Mazdoor Kisan Shakti Sangathan v Union of India (2018), the Supreme Court held that the right to protest is not unrestricted, and that a blanket ban on protests in a place is not justified, as the authorities have to balance the right with public order.\nWhich of the following inferences can be drawn from the above statements?\n1. The right to protest peacefully is protected as a part of the Fundamental Rights.\n2. The authorities may regulate protests in a place, but a total ban on all protests there is not justified merely for convenience.\n3. The right to assemble can be restricted only on the ground of public order.\n4. The right to assemble peaceably is available to every person in India, including foreigners.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1, 2 and 3 only",
+      "C) 1 and 2 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Statements I and II show that the right to assemble peaceably, and with it the right to protest, is protected under Article 19(1)(b).\nInference 2 can be drawn: Statement III says that the authorities have to balance the right with public order, and that a blanket ban on protests in a place is not justified.\nInference 3 cannot be drawn: Statement I itself mentions the sovereignty and integrity of India, along with public order, as grounds of restriction under Article 19(3).\nInference 4 cannot be drawn: Statement I says that the right is guaranteed to all citizens. The freedoms under Article 19 are not available to foreigners.",
+    "prelims_bytes": "About Right to Assemble:\n• Article 19(1)(b): peaceable and unarmed assembly.\n• Restrictions under Article 19(3): sovereignty, integrity and public order.\n• Section 144 of the CrPC (now Section 163 of the BNSS) can be used for prohibitory orders, but the order is subject to judicial review."
+  },
+  {
+    "question": "Consider the following statements:\nI. Article 39(b) directs the State to ensure that the ownership and control of the material resources of the community are so distributed as best to subserve the common good.\nII. In November 2024, a nine-judge Bench of the Supreme Court held that not every privately owned resource can be treated as a 'material resource of the community' under Article 39(b).\nIII. Article 31C, as upheld in the Kesavananda Bharati case (1973), protects the laws that give effect to Article 39(b) and (c) from a challenge under Articles 14 and 19.\nWhich of the following inferences can be drawn from the above statements?\n1. Statement II suggests that the State cannot treat all private property as a community resource merely by invoking Article 39(b).\n2. Statements I and III suggest that the laws that give effect to Article 39(b) are beyond the judicial review of the courts.\n3. Statements I and II suggest that some privately owned resources may qualify as material resources of the community depending on their nature.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Statement II says that not every private resource is a material resource of the community, so invoking Article 39(b) does not by itself bring all private property within the State's reach. The nine-judge Bench gave this ruling in Property Owners Association v State of Maharashtra (2024).\nInference 2 cannot be drawn: Article 31C only protects the laws from a challenge under Articles 14 and 19. In Kesavananda Bharati, the Court declared invalid its second provision, which barred judicial review, since judicial review is a basic feature.\nInference 3 can be drawn: Statement II says that 'not every' private resource is covered, which implies that some may be, depending on their nature, as Article 39(b) speaks of the 'ownership and control of material resources'.",
+    "prelims_bytes": "About Article 39(b) and (c):\n• Article 39(b): equitable distribution of material resources. Article 39(c): no concentration of wealth and means of production.\n• Article 31C (25th Constitutional Amendment Act, 1971) is an exception to Articles 14 and 19.\n• 'Where Article 31C comes in, Article 14 goes out', said the Supreme Court."
+  },
+  {
+    "question": "With reference to the effect of a Proclamation of National Emergency on the Fundamental Rights, consider the following statements:\n1. The freedoms under Article 19 are suspended automatically when a National Emergency is proclaimed on any of the grounds mentioned in Article 352.\n2. President may, by order, suspend the right to move any court for the enforcement of the rights under Articles 20 and 21.\n3. A law that restricts the Fundamental Rights during the Emergency is protected from challenge only if it contains a recital that it is made in relation to the Emergency.\n4. Every Presidential Order suspending the enforcement of the Fundamental Rights must be laid before each House of Parliament.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are four correct statements",
+      "B) There is only one correct statement, that is Statement 3",
+      "C) There are two correct statements, that include Statement 4",
+      "D) There is no correct statement"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement 1 is incorrect: Under Article 358, the rights under Article 19 are suspended automatically only when the Emergency is declared on the ground of war or external aggression, and not on the ground of armed rebellion, after the 44th Constitutional Amendment Act, 1978.\nStatement 2 is incorrect: Under Article 359, the President may suspend the right to move the courts for the enforcement of the Fundamental Rights, except those under Articles 20 and 21, after the 44th Constitutional Amendment Act, 1978.\nStatement 3 is correct: Under Article 358(2) and Article 359(1B), inserted by the 44th Constitutional Amendment Act, 1978, only those laws which contain a recital that they are made in relation to the Emergency are protected; other laws can still be challenged.\nStatement 4 is correct: Under Article 359(3), every Presidential Order suspending the enforcement of Fundamental Rights must, as soon as may be after it is made, be laid before each House of Parliament.",
+    "prelims_bytes": "About Articles 358 and 359:\n• Article 358: Article 19 is suspended automatically, in the whole country, only during an Emergency on the ground of war or external aggression.\n• Article 359: the enforcement of the rights named in the Presidential Order is suspended, in the whole or any part of the country.\n• Articles 20 and 21 cannot be suspended under Article 359 (44th Constitutional Amendment Act, 1978).\n• Under both, the suspension operates only during the Emergency, and lapses when the Emergency ends.\n• ADM Jabalpur (1976), which upheld the suspension of Article 21 during the 1975 Emergency, was overruled in K.S. Puttaswamy (2017)."
+  },
+  {
+    "question": "With reference to the 1st Constitutional Amendment Act, 1951, consider the following statements:\n1. It added the Ninth Schedule to the Constitution.\n2. It added new grounds of restrictions on the freedom of speech and expression.\n3. It reduced the voting age from 21 years to 18 years.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 2 and 3 only",
+      "B) 1 and 2 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statements 1 and 2 are correct: The 1st Constitutional Amendment Act, 1951 inserted the Ninth Schedule (Article 31B) and added the grounds of public order, friendly relations with foreign States and incitement to an offence to Article 19(2). It also inserted Article 15(4) for the backward classes.\nStatement 3 is incorrect: The voting age was reduced from 21 years to 18 years by the 61st Constitutional Amendment Act, 1988.",
+    "prelims_bytes": "About 1st Constitutional Amendment Act, 1951:\n• Passed by the provisional Parliament.\n• It was a response to the Champakam Dorairajan and Romesh Thapar cases.\n• Articles 31A and 31B protected land reform laws."
+  },
+  {
+    "question": "A Superintendent of Police is under intense media pressure to solve a high-profile murder quickly. A junior officer suggests that the two suspects be made to undergo narco-analysis and polygraph tests, although they have refused consent, arguing that the end justifies the means.\nConsider the following statements:\n1. Administering the tests without consent would violate the protection against self-incrimination and the right to personal liberty guaranteed by the Constitution.\n2. If the suspects consent, the statements made by them during narco-analysis can by themselves be admitted as evidence of guilt.\n3. The junior officer's argument reflects a consequentialist approach, which places the outcome above the rightness of the means adopted.\n4. Rejecting the suggestion would uphold the rule of law, even if it delays the investigation.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2, 3 and 4 only",
+      "C) 1, 3 and 4 only",
+      "D) 1, 2, 3 and 4"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: The involuntary administration of narco-analysis, polygraph and brain-mapping tests violates Article 20(3) of the Constitution of India, which protects an accused from being compelled to be a witness against himself, and Article 21, which protects personal liberty and mental privacy (Selvi v State of Karnataka, 2010).\nStatement 2 is incorrect: Even when the tests are voluntary, the results cannot by themselves be admitted as evidence. Only information or material discovered later with their help may be admitted, as under the provision on discovery of facts in the law of evidence (now the Bharatiya Sakshya Adhiniyam, 2023).\nStatement 3 is correct: Consequentialism judges an action by its results. The argument that the end justifies the means ignores the duty-based (deontological) view that some means are wrong whatever the outcome.\nStatement 4 is correct: The rule of law, part of the basic structure and reflected in Article 14, requires that public officials act within the law. A fair procedure is itself a requirement of good governance, even at the cost of speed.",
+    "prelims_bytes": "About Coercive Investigation Techniques:\n• Article 20(3): no person accused of an offence shall be compelled to be a witness against himself.\n• Selvi (2010): the tests may be conducted only with consent, recorded before a Judicial Magistrate, with the person having access to a lawyer.\n• The National Human Rights Commission issued guidelines on the administration of polygraph tests in 2000, which the Court directed to be followed.\n• Ethics: Gandhi held that the means must be as pure as the ends; public servants are expected to show integrity, objectivity and respect for human dignity."
+  },
+  {
+    "question": "With reference to the impeachment of the President of India, consider the following statements:\n1. The process of impeachment can be initiated in the Rajya Sabha.\n2. A resolution supported by a majority of the members present and voting, but by less than two-thirds of the total membership, is enough to impeach the President.\n3. Elected members of the State Legislative Assemblies, who take part in the election of the President, also take part in his impeachment.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Article 61(1), the charge may be preferred by either House of Parliament, so the process can begin in the Rajya Sabha as well.\nStatement 2 is incorrect: Under Article 61(2)(b), the resolution must be passed by a majority of not less than two-thirds of the total membership of the House. A majority of the members present and voting is not enough.\nStatement 3 is incorrect: Only the two Houses of Parliament take part in the impeachment. The elected members of the State Legislative Assemblies take part in the election under Article 54, but not in the impeachment.",
+    "prelims_bytes": "About Impeachment (Article 61):\n• Ground: 'violation of the Constitution', which the Constitution does not define.\n• Initiation: either House, by a resolution after fourteen days' notice signed by at least one-fourth of the total members of that House.\n• Passage: two-thirds of the total membership of the House that frames the charges; the other House investigates, and the President may appear and be represented.\n• Removal: if the other House also sustains the charges by a two-thirds majority of its total membership, the President stands removed from the date on which the resolution is passed.\n• Participation: the nominated members of both Houses take part; the elected members of the State Legislative Assemblies and of the Assemblies of Delhi and Puducherry do not.\n• No President has been impeached so far."
+  },
+  {
+    "question": "Which one of the following best reflects Rabindranath Tagore's view of nationalism?",
+    "options": [
+      "A) The nation-State, driven by commerce and power, threatens the moral and spiritual unity of humanity",
+      "B) The nation is a daily plebiscite, resting on the shared will of its people to go on living together",
+      "C) The nation is an imagined political community, made possible by the spread of print and a common language",
+      "D) Political freedom must come first, and the reform of society can safely wait until it is won"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Option (a) is correct: In his lectures on Nationalism (1917), Tagore criticised the Western nation as an organisation of politics and commerce that sacrifices the moral man for the sake of power. He opposed Western imperialism, but did not reject the West, and valued universal humanism above territorial patriotism.\nOption (b) is incorrect: The idea of the nation as a daily plebiscite was put forward by Ernest Renan (1882).\nOption (c) is incorrect: The nation as an imagined political community is the idea of Benedict Anderson (1983).\nOption (d) is incorrect: Tagore stressed social and moral regeneration along with political freedom; the view that social reform must wait was held by some others in the national movement.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following Acts:\n1. Minimum Wages Act, 1948\n2. Equal Remuneration Act, 1976\n3. Legal Services Authorities Act, 1987\n4. Unlawful Activities (Prevention) Act, 1967\nHow many of the above Acts were enacted to give effect to the Directive Principles of State Policy?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "level": "Easy",
+    "explanation": "Points 1, 2 and 3 are correct: The Minimum Wages Act (Article 43, living wage), the Equal Remuneration Act (Article 39(d), equal pay for equal work) and the Legal Services Authorities Act (Article 39A, equal justice and free legal aid) give effect to Directive Principles.\nPoint 4 is incorrect: UAPA was enacted to impose reasonable restrictions on the freedoms under Article 19 in the interests of the sovereignty and integrity of India.",
+    "prelims_bytes": "About Implementation of Directives:\n• Panchayati Raj (Article 40): 73rd Constitutional Amendment Act, 1992.\n• Article 39A: Legal Services Authorities Act, 1987.\n• Article 45 (as amended): the Right to Education through Article 21A."
+  },
+  {
+    "question": "Consider the following Fundamental Rights:\n1. Abolition of untouchability\n2. Prohibition of traffic in human beings and forced labour\n3. Equality of opportunity in matters of public employment\n4. Protection against double jeopardy\nHow many of the above can be enforced against private individuals also, besides the State?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Points 1 and 2 are correct: Article 17 abolishes untouchability and Article 23 prohibits traffic in human beings and forced labour. Both operate against private individuals as well, and are enforced through the Protection of Civil Rights Act, 1955 and the Bonded Labour System (Abolition) Act, 1976.\nPoints 3 and 4 are incorrect: Article 16 applies to employment under the State. The protection against double jeopardy under Article 20(2) applies only to prosecution and punishment by a court, and is a protection against the State.",
+    "prelims_bytes": "About Rights against Private Individuals:\n• Most Fundamental Rights are available only against the State, as defined in Article 12.\n• Article 15(2): no restriction on access to shops, public restaurants, hotels, places of entertainment, wells, tanks, bathing ghats and roads.\n• Article 17: the Untouchability (Offences) Act, 1955 was renamed the Protection of Civil Rights Act in 1976.\n• Article 23: begar and other forms of forced labour are prohibited; the Bonded Labour System (Abolition) Act, 1976 gives effect to it.\n• Article 20(2) does not bar departmental proceedings after a criminal prosecution."
+  },
+  {
+    "question": "With reference to the Financial Emergency, consider the following statements:\n1. A proclamation of Financial Emergency, once approved by both Houses of Parliament, continues indefinitely until it is revoked.\n2. During a Financial Emergency, the President may direct the reduction of the salaries and allowances of the judges of the Supreme Court and the High Courts.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Article 360(2) of the Constitution of India, a proclamation of Financial Emergency must be approved by both Houses within two months. Once approved, it continues indefinitely until it is revoked, and repeated parliamentary approval is not needed.\nStatement 2 is correct: Under Article 360(4)(b), the President may direct the reduction of the salaries and allowances of all or any class of persons serving the Union, including the judges of the Supreme Court and the High Courts.",
+    "prelims_bytes": "About Financial Emergency (Article 360):\n• Ground: a threat to the financial stability or credit of India or of any part of its territory.\n• Approval within two months by a simple majority of each House; no maximum period; it can be revoked by the President at any time without parliamentary approval.\n• Effects: directions to the States to observe canons of financial propriety; reduction of the salaries of persons serving the States; reservation of Money Bills and other Financial Bills of the States for the President; reduction of the salaries of Union employees and judges.\n• 38th Constitutional Amendment Act, 1975 made the President's satisfaction final; the 44th Constitutional Amendment Act, 1978 removed this, so it is open to judicial review.\n• It has never been proclaimed so far."
+  },
+  {
+    "question": "With reference to the President of India, consider the following statements:\n1. 42nd Constitutional Amendment Act, 1976 made the advice of the Council of Ministers binding on the President.\n2. 44th Constitutional Amendment Act, 1978 enabled the President to return the advice of the Council of Ministers for reconsideration any number of times.\n3. The courts cannot inquire into the question whether any, and if so what, advice was tendered by the Ministers to the President.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: 42nd Constitutional Amendment Act, 1976 made it obligatory for the President to act in accordance with the advice of the Council of Ministers headed by the Prime Minister, by amending Article 74(1).\nStatement 2 is incorrect: 44th Constitutional Amendment Act, 1978 allowed the President to send the advice back for reconsideration only once, but he must act in accordance with the advice tendered after reconsideration.\nStatement 3 is correct: Article 74(2) bars the courts from inquiring into the advice tendered by the ministers to the President.",
+    "prelims_bytes": "About Article 74:\n• President may require reconsideration of the advice only once.\n• The nature of the advice is not justiciable.\n• Prime Minister heads the Council of Ministers.\n• Shamsher Singh (1974): the President and the Governors are constitutional heads who act on ministerial advice, except where the Constitution gives them discretion."
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: Secularism in India does not mean a strict separation between the State and religion.\nStatement II: Article 25(2) enables the State to make Hindu religious institutions of a public character open to all classes and sections of Hindus.\nStatement III: Article 28(1) provides that no religious instruction shall be given in any educational institution wholly maintained out of State funds.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement II and Statement III are correct and both of them explain Statement I",
+      "B) Both Statement II and Statement III are correct but only one of them explains Statement I",
+      "C) Only one of the Statements II and III is correct and that explains Statement I",
+      "D) Neither Statement II nor Statement III is correct"
+    ],
+    "answer": "B",
+    "level": "Hard",
+    "explanation": "Statement I is correct: In the Western model, the State and religion are kept strictly apart, and neither interferes in the affairs of the other. Indian secularism follows principled distance: there is no State religion and all religions are treated equally, but the State may intervene in religious matters to end discrimination and bring about social reform.\nStatement II is correct and explains Statement I: Article 25(2)(a) lets the State regulate the secular activities associated with religious practice, and Article 25(2)(b) lets it provide for social welfare and reform and throw open Hindu religious institutions of a public character to all classes and sections of Hindus. Such intervention would not be possible under a strict separation.\nStatement III is correct but does not explain Statement I: Article 28(1) keeps religious instruction out of institutions wholly maintained out of State funds. It reflects the distance the State keeps from religion, not its power to intervene in religion. The word 'secular' was inserted in the Preamble by the 42nd Constitutional Amendment Act, 1976. Even earlier, the Constitution was secular in substance, as seen in Articles 25 to 28.",
+    "prelims_bytes": "About Indian Secularism:\n• Equal respect for all religions, and no State religion.\n• The State may regulate secular activities associated with religion (Article 25(2)).\n• The Supreme Court held secularism to be a basic feature (S.R. Bommai, 1994)."
+  },
+  {
+    "question": "With reference to the Constituent Assembly of India, consider the following statements:\n1. Provincial Constitution Committee and Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas were both chaired by Sardar Vallabhbhai Patel.\n2. Union Powers Committee and the States Committee were both chaired by Jawaharlal Nehru.\n3. Steering Committee and the Order of Business Committee were both chaired by Dr. Rajendra Prasad.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 2 and 3 only",
+      "B) 1 and 3 only",
+      "C) 1, 2 and 3",
+      "D) 1 and 2 only"
+    ],
+    "answer": "D",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: Sardar Patel chaired the Provincial Constitution Committee and the Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas.\nStatement 2 is correct: Jawaharlal Nehru chaired the Union Powers Committee, the Union Constitution Committee and the States Committee (Committee for Negotiating with States).\nStatement 3 is incorrect: Steering Committee was chaired by Dr. Rajendra Prasad, who also chaired the Rules of Procedure Committee and the Ad hoc Committee on the National Flag. The Order of Business Committee was chaired by K.M. Munshi.",
+    "prelims_bytes": "About Committees of the Constituent Assembly:\n• Drafting Committee: set up on 29 August 1947, seven members, chaired by Dr. B.R. Ambedkar.\n• Other committees: Order of Business Committee (K.M. Munshi); Ad hoc Committee on the National Flag (Rajendra Prasad); Committee on the Functions of the Constituent Assembly (G.V. Mavalankar).\n• Sub-committees of the Advisory Committee: Fundamental Rights (J.B. Kripalani); Minorities (H.C. Mukherjee); North-East Frontier Tribal Areas and Assam Excluded and Partially Excluded Areas (Gopinath Bardoloi); Excluded and Partially Excluded Areas other than those in Assam (A.V. Thakkar)."
+  },
+  {
+    "question": "Which one of the following provisions of the Constitution of India provides for reservation in matters of promotion, with consequential seniority, for the Scheduled Castes and the Scheduled Tribes?",
+    "options": [
+      "A) Article 15(4)",
+      "B) Article 16(4)",
+      "C) Article 16(4B)",
+      "D) Article 16(4A)"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Option (d) is correct: Article 16(4A) of the Constitution of India, inserted by the 77th Constitutional Amendment Act, 1995, enables the State to provide reservation in promotion for the SCs and STs who are not adequately represented in the services under the State. The 85th Constitutional Amendment Act, 2001 added the words 'consequential seniority'. Article 16(4A) was inserted after Indra Sawhney (1992) held that Article 16(4) does not permit reservation in promotions.\nOptions (a), (b) and (c) are incorrect: Article 15(4), added by the 1st Constitutional Amendment Act, 1951, permits special provisions for the socially and educationally backward classes, the SCs and the STs. Article 16(4) permits reservation in appointments or posts for any backward class not adequately represented in the services under the State. Article 16(4B), inserted by the 81st Constitutional Amendment Act, 2000, allows unfilled reserved vacancies of a year to be carried forward to later years, outside the 50 per cent ceiling for that year.",
+    "prelims_bytes": "About Reservation in Public Employment:\n• Indra Sawhney (1992): nine-judge Bench; 50 per cent ceiling; creamy layer among the OBCs excluded; no reservation in promotions under Article 16(4).\n• 103rd Constitutional Amendment Act, 2019 provides 10 per cent reservation for the economically weaker sections (Articles 15(6) and 16(6)); upheld in Janhit Abhiyan (2022).\n• M. Nagaraj (2006) upheld Article 16(4A); Article 16(4B) allows the carry forward of unfilled reserved vacancies."
+  },
+  {
+    "question": "Which one of the following statements about the Preamble of the Constitution of India is correct?",
+    "options": [
+      "A) It is not considered a part of the Constitution of India",
+      "B) It is not enforceable in a court of law, but it can be used to interpret the ambiguous provisions of the Constitution",
+      "C) It is the source of the legislative power of Parliament",
+      "D) It has been amended only twice since the adoption of the Constitution"
+    ],
+    "answer": "B",
+    "level": "Easy",
+    "explanation": "Option (b) is correct: The Preamble is non-justiciable, but it can help in interpreting the Constitution where the language is ambiguous.\nOption (a) is incorrect: In Kesavananda Bharati case (1973), the Court held that the Preamble is a part of the Constitution, overruling its view in the Berubari case (1960), and that it is amendable subject to the basic structure.\nOption (c) is incorrect: The Preamble is neither a source of power for the legislature nor a limitation on its powers.\nOption (d) is incorrect: The Preamble has been amended only once, by the 42nd Constitutional Amendment Act, 1976 under Article 368, which added the words 'socialist', 'secular' and 'integrity'.",
+    "prelims_bytes": "About Preamble:\n• Amended only once, by the 42nd Constitutional Amendment Act, 1976 (added 'socialist', 'secular' and 'integrity').\n• S.R. Bommai (1994) also treated the Preamble as part of the Constitution.\n• LIC of India v Consumer Education and Research Centre (1995): part of the Constitution."
+  },
+  {
+    "question": "Consider the following matters:\n1. Election of the President\n2. Extent of the executive power of the Union and the States\n3. Abolition of the Legislative Council of a State\n4. Acquisition and termination of citizenship\n5. Manner of election of the Vice-President\nHow many of the above can be amended by a special majority of Parliament and the ratification by the legislatures of not less than one-half of the States under Article 368(2)?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Points 1 and 2 are correct: The manner of the election of the President (Articles 54 and 55) and the extent of the executive power of the Union and the States (Articles 73 and 162) are among the matters which need ratification by half of the State legislatures.\nPoints 3, 4 and 5 are incorrect: Abolition or creation of Legislative Councils (Article 169) and the acquisition and termination of citizenship (Article 11) can be done by Parliament by a simple majority, and are not amendments under Article 368. Election of the Vice-President (Article 66) is not listed in the proviso to Article 368(2); it can be amended by a special majority of Parliament alone, unlike the election of the President.",
+    "prelims_bytes": "About Article 368:\n• Three types: simple majority, special majority, and special majority with ratification by half of the States.\n• Other matters needing ratification: the Supreme Court and High Courts, the representation of States in Parliament, Article 368 itself, the Seventh Schedule lists and the GST Council (Article 279A).\n• The President must give assent to an amendment Bill (24th Constitutional Amendment Act, 1971)."
+  },
+  {
+    "question": "A State government decides to provide free meals to all school children and finances the scheme by imposing an additional tax on high incomes. Which one of the following best describes the values involved in this decision?",
+    "options": [
+      "A) It promotes the liberty of all citizens equally, without restricting any value",
+      "B) It secures equality of opportunity, but violates the right of high-income earners to equality before the law",
+      "C) It promotes fraternity, but violates the equality of opportunity of the poor",
+      "D) It advances economic justice, but restricts the economic liberty of high-income earners"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Option (d) is correct: Free meals financed by taxing high incomes promote social and economic justice and equality for the poor. The tax, however, limits the economic liberty of the high-income earners. Values such as liberty, equality and justice may thus pull in different directions, and a balance has to be struck. Article 38(2) also directs the State to strive to minimise inequalities in income.\nOptions (a), (b) and (c) are incorrect: Taxing high incomes at a higher rate is a reasonable classification permitted under Article 14, so it does not violate equality before the law; the scheme in fact improves the equality of opportunity of the poor. It is also wrong to say that no value is restricted.",
+    "prelims_bytes": "About Values in the Preamble:\n• Justice, liberty, equality and fraternity are the ideals of the Preamble.\n• Directive Principles ask the State to reduce inequalities of income.\n• A balance between the rights of individuals and the welfare of society is the aim."
+  },
+  {
+    "question": "Consider the following changes in the names of States:\n1. Mysore to Karnataka\n2. Orissa to Odisha\n3. Madras to Tamil Nadu\n4. Uttaranchal to Uttarakhand\nWhich one of the following is the correct chronological order of the above changes?",
+    "options": [
+      "A) 1-3-4-2",
+      "B) 3-1-4-2",
+      "C) 3-1-2-4",
+      "D) 1-3-2-4"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Option (b) is correct: The correct order is Madras to Tamil Nadu (1969), Mysore to Karnataka (1973), Uttaranchal to Uttarakhand (2007) and Orissa to Odisha (2011).\nPoint 3: Madras State was renamed Tamil Nadu by the Madras State (Alteration of Name) Act, 1968, with effect from 14 January 1969.\nPoint 1: Mysore was renamed Karnataka by the Mysore State (Alteration of Name) Act, 1973, with effect from 1 November 1973.\nPoints 4 and 2: Uttaranchal was renamed Uttarakhand with effect from 1 January 2007. Orissa was renamed Odisha by the Orissa (Alteration of Name) Act, 2011, and the 96th Constitutional Amendment Act, 2011 changed 'Oriya' to 'Odia' in the Eighth Schedule.",
+    "prelims_bytes": "About Renaming of States:\n• Parliament can change the name of a State by law under Article 3(e), by a simple majority.\n• The Bill needs the recommendation of the President, who must refer it to the State Legislature for its views; the views are not binding.\n• Such a law is not an amendment under Article 368 (Article 4)."
+  },
+  {
+    "question": "With reference to the ordinance-making power of the President, consider the following statements:\n1. President can promulgate an ordinance even when one House of Parliament is in session.\n2. An ordinance ceases to operate at the expiration of six weeks from the reassembly of Parliament, unless disapproved earlier.\n3. An ordinance can be issued to amend the Constitution.\n4. The satisfaction of the President in promulgating an ordinance is immune from judicial review.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 3 only",
+      "C) 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Article 123(1) of the Constitution of India, the President can promulgate an ordinance except when both Houses are in session, so an ordinance can be issued when only one House is in session. The Governor has a similar power under Article 213.\nStatement 2 is correct: Under Article 123(2)(a), an ordinance ceases to operate six weeks after the reassembly of Parliament, or earlier if both Houses pass resolutions disapproving it. If the Houses reassemble on different dates, the six weeks run from the later date, so the maximum life is six months and six weeks.\nStatement 3 is incorrect: The ordinance-making power is co-extensive with the legislative power of Parliament (Article 123(3)), and the Constitution can be amended only under Article 368, so an ordinance cannot amend it.\nStatement 4 is incorrect: 38th Constitutional Amendment Act, 1975 made the President's satisfaction final, but the 44th Constitutional Amendment Act, 1978 removed this. In Krishna Kumar Singh (2017), the Supreme Court held that the satisfaction is open to judicial review, and that the re-promulgation of ordinances is a fraud on the Constitution.",
+    "prelims_bytes": "About Ordinances:\n• Article 123: President; Article 213: Governor.\n• D.C. Wadhwa (1987) and Krishna Kumar Singh (2017): re-promulgation is a fraud on the Constitution; rights and liabilities created under a lapsed ordinance do not automatically survive (the 'enduring rights' theory was rejected in Krishna Kumar Singh).\n• An ordinance must be laid before the legislature on its reassembly."
+  },
+  {
+    "question": "With reference to Section 6A of the Citizenship Act, 1955, consider the following statements:\n1. It lays down a scheme of citizenship for migrants to Assam that differs from the general provisions of the Citizenship Act, 1955.\n2. A person of Indian origin who came to Assam from Bangladesh in 1970 could become a citizen only after registration.\n3. A person who came to Assam from Bangladesh after 25 March 1971 can claim citizenship under Section 6A.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are three correct statements",
+      "B) There is only one correct statement, that is Statement 3",
+      "C) There are two correct statements, that include Statement 1",
+      "D) There is no correct statement"
+    ],
+    "answer": "C",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Section 6A, inserted in 1985 to give effect to the Assam Accord, is a special provision for Assam alone. Parliament enacted it under its power under Article 11. In October 2024, a Constitution Bench of the Supreme Court upheld its validity by a majority of 4:1.\nStatement 2 is correct: Persons of Indian origin who came to Assam from Bangladesh before 1 January 1966 are deemed citizens, while those who came between 1 January 1966 and 25 March 1971 become citizens only after registration and a period of residence. A person who came in 1970 falls in this group.\nStatement 3 is incorrect: Section 6A covers only those who came before 25 March 1971. A person who came later is an illegal migrant and cannot claim citizenship under Section 6A.",
+    "prelims_bytes": "About Section 6A:\n• Cut-off date for Assam: 25 March 1971.\n• Constitution's own cut-off for those who migrated from Pakistan: 19 July 1948 (Article 6).\n• 2019 amendment (CAA) has a cut-off of 31 December 2014 for certain communities."
+  },
+  {
+    "question": "With reference to the election of the President of India, consider the following statements:\n1. Value of the vote of an elected member of a State Legislative Assembly is worked out by dividing the population of the State by the total number of its elected members, and then dividing the quotient by 1,000.\n2. Value of the vote of an elected Member of Parliament is fixed at 708 by the Constitution.\n3. Disputes regarding the election are decided by the Supreme Court.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are three correct statements",
+      "B) There is only one correct statement, that is Statement 1",
+      "C) There are two correct statements, that include Statement 3",
+      "D) There is no correct statement"
+    ],
+    "answer": "C",
+    "level": "Hard",
+    "explanation": "Statement 1 is correct: Under Article 55(2), the value of the vote of an elected member of a State Legislative Assembly is the population of the State divided by the total number of its elected members, further divided by 1,000. This brings uniformity of representation among the States.\nStatement 2 is incorrect: The Constitution does not fix any number. Under Article 55(2), the value of the vote of an elected Member of Parliament is the total value of the votes of all the elected members of the State and Union Territory Legislative Assemblies divided by the total number of elected members of Parliament. This brings parity between the States and the Union.\nStatement 3 is correct: Under Article 71, all doubts and disputes in connection with the election of the President are inquired into and decided by the Supreme Court, and the election cannot be called in question on the ground of any vacancy among the members of the electoral college.",
+    "prelims_bytes": "About Election of President:\n• Article 54: the electoral college consists of the elected members of both Houses of Parliament, of the State Legislative Assemblies, and of the Legislative Assemblies of Delhi and Puducherry (70th Constitutional Amendment Act, 1992).\n• Article 55: uniformity among the States and parity between the States and the Union; proportional representation by means of the single transferable vote; voting by secret ballot.\n• Nominated members of Parliament and of the State Legislative Assemblies, and members of the State Legislative Councils, do not take part.\n• Article 71: if the election is declared void, acts done by the President before the decision remain valid."
+  },
+  {
+    "question": "During a discussion on the protection in respect of conviction for offences under Article 20 of the Constitution of India, 'X' explained that Article 20(1) prohibits the retrospective operation of both criminal and civil laws, so that no law can impose a liability for an act done in the past. 'Y' pointed out that the protections under Article 20 are available to all persons, including foreigners and companies, and not only to citizens, with which 'X' did not agree.\nBased on the above, select the correct conclusion from the options given below:",
+    "options": [
+      "A) 'X' is correct about Article 20(1), and also in rejecting the view of 'Y'",
+      "B) 'X' is correct about Article 20(1), but not in rejecting the view of 'Y'",
+      "C) The views of both 'X' and 'Y' are correct",
+      "D) Only the view of 'Y' is correct"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Option (d) is correct: Article 20(1) of the Constitution of India bars only ex post facto criminal laws: no person can be convicted except for violating a law in force when the act was committed, or be given a penalty greater than that under the law then in force. It does not bar the retrospective operation of civil or tax laws. 'Y' is correct, as Article 20 is available to any person, whether a citizen, a foreigner or a legal person such as a company.\nOption (a) is incorrect: 'X' is wrong about the scope of Article 20(1), and wrong in rejecting the view of 'Y'.\nOption (b) is incorrect: 'X' is wrong about Article 20(1), which covers only criminal laws.\nOption (c) is incorrect: Since the view of 'X' on Article 20(1) is wrong, the views of both cannot be correct.",
+    "prelims_bytes": "About Article 20:\n• Article 20(1): no ex post facto criminal law; the bar applies only to conviction or sentence, not to the procedure of trial.\n• Article 20(2): no person shall be prosecuted and punished for the same offence more than once (double jeopardy).\n• Article 20(3): no person accused of an offence shall be compelled to be a witness against himself.\n• Articles 20 and 21 cannot be suspended even during a National Emergency (Article 359)."
+  },
+  {
+    "question": "With reference to the pardoning power of the President of India, consider the following statements:\n1. President can pardon a sentence of death, whether the offence is against a Union law or a State law.\n2. President can pardon a sentence awarded by a court martial.\n3. While deciding a mercy petition, the President acts on the advice of the Council of Ministers.\n4. A person whose mercy petition is under consideration has a right to an oral hearing before the President.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 4 only",
+      "B) 1, 2 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2, 3 and 4"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Article 72(1)(c) of the Constitution of India, the President can pardon in all cases where the sentence is a sentence of death, whatever the law under which the offence was committed. The Governor, under Article 161, cannot pardon a death sentence.\nStatement 2 is correct: Under Article 72(1)(a), the President can pardon, reprieve, respite, remit, suspend or commute a sentence awarded by a court martial.\nStatement 3 is correct: The President exercises the power on the advice of the Council of Ministers under Article 74 (Maru Ram, 1981). The decision can be reviewed by the courts on limited grounds such as arbitrariness or mala fides (Epuru Sudhakar, 2006).\nStatement 4 is incorrect: In Kehar Singh v Union of India (1989), the Supreme Court held that the petitioner has no right to an oral hearing before the President, and that the President need not give reasons for the decision.",
+    "prelims_bytes": "About Pardoning Power:\n• President (Article 72): offences against Union laws, sentences by a court martial and all death sentences.\n• Pardon: removes both the sentence and the conviction.\n• Commutation: substitutes a lighter form of punishment.\n• Remission: reduces the period of the sentence without changing its character.\n• Respite: awards a lesser sentence on special grounds such as pregnancy.\n• Reprieve: stays the execution of a sentence pending a pardon or commutation.\n• Power is exercised on the advice of the Council of Ministers; it is an executive power, independent of the judiciary, and the petitioner has no right to an oral hearing.\n• The decision is open to judicial review only on limited grounds, such as arbitrariness, mala fides or irrelevant considerations.\n• Unexplained and inordinate delay in deciding a mercy petition can be a ground for commuting a death sentence (Shatrughan Chauhan, 2014)."
+  },
+  {
+    "question": "A State law permits every person to profess and practise his religion, but bans religious processions that disturb public order.\nWhich one of the following best explains the law in terms of the idea of liberty in the Preamble of the Constitution of India?",
+    "options": [
+      "A) The ban violates the Preamble, since liberty means the absence of any restraint",
+      "B) The ban is consistent with the Preamble, since liberty is not absolute and can be reasonably restricted in the interest of public order",
+      "C) The Preamble secures liberty of thought and expression, but not of worship",
+      "D) The idea of liberty in the Preamble applies only to the political rights of citizens"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Option (b) is correct: The Preamble secures liberty of thought, expression, belief, faith and worship. Liberty does not mean the absence of all restraint; the Fundamental Rights that give it effect, such as Articles 19 and 25, are subject to reasonable restrictions in the interest of public order, morality and health.\nOptions (a), (c) and (d) are incorrect: Unrestricted liberty would amount to licence and threaten public order. The Preamble expressly includes liberty of faith and worship, and it is not confined to the political rights of citizens.",
+    "prelims_bytes": "About Liberty in Preamble:\n• The ideals of liberty, equality and fraternity were taken from the French Revolution, and justice (social, economic and political) from the Russian Revolution.\n• Liberty is given effect by Articles 19 to 22 and 25 to 28, each subject to reasonable restrictions.\n• Preamble's text is based on the Objectives Resolution moved by Nehru (13 December 1946)."
+  },
+  {
+    "question": "With reference to the right to menstrual health of girl students in India, consider the following statements:\n1. Right to menstrual health has been recognised as a part of the right to life under Article 21.\n2. Absence of separate toilets for girls in schools has been held to violate the right to free and compulsory education under Article 21A.\n3. Obligation for the government to provide free sanitary napkins to girl students extends only to government and government-aided schools, and not to private schools.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: In January 2026, the Supreme Court held that the right to life under Article 21 includes the right to menstrual health, as access to safe and affordable menstrual hygiene measures is linked to the dignity, privacy and health of the girl child.\nStatement 2 is correct: The Court held that the lack of separate, functional toilets and sanitary products is a barrier to education. It violates Article 21A and the Right of Children to Free and Compulsory Education Act, 2009, and also denies girls equality of opportunity under Article 14.\nStatement 3 is incorrect: The Court directed all States and Union Territories to provide free oxo-biodegradable sanitary napkins to girl students in all schools, including private schools, and to set up menstrual hygiene corners with spare uniforms, innerwear and disposal bags.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following features of the Constitution of India:\n1. Procedure established by law\n2. Concurrent List\n3. Suspension of Fundamental Rights during an Emergency\n4. Fundamental Duties\nHow many of the above features have been borrowed from the Constitution of Japan?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Point 1 is correct: The phrase 'procedure established by law' in Article 21 of the Constitution of India was borrowed from the Constitution of Japan. The framers preferred it to the American 'due process of law'; the Supreme Court later read a fair, just and reasonable procedure into it in Maneka Gandhi (1978).\nPoints 2, 3 and 4 are incorrect: The Concurrent List was borrowed from Australia, the suspension of Fundamental Rights during an Emergency from the Weimar Constitution of Germany, and the Fundamental Duties from the Constitution of the erstwhile USSR.",
+    "prelims_bytes": "About Borrowed Features of the Constitution:\n• Government of India Act, 1935: federal scheme, office of Governor, judiciary, Public Service Commissions, emergency provisions and administrative details.\n• Britain: parliamentary government, rule of law, legislative procedure, single citizenship, cabinet system, prerogative writs and bicameralism.\n• USA: Fundamental Rights, independence of the judiciary, judicial review, impeachment of the President, removal of judges and the post of Vice-President.\n• Ireland: Directive Principles, nomination of members to the Rajya Sabha and the method of election of the President.\n• Canada: federation with a strong Centre, residuary powers with the Centre, appointment of Governors by the Centre and the advisory jurisdiction of the Supreme Court.\n• Australia: Concurrent List, freedom of trade and commerce, and joint sitting of the two Houses of Parliament.\n• Others: Weimar Germany (suspension of Fundamental Rights during an Emergency); USSR (Fundamental Duties); France (republic and the ideals of liberty, equality and fraternity); South Africa (procedure for amendment); Japan (procedure established by law)."
+  },
+  {
+    "question": "Dr. B.R. Ambedkar was elected to the Constituent Assembly in 1946 from Bengal. After the Partition, he was elected again from:",
+    "options": [
+      "A) Madras",
+      "B) the United Provinces",
+      "C) the Central Provinces and Berar",
+      "D) Bombay"
+    ],
+    "answer": "D",
+    "level": "Easy",
+    "explanation": "Option (d) is correct: After the Partition, the seat from Bengal went to Pakistan, and Ambedkar was elected again, from Bombay, in 1947.\nOptions (a), (b) and (c) are incorrect: He was not elected from these provinces.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following matters:\n1. Making provision for the reservation of posts in favour of any backward class of citizens not adequately represented in the services under the State\n2. Prescribing punishment for the practice of untouchability\n3. Determining the manner in which free and compulsory education is to be provided to children of six to fourteen years\n4. Empowering a court other than the Supreme Court and the High Courts to issue writs\nIn how many of the above matters can only Parliament, and not the State Legislatures, make laws?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Matters 2 and 4 are reserved for Parliament: Under Article 35, only Parliament can make laws prescribing punishment for acts declared offences under Part III, such as untouchability (Article 17) and traffic in human beings and forced labour (Article 23), and empowering other courts to issue writs (Article 32(3)). Parliament alone can also prescribe residence as a condition for employment (Article 16(3)) and restrict the Fundamental Rights of the armed forces and during martial law (Articles 33 and 34).\nMatters 1 and 3 are not reserved for Parliament: Article 16(4) and Article 21A refer to the 'State', which includes the Government and the Legislature of each State. So a State can also provide for reservation in its services and lay down the manner of providing free and compulsory education.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the parliamentary and presidential forms of government, consider the following statements:\n1. In the parliamentary system, the head of the government is elected directly by the people.\n2. In the parliamentary system, the Council of Ministers is collectively responsible to the legislature.\n3. In the presidential system, the ministers are not members of the legislature.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 2 and 3 only",
+      "B) 1 and 3 only",
+      "C) 1 and 2 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is incorrect: In the parliamentary system, the head of the government is the leader of the majority party in the lower House, and is not directly elected by the people.\nStatement 2 is correct: Collective responsibility to the legislature is the bedrock of the parliamentary system (Article 75(3)).\nStatement 3 is correct: In the presidential system, the ministers (secretaries) are not members of the legislature, whereas in the parliamentary system they are drawn from it.",
+    "prelims_bytes": "About Parliamentary System:\n• Fusion of the legislature and the executive.\n• Dual executive: nominal head and real head.\n• Features include the rule of the majority party and the dissolution of the lower House."
+  },
+  {
+    "question": "With reference to the National Emergency, consider the following statements:\n1. Proclamation of 1962 was made on the ground of external aggression.\n2. No proclamation of National Emergency was in operation during the Indo-Pakistan war of 1965.\n3. Proclamation of June 1975 was made while the proclamation of 1971 was still in operation.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 1 and 3 only"
+    ],
+    "answer": "D",
+    "level": "Easy",
+    "explanation": "Statement 1 is correct: The first proclamation was made in October 1962 on the ground of external aggression, in the wake of the Chinese aggression in the North-East Frontier Agency (NEFA).\nStatement 2 is incorrect: The proclamation of 1962 remained in operation till January 1968, so it was in force during the Indo-Pakistan war of 1965, and no fresh proclamation was made then.\nStatement 3 is correct: The second proclamation, made in December 1971 on the ground of external aggression (war with Pakistan), was still in operation when the third was made in June 1975 on the ground of internal disturbance. Both were revoked in March 1977.",
+    "prelims_bytes": "About National Emergency:\n• Grounds: war or external aggression ('external emergency'), or armed rebellion (internal emergency'); it can be proclaimed even before the actual occurrence, if there is an imminent danger.\n• 'Armed rebellion' replaced internal disturbance' by the 44th Constitutional Amendment Act, 1978.\n• President can proclaim it only on the written recommendation of the Cabinet (44th Constitutional Amendment Act, 1978); it may cover the whole of India or only a part of it (42nd Constitutional Amendment Act, 1976).\n• Approval: by both Houses of Parliament within one month, by a special majority; it then continues for six months and can be extended indefinitely, with approval every six months.\n• Revocation: the President must revoke it if the Lok Sabha passes a resolution disapproving its continuation; one-tenth of the members of the Lok Sabha can seek a special sitting for this.\n• Effects: Parliament can make laws on State List subjects, the Centre can give directions to the States on any matter, and the term of the Lok Sabha can be extended by one year at a time.\n• Fundamental Rights: Article 19 is suspended automatically only when the ground is war or external aggression (Article 358); the enforcement of other rights, except Articles 20 and 21, can be suspended by a Presidential order (Article 359)."
+  },
+  {
+    "question": "With reference to the loss of Indian citizenship under the Citizenship Act, 1955, consider the following statements:\n1. When a person renounces Indian citizenship, every minor child of that person also ceases to be a citizen of India.\n2. A citizen of India who voluntarily acquires the citizenship of another country ceases to be a citizen of India.\n3. Central Government can deprive a citizen by birth of Indian citizenship if it was obtained by fraud.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under Section 8 of the Citizenship Act, 1955, when a person renounces Indian citizenship, every minor child of that person also ceases to be a citizen. The child may, within one year of attaining full age, declare that he wishes to resume Indian citizenship.\nStatement 2 is correct: Under Section 9, a citizen who voluntarily acquires the citizenship of another country ceases to be a citizen of India. This termination does not apply during a war in which India is engaged, until the Central Government directs otherwise.\nStatement 3 is incorrect: Deprivation under Section 10 applies only to citizens by registration or naturalisation, and not to citizens by birth. The Central Government can deprive such a person if the citizenship was obtained by fraud, false representation or concealment of a material fact.",
+    "prelims_bytes": "About Loss of Citizenship:\n• Renunciation (Section 8): a voluntary declaration by a citizen of full age and capacity; it is not registered during a war in which India is engaged.\n• Termination (Section 9): by operation of law, on voluntarily acquiring the citizenship of another country.\n• Deprivation (Section 10): by an order of the Central Government, on grounds such as fraud, disloyalty to the Constitution, unlawful trade or communication with an enemy during a war, or imprisonment for two years within five years of registration or naturalisation.\n• Article 11: Parliament may make any law on the acquisition and termination of citizenship; India follows single citizenship."
+  },
+  {
+    "question": "In John Rawls' theory of justice, the 'veil of ignorance' refers to a situation in which",
+    "options": [
+      "A) the State conceals the information about the income of citizens from the public",
+      "B) the courts decide cases without knowing the identity of the parties",
+      "C) citizens vote without knowing the programmes of the political parties",
+      "D) individuals choose the principles of justice without knowing their own class, talents or position in society"
+    ],
+    "answer": "D",
+    "level": "Medium",
+    "explanation": "Option (d) is correct: Rawls asks us to imagine that people decide the principles of a just society behind a veil of ignorance, not knowing their own place in society, class, abilities or beliefs. This, he argues, leads them to choose fair principles.\nOptions (a), (b) and (c) are incorrect: None of them describes the thought experiment.",
+    "prelims_bytes": "About Rawls:\n• 'A Theory of Justice' (1971).\n• He argued for fair equality of opportunity, and inequalities only if they benefit the worst-off.\n• The idea helps in thinking about impartial rules."
+  },
+  {
+    "question": "Consider the following statements about the writ jurisdiction:\n1. Supreme Court can issue writs under Article 32 for the enforcement of Fundamental Rights.\n2. High Courts can issue writs under Article 226 for the enforcement of the Fundamental Rights and for any other purpose.\n3. Parliament can empower any other court to issue writs under Article 32(3).\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are three correct statements",
+      "B) There is only one correct statement, that is Statement 3",
+      "C) There are two correct statements, that include Statement 1",
+      "D) There is no correct statement"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statements 1, 2 and 3 are correct: The Supreme Court's power under Article 32 is for the Fundamental Rights only, and not for ordinary legal rights, while the High Courts' power under Article 226 is wider. Parliament may empower any other court, without prejudice to the powers of the Supreme Court and the High Courts, to issue writs within its local limits.",
+    "prelims_bytes": "About Writs:\n• Habeas corpus, mandamus, prohibition, certiorari and quo warranto.\n• Article 32 is itself a Fundamental Right (Ambedkar called it the 'heart and soul' of the Constitution).\n• Supreme Court can issue writs against private persons for some rights, such as Articles 17 and 23."
+  },
+  {
+    "question": "Consider the following federal countries:\n1. USA\n2. Australia\n3. Canada\n4. India\nHow many of the above give equal representation to each constituent unit in the upper House of the federal legislature?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Points 1 and 2 are correct: In the USA, each State has two Senators, and in Australia each State has twelve Senators, irrespective of population.\nPoints 3 and 4 are incorrect: In Canada, the Senate seats are distributed by region and not equally to each province. In India, the representation of the States in the Rajya Sabha is based on population. Seats in the Rajya Sabha are allotted under Article 80 and the Fourth Schedule.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "'X', an Overseas Citizen of India (OCI) cardholder settled in Canada, plans to spend a few years in India. Consider the following:\n1. Buying a residential flat in Mumbai\n2. Buying agricultural land in Punjab\n3. Contesting an election to the Lok Sabha\n4. Visiting a national park at the entry fee charged to Indian nationals\n5. Applying for registration as a citizen of India after being an OCI cardholder for five years and residing in India for twelve months\nHow many of the above can 'X' do?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Points 1, 4 and 5 can be done: Under the MHA notification of 2021, an OCI cardholder has parity with NRIs in buying immovable property other than agricultural land, and parity with Indian nationals in entry fees to national parks and monuments. Under Section 5(1)(g) of the Citizenship Act, 1955, a person registered as an OCI cardholder for five years and ordinarily resident in India for twelve months can apply for registration as a citizen.\nPoints 2 and 3 cannot be done: OCI cardholders cannot acquire agricultural land, farm houses or plantation property. An OCI cardholder is not a citizen, so cannot vote or contest elections to Parliament or a State Legislature.",
+    "prelims_bytes": "About OCI:\n• Introduced by the Citizenship (Amendment) Act, 2005 (Section 7A of the Citizenship Act, 1955); the PIO card scheme was merged with it in 2015.\n• Gets a multiple-entry, life-long visa; parity with NRIs in buying immovable property other than agricultural land; parity with Indian nationals in domestic airfares and in entry fees to national parks, sanctuaries and monuments.\n• Needs special permission for research, missionary, mountaineering or journalistic work and for visiting protected or restricted areas (2021 notification).\n• Cannot vote, be a member of a legislature, hold constitutional posts or, ordinarily, government jobs, or buy agricultural land, farm houses or plantations.\n• May apply for registration as a citizen after five years as an OCI cardholder and twelve months of ordinary residence in India (Section 5(1)(g) of the Citizenship Act, 1955)."
+  },
+  {
+    "question": "Consider the following:\n1. Effective access to justice\n2. Reservation in promotions\n3. Free and fair elections\n4. Legislative Councils in the States\nHow many of the above have been held by the Supreme Court to be a part of the basic structure of the Constitution?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Points 1 and 3 are correct: Effective access to justice has been recognised as a basic feature since the Central Coal Fields case (1980), and the Court has since treated access to justice as a part of Articles 14 and 21 (Anita Kushwaha, 2016). Free and fair elections were held to be a basic feature in Indira Gandhi v Raj Narain (1975).\nPoints 2 and 4 are incorrect: In M. Nagaraj (2006), the Supreme Court upheld Article 16(4A) as an enabling provision: the State may provide reservation in promotions, but is not bound to, so it is not a basic feature. Legislative Councils can be created or abolished by Parliament under Article 169 by a simple majority, and such a law is not even deemed an amendment under Article 368.",
+    "prelims_bytes": "About Elements of the Basic Structure:\n• The Constitution of India does not define the basic structure; the Supreme Court has identified its elements case by case since Kesavananda Bharati (1973).\n• Elements include the supremacy of the Constitution; the sovereign, democratic and republican nature of the polity; the secular and federal character; separation of powers; unity and integrity of the nation.\n• Also included: judicial review; independence of the judiciary; rule of law; parliamentary system; free and fair elections; principle of equality; harmony between the Fundamental Rights and the Directive Principles.\n• Also included: limited power of Parliament to amend the Constitution; effective access to justice; the powers of the Supreme Court under Articles 32, 136, 141 and 142."
+  },
+  {
+    "question": "Consider the following States:\n1. Haryana\n2. Nagaland\n3. Goa\n4. Sikkim\nHow many of the above States were formed by separating territory from an existing State of the Indian Union?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Points 1 and 2 are correct: Haryana was carved out of Punjab in 1966, and Nagaland was carved out of Assam in 1963. Parliament made both changes by law under Article 3, which empowers it to form a new State by separation of territory from any State.\nPoints 3 and 4 are incorrect: Goa became a State in 1987 from the Union Territory of Goa, Daman and Diu, formed after its liberation from Portuguese rule in 1961. Sikkim, earlier an Indian protectorate, became an associate State by the 35th Constitutional Amendment Act, 1974 and a full-fledged State by the 36th Constitutional Amendment Act, 1975.",
+    "prelims_bytes": "About Evolution of States and Union Territories:\n• 1950: four categories of States, namely Part A (9), Part B (9), Part C (10) and Part D (1).\n• 1953: Andhra State, the first State formed on a linguistic basis, was carved out of Madras.\n• Fazl Ali Commission (1953-55) recommended reorganisation broadly on linguistic lines; the States Reorganisation Act and the 7th Constitutional Amendment Act, 1956 created 14 States and 6 Union Territories and ended the four-fold classification.\n• 1960: Bombay was divided into Maharashtra and Gujarat; 1963: Nagaland; 1966: Haryana carved out of Punjab, with Chandigarh as a Union Territory.\n• 1971: Himachal Pradesh; 1972: Manipur, Tripura and Meghalaya; 1975: Sikkim; 1987: Mizoram, Arunachal Pradesh and Goa.\n• 2000: Chhattisgarh, Uttarakhand and Jharkhand; 2014: Telangana carved out of Andhra Pradesh.\n• 2019: Jammu and Kashmir reorganised into two Union Territories; 2020: Dadra and Nagar Haveli and Daman and Diu merged into one Union Territory."
+  },
+  {
+    "question": "With reference to the cultural and educational rights under the Constitution of India, consider the following statements:\n1. Protection under Article 29(1) is available to any section of citizens having a distinct language, script or culture, and not only to minorities.\n2. Right to establish and administer educational institutions of their choice under Article 30 is available only to religious and linguistic minorities.\n3. A minority educational institution receiving aid from the State cannot be compelled to admit any student from outside the minority community.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Article 29(1) protects any section of citizens residing in India having a distinct language, script or culture. The Supreme Court has held that its scope is not limited to minorities, as the words 'section of citizens' can include the majority also.\nStatement 2 is correct: The right under Article 30(1) to establish and administer educational institutions of their choice is given only to minorities, whether religious or linguistic.\nStatement 3 is incorrect: Under Article 29(2), no citizen can be denied admission into an institution maintained or aided by the State on grounds only of religion, race, caste or language. So an aided minority institution cannot keep out all students from outside the community, though it may reserve a reasonable share of seats for its own community.",
+    "prelims_bytes": "About Cultural and Educational Rights:\n• Article 29(1): any section of citizens having a distinct language, script or culture has the right to conserve it; Article 29(2): no citizen can be denied admission into a State-maintained or State-aided institution on grounds only of religion, race, caste or language.\n• Article 30(1): all minorities, religious or linguistic, can establish and administer educational institutions of their choice; Article 30(2): the State shall not discriminate against them in granting aid.\n• Article 30(1A): added by the 44th Constitutional Amendment Act, 1978, when the right to property was removed from Part III.\n• The term 'minority' is not defined in the Constitution; minority status for Article 30 is determined State-wise."
+  },
+  {
+    "question": "With reference to the effects of a Proclamation of National Emergency, consider the following statements:\n1. Parliament can extend the term of the Lok Sabha by law for one year at a time.\n2. The extension of the term of the Lok Sabha can continue for up to one year after the Emergency has ceased to operate.\n3. A law made by Parliament on a State List subject during the Emergency ceases to have effect six months after the Emergency has ceased to operate.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Under the proviso to Article 83(2), while a Proclamation of Emergency is in operation, Parliament may by law extend the normal term of the Lok Sabha by one year at a time. The term of a State Legislative Assembly can be extended in the same way under Article 172(1).\nStatement 2 is incorrect: The extension cannot continue beyond a period of six months after the Proclamation has ceased to operate, and not one year.\nStatement 3 is correct: Under Article 250(2), a law made by Parliament on a State List subject during the Emergency ceases to have effect on the expiration of six months after the Proclamation has ceased to operate, except as respects things done before that period.",
+    "prelims_bytes": "About Effects of the Emergency:\n• Legislative relations: Parliament can make laws on any subject in the State List (Article 250); such laws cease to have effect six months after the Emergency ends.\n• Executive relations: the Union can give directions to a State on any matter (Article 353).\n• Lok Sabha term: can be extended by one year at a time, but not beyond six months after the Emergency ends (Article 83(2)); the same applies to the State Legislative Assemblies (Article 172(1)).\n• Financial relations: the President can modify the distribution of revenues between the Centre and the States (Article 354); the order continues till the end of the financial year in which the Emergency ends and must be laid before each House of Parliament.\n• The term of the fifth Lok Sabha (1971-77) was extended twice, by one year each time, during the Emergency of 1975."
+  },
+  {
+    "question": "Consider the following statements:\nI. Article 44 directs the State to endeavour to secure for the citizens a uniform civil code throughout the territory of India.\nII. Uttarakhand Uniform Civil Code Act, 2024 does not apply to the members of the Scheduled Tribes.\nIII. The Constitution provides special protections for the customary laws of the tribal communities in certain areas, such as under the Sixth Schedule and Article 371A.\nWhich of the following inferences can be drawn from the above statements?\n1. A uniform civil code is a goal that the State is directed to work towards, and not an immediate obligation.\n2. A State-level uniform civil code, as enacted in Uttarakhand, need not apply to all the communities within the State.\n3. Since Article 44 speaks of a uniform civil code 'throughout the territory of India', only Parliament, and not a State Legislature, can enact such a code.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Hard",
+    "explanation": "Inference 1 can be drawn: Statement I says that the State shall 'endeavour to secure' a uniform civil code, which makes it a goal to work towards. Article 44 is in Part IV, which is non-justiciable (Article 37).\nInference 2 can be drawn: Statement II shows that the Uttarakhand law does not apply to the Scheduled Tribes.\nInference 3 cannot be drawn: The words 'throughout the territory of India' in Article 44 state the goal, not which legislature must act. Statement II itself shows a State law on the subject; marriage, divorce and succession are in the Concurrent List (Entry 5, List III), so a State Legislature can also legislate.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Article 39 of the Constitution of India, consider the following statements:\n1. It directs the State to secure equal pay for equal work for both men and women.\n2. It directs the State to secure the right to work, to education and to public assistance in cases of unemployment and old age.\n3. It directs the State to ensure that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 2 and 3 only",
+      "C) 1 and 2 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": "Medium",
+    "explanation": "Statement 1 is correct: Article 39(d) directs the State to secure equal pay for equal work for both men and women. Equal Remuneration Act, 1976, now subsumed in the Code on Wages, 2019, gave effect to it.\nStatement 2 is incorrect: The right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement is in Article 41, and not in Article 39.\nStatement 3 is correct: Article 39(f), inserted by the 42nd Constitutional Amendment Act, 1976, directs the State to ensure that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity, and that childhood and youth are protected against exploitation.",
+    "prelims_bytes": "About Article 39:\n• Article 39(a): adequate means of livelihood for all citizens, men and women equally.\n• Article 39(b): ownership and control of the material resources of the community distributed to subserve the common good.\n• Article 39(c): the economic system not to result in the concentration of wealth and means of production to the common detriment.\n• Article 39(d): equal pay for equal work for both men and women.\n• Article 39(e): the health and strength of workers, and the tender age of children, not to be abused.\n• Article 39(f): healthy development of children, added by the 42nd Constitutional Amendment Act, 1976, which also inserted Article 39A (equal justice and free legal aid)."
+  }
+]

@@ -1,0 +1,915 @@
+[
+  {
+    "question": "With reference to UNESCO's Man and the Biosphere (MAB) Programme and the UNESCO's World Network of Biosphere Reserves (WNBR), consider the following statements:\n1. The UNESCO's MAB Programme seeks to promote biodiversity conservation by keeping human activities separate from the ecosystems within biosphere reserves.\n2. Inclusion of a biosphere reserve in UNESCO's MAB Programme automatically grants it legal protection and independent statutory status under the national laws of the country concerned.\n3. The UNESCO's World Network of Biosphere Reserves aims to promote international cooperation through the exchange of experiences, capacity-building, and the sharing of best practices among biosphere reserves.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Statement 1 is not correct: Rather than separating people from nature, UNESCO's MAB Programme is founded on the principle that communities and ecosystems thrive together. Statement 2 is not correct: Inclusion in the UNESCO MAB Programme is an international administrative designation and does not automatically confer legal protection or independent statutory status under national laws. Statement 3 is correct: The World Network of Biosphere Reserves promotes international cooperation through the exchange of experiences, capacity-building, and sharing best practices."
+  },
+  {
+    "question": "With reference to the zonation of a Biosphere Reserve, consider the following information:\n1. Core Zone | Acts as a reference point for assessing the natural state of ecosystems | Intensive agriculture and commercial resource extraction are permitted.\n2. Buffer Zone | Supports conservation objectives of the core area | Activities compatible with conservation, including environmental education, scientific research and regulated ecotourism are allowed.\n3. Transition Zone | Human activities and conservation efforts coexist in a harmonious manner | Communities can practise responsible agriculture and ecotourism.\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Row 1 is not correctly matched: The Core Zone is strictly protected and free from human interference; intensive agriculture and commercial resource extraction are prohibited. Rows 2 and 3 are correctly matched: The Buffer Zone allows activities compatible with conservation (research, education, regulated ecotourism), and the Transition Zone allows local communities to practice sustainable agriculture and responsible ecotourism."
+  },
+  {
+    "question": "Consider the following information:\n1. Achanakmar-Amarkantak | First biosphere reserve of Madhya Pradesh | Critically endangered Indian white-backed vulture\n2. Khangchendzonga | Sikkim | Snow Leopard\n3. Similipal | Odisha | Melanistic black tigers\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Row 1 is not correctly matched: Achanakmar-Amarkantak (notified in 2005 across MP and Chhattisgarh) was the first biosphere reserve of Chhattisgarh, whereas Pachmarhi (1999) was the first biosphere reserve of Madhya Pradesh. Rows 2 and 3 are correctly matched: Khangchendzonga in Sikkim is home to the Snow Leopard, and Similipal in Odisha is famous for pseudo-melanistic black tigers."
+  },
+  {
+    "question": "Which one of the following statements about the National Parks in India is correct?",
+    "options": [
+      "A) A State Government can declare an area as a National Park only if it is already a wildlife sanctuary.",
+      "B) The boundaries of a National Park can be altered by the State Government on the recommendation of the National Board for Wildlife.",
+      "C) National Parks are areas reserved primarily for the protection of animals and allow the collection of minor forest produce, whereas wildlife sanctuaries aim to preserve natural ecosystems by strictly restricting the exploitation of natural resources.",
+      "D) The grazing of livestock may be permitted in a National Park with the approval of the Chief Wild Life Warden."
+    ],
+    "answer": "B",
+    "explanation": "Option (b) is correct: Under Section 35(5) of the Wild Life (Protection) Act, 1972, no alteration of the boundaries of a National Park by the State Government can be made except on a recommendation of the National Board for Wildlife. Options (a), (c), and (d) are incorrect because an area outside a sanctuary can also be declared a National Park, National Parks have stricter restrictions than sanctuaries, and livestock grazing is strictly prohibited in National Parks."
+  },
+  {
+    "question": "With reference to the National Parks in India, consider the following passage:\nThe National Park (NP) is located in the Kullu District of Himachal Pradesh, India. Situated at the confluence of Oriental and Palaearctic realms, it provides a unique opportunity for the species from both biogeographic regions to thrive, disperse and evolve. The National Park Conservation Area is home to several Rare and Threatened species including the Western Tragopan, Chir Pheasant, Snow Leopard, Himalayan Musk Deer, Asiatic Black Bear, Himalayan Tahr, Blue Sheep and Serow. The National Park was inscribed on the UNESCO World Heritage List on June 23, 2014, at the 38th session of the World Heritage Committee in Doha, Qatar.\nWhich one of the following National Parks is best described in the above passage?",
+    "options": [
+      "A) Khirganga National Park",
+      "B) Pin Valley National Park",
+      "C) Kishtwar High Altitude National Park",
+      "D) The Great Himalayan National Park"
+    ],
+    "answer": "D",
+    "explanation": "The Great Himalayan National Park (GHNP), located in the Kullu district of Himachal Pradesh at the junction of the Oriental and Palaearctic realms, was inscribed as a UNESCO World Heritage Natural Site in June 2014."
+  },
+  {
+    "question": "Consider the following information:\n1. Ranthambhore National Park | Banas River | wild Bengal tigers\n2. Desert National Park | Luni River | Great Indian Bustard\n3. Chandoli National Park | Warna River | Indian giant squirrel (Shekru)\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Rows 1 and 3 are correctly matched: The Banas River flows through Ranthambhore National Park (known for Bengal tigers), and the Warna River cuts through Chandoli National Park (home to the Indian giant squirrel / Shekru). Row 2 is not correctly matched because the Luni River does not flow through Desert National Park."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Rani Jhansi Marine National Park | Breeding ground for sea turtles and the endemic Andaman grey-rumped swiftlet.\n2. Mahatma Gandhi Marine National Park | Vibrant coral reefs & diverse marine life, and saltwater crocodiles.\n3. Gulf of Mannar Marine National Park | Dugong and Whale Shark\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "C",
+    "explanation": "All three pairs are correctly matched. Rani Jhansi Marine National Park (Andaman & Nicobar) is a breeding ground for sea turtles and the Andaman grey-rumped swiftlet; Mahatma Gandhi Marine National Park (Wandoor, Andaman) is renowned for vibrant coral reefs and saltwater crocodiles; and Gulf of Mannar Marine National Park (Tamil Nadu) hosts Dugongs and Whale Sharks."
+  },
+  {
+    "question": "Consider the following statements:\n1. Madhav National Park is notified as the 59th Tiger Reserve in 2026, while Sakhya Sagar wetland is a Ramsar site designated in 2022.\n2. Sakhya Sagar wetland helps maintain the ecological balance of the Madhav National Park.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "explanation": "Statement 1 is not correct: Madhav National Park in Madhya Pradesh was notified as the 58th Tiger Reserve in 2025 (not 59th in 2026), although Sakhya Sagar was indeed designated as a Ramsar site in July 2022. Statement 2 is correct: Sakhya Sagar wetland lies in the southern part of Madhav National Park and helps maintain its ecological balance."
+  },
+  {
+    "question": "With reference to the Tiger Reserves in India, consider the following statements:\n1. The State Government can notify or denotify a Tiger Reserve at its own discretion, without the approval of the Tiger Conservation Authority or the National Board for Wildlife.\n2. The National Tiger Conservation Authority is responsible for preparing the Tiger Conservation Plan for each Tiger Reserve, while the State Government is responsible for approving it.\n3. The State Government establishes a Tiger Conservation Foundation for tiger reserves within the State to facilitate management for conservation of tiger and biodiversity.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Statement 1 is not correct: Under Sections 38V and 38W of the Wild Life (Protection) Act, 1972, a State Government notifies a Tiger Reserve on the recommendation of NTCA and cannot denotify it without the approval of both NTCA and the National Board for Wildlife. Statement 2 is not correct: The State Government prepares the Tiger Conservation Plan, while NTCA approves it. Statement 3 is correct under Section 38X."
+  },
+  {
+    "question": "With reference to the core and buffer areas of a Tiger Reserve in India, consider the following statements:\n1. The core area of a Tiger Reserve is notified as a Critical Tiger Habitat (CTH), whereas the buffer area surrounds it and provides connectivity with adjoining forest areas.\n2. The notification of CTHs is done by the state government in consultation with the expert committee constituted for the purpose.\n3. The Scheduled Tribes are strictly barred from exercising their rights within the core area of a tiger reserve.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "explanation": "Statements 1 and 2 are correct under Section 38V(4) of the Wild Life (Protection) Act, 1972. Statement 3 is not correct because Critical Tiger Habitats are required to be kept inviolate for tiger conservation 'without affecting the rights of the Scheduled Tribes or such other forest dwellers'."
+  },
+  {
+    "question": "With reference to the Tiger Reserve, consider the following information:\n1. Kanha Tiger Reserve | Madhya Pradesh | Located in Kaimur ranges\n2. Dudhwa Tiger Reserve | Uttar Pradesh | Terai-Bhabar habitat of upper Gangetic plains.\n3. Ramgarh Vishdharu Tiger Reserve | Gujarat | Mez River passes through it.\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Row 1 is not correctly matched: Kanha Tiger Reserve is located in the Maikal ranges of the Satpuras, not the Kaimur ranges. Row 2 is correctly matched: Dudhwa Tiger Reserve in Uttar Pradesh is a typical Terai-Bhabar habitat of the upper Gangetic plains. Row 3 is not correctly matched: Ramgarh Vishdhari Tiger Reserve is located in Rajasthan, not Gujarat."
+  },
+  {
+    "question": "With reference to Elephant Reserves in India, consider the following statements:\n1. Critical elephant habitats are notified as Elephant Reserves with the approval of the Steering Committee under the Ministry of Environment, Forest and Climate Change.\n2. Elephant Reserves are notified under the Wild Life (Protection) Act, 1972, in the same manner as National Parks and Wildlife Sanctuaries.\n3. Elephant Reserves may overlap with Tiger Reserves, Wildlife Sanctuaries and Reserved Forests, where activities are regulated by the respective applicable laws.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: Critical elephant habitats are notified as Elephant Reserves with the approval of the Project Elephant Steering Committee under MoEFCC, and they often overlap with Tiger Reserves, Sanctuaries, and Reserved Forests governed by their respective statutes. Statement 2 is not correct because Elephant Reserves are administrative designations under Project Elephant, not statutory categories declared under the Wild Life (Protection) Act, 1972."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Deosur Corridor : Assam\n2. Karo - Karampada corridor : Meghalaya\n3. Abhaypur- Singphan corridor : Madhya Pradesh\n4. Basanta Corridor : Uttar Pradesh\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "explanation": "Pairs 1 and 4 are correctly matched: Deosur Corridor is located in Assam (connecting Kaziranga to Karbi Anglong), and Basanta Corridor is in Uttar Pradesh (connecting Dudhwa National Park with Bardia in Nepal). Pair 2 is incorrect because Karo-Karampada is in Odisha/Jharkhand (not Meghalaya), and Pair 3 is incorrect because Abhaypur-Singphan is in Nagaland-Assam (not Madhya Pradesh)."
+  },
+  {
+    "question": "With reference to wildlife sanctuaries and national parks in India, consider the following statements:\n1. Wildlife sanctuaries may permit regulated livestock grazing, whereas grazing is prohibited in national parks.\n2. National parks aim to conserve the overall biodiversity of an area, while wildlife sanctuaries may focus on the protection of particular endangered species.\n3. Private land ownership is permitted inside national parks, but not inside wildlife sanctuaries\n4. Human activities such as local resource use are subject to greater flexibility in national parks than in wildlife sanctuaries.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 1 and 2 only",
+      "C) 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 2 are correct: Regulated livestock grazing and certain human activities may be allowed in wildlife sanctuaries, whereas grazing is prohibited in national parks, and national parks protect holistic ecosystems while sanctuaries may be species-focused. Statements 3 and 4 reverse the legal regimes of national parks and sanctuaries."
+  },
+  {
+    "question": "With reference to Biodiversity Heritage Sites in India, consider the following statements:\n1. Biodiversity Heritage Sites are declared under the Wildlife Protection Act, 1972.\n2. Areas containing wild as well as domesticated species and having high endemism may qualify for recognition as Biodiversity Heritage Sites.\n3. The Central Government notifies Biodiversity Heritage Sites in the Official Gazette after consultation with the local bodies.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "explanation": "Statement 2 is correct: Areas with rich wild and domesticated biodiversity and high endemism qualify as Biodiversity Heritage Sites (BHS). Statements 1 and 3 are not correct because under Section 37(1) of the Biological Diversity Act, 2002 (not the Wild Life Protection Act, 1972), the State Government (not the Central Government) notifies BHS in consultation with local bodies."
+  },
+  {
+    "question": "With reference to Biodiversity Heritage Sites in India, consider the following pairs:\n1. Silachari Caves | Only natural cave of Tripura\n2. Arittapatti | Tamil Nadu's first biodiversity heritage site\n3. Sirpur lake | Located in the state of Uttar Pradesh and declared as Ramsar Site and Important Bird Area\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Pairs 1 and 2 are correctly matched: Silachari Caves is Tripura's only natural cave and a BHS, and Arittapatti in Madurai is Tamil Nadu's first Biodiversity Heritage Site. Pair 3 is not correctly matched because Sirpur Lake is located in Indore, Madhya Pradesh, not Uttar Pradesh."
+  },
+  {
+    "question": "With reference to Geo-Heritage Sites in India, consider the following statements:\n1. Geo-Heritage Sites are sites which have natural rock-sculptures of national and international interest, whereas Biodiversity Heritage Sites have biological diversity of rare and threatened species.\n2. The Union Ministry of Culture declares both Geo-Heritage Sites and Biodiversity Heritage Sites in India.\n3. Geo-Heritage Sites may include geological relics such as meteorites and minerals.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "explanation": "Statements 1 and 3 are correct: Geo-Heritage Sites protect significant geological structures, landforms, rock-sculptures, and geo-relics such as fossils, meteorites, and minerals. Statement 2 is not correct because the Geological Survey of India (GSI) declares Geo-Heritage Sites, whereas State Governments notify Biodiversity Heritage Sites under the Biological Diversity Act, 2002."
+  },
+  {
+    "question": "With reference to the Ramsar Convention, consider the following statements:\n1. The Convention defines wise use of wetlands as the maintenance of their ecological character, achieved through the implementation of ecosystem approaches.\n2. A wetland can qualify for inclusion in the Ramsar List if it regularly supports not less than 1 lakh waterbirds.\n3. Once a wetland is designated as a Ramsar Site, the concerned country is required to update its Ramsar Information Sheet every fifteen years.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 1 is correct: The Ramsar Convention defines 'wise use' as maintaining the ecological character of wetlands through ecosystem approaches within sustainable development. Statement 2 is not correct because the quantitative criterion is regularly supporting 20,000 or more waterbirds (not 1 lakh). Statement 3 is not correct because the Ramsar Information Sheet must be updated every six years (not fifteen)."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Chhari Dhand | A seasonal saline wetland located between the arid grasslands of Banni and the salt flats of Kachchh.\n2. Magadi Kere Conservation Reserve | Human-made tank, notified as Ramsar site, known for migratory birds like bar-headed goose.\n3. Satkosia Gorge | Located on the Brahmaputra River near Majuli Island\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Pairs 1 and 2 are correctly matched: Chhari Dhand is a seasonal saline wetland in Kachchh (Gujarat), and Magadi Kere Conservation Reserve in Karnataka is a human-made tank and Ramsar site famous for bar-headed geese. Pair 3 is not correctly matched because Satkosia Gorge is located on the Mahanadi River in Odisha, not on the Brahmaputra."
+  },
+  {
+    "question": "With reference to Important Bird and Biodiversity Areas (IBAs), consider the following statements:\n1. Important Bird Areas are identified mainly on the basis that the area holds congregations of more than 1% of the global population of one or more species on a regular basis.\n2. The identification and monitoring of IBAs are carried out exclusively by BirdLife International's global headquarters, without the involvement of national partners.\n3. Once a site is identified as an Important Bird Area, it automatically receives legal protection under international conservation law.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 1 is correct: Under Criterion A4, sites holding congregations of >=1% of the global population of one or more species regularly qualify as IBAs. Statement 2 is not correct because national partners (such as BNHS in India) lead IBA identification and monitoring. Statement 3 is not correct because IBA is a scientific designation and does not automatically confer legal protection."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Laokhowa Wildlife Sanctuary | It is located on the southern bank of river Brahmaputra and an ideal habitat for Rhinoceros and Wild Buffalo\n2. Bori Wildlife Sanctuary | It is part of the Satpura Tiger Reserve and ideal habitat for sambar, gaur, nilgai, chital and their predators like tiger and leopard.\n3. Kishanpur Wildlife Sanctuary | It is a part of the Dudhwa Tiger Reserve in Uttar Pradesh and is home to Tigers, Barking Deer and Swamp Deers.\n4. Mundanthurai Wildlife Sanctuary | It forms part of the Nilgiri Biosphere Reserve and is home to elephants and lion-tailed macaque.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is not correctly matched because Mundanthurai Wildlife Sanctuary (part of Kalakad-Mundanthurai Tiger Reserve in Tamil Nadu) forms part of the Agasthyamalai Biosphere Reserve, not the Nilgiri Biosphere Reserve."
+  },
+  {
+    "question": "With reference to Wetland conservation policy and programming, consider the following statements:\n1. India lacks substantive legal and regulatory conditions for conservation of Indian wetlands.\n2. India's National Wildlife Action Plan (2017-2031) envisages the development of a national wetlands mission and a national wetlands biodiversity register.\n3. The National Action Plan on Climate Change includes wetland conservation and sustainable management in the National Water and Green India Mission.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "explanation": "Statement 1 is not correct: India has substantive legal and regulatory frameworks for wetlands including the Wetlands (Conservation and Management) Rules, 2017 under EPA 1986, Wild Life (Protection) Act 1972, and Indian Forest Act 1927. Statements 2 and 3 are correct."
+  },
+  {
+    "question": "With reference to primary and secondary air pollutants, consider the following statements:\n1. Ground-level ozone is a primary pollutant created through photochemical reactions.\n2. Secondary pollutants are released straight from the source without undergoing chemical changes in the atmosphere first such as acid rain.\n3. According to NITI Aayog, ammonium sulphate, which results from the reaction between sulphur dioxide and ammonia in the atmosphere, is responsible for nearly one-third of India's fine particulate matter (PM2.5) pollution.\n4. The health effects of exposure to household air pollution may include an increased risk of chronic obstructive pulmonary disease, type 2 diabetes, and adverse birth outcomes.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 4 is correct: Household air pollution from burning solid fuels increases risks of COPD, ischemic heart disease, stroke, type 2 diabetes, cataracts, and adverse birth outcomes. Statement 1 is incorrect because ground-level ozone is a secondary pollutant; Statement 2 swaps the definition of primary pollutants onto secondary pollutants; and Statement 3 is attributed to the Centre for Research on Energy and Clean Air (CREA), not NITI Aayog."
+  },
+  {
+    "question": "Consider the following statements about black carbon, brown carbon and particulate matter:\n1. Black carbon can alter weather patterns and ecosystem cycles in regions where it is concentrated.\n2. Brown carbon is a type of carbonaceous aerosol that absorbs sunlight in the ultraviolet and visible wavelengths and it can reduce albedo when deposited on snow and ice.\n3. Particulate matter is a mixture of solid particles and liquid droplets, and PM 2.5 can be the main cause of reduced visibility.\n4. Black carbon is also known as a super pollutant as it remains in the atmosphere for less time than carbon dioxide but has a potent impact on near-term global warming.\nWhich one of the following statements are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 4 only",
+      "D) 1, 2, 3 and 4"
+    ],
+    "answer": "D",
+    "explanation": "All four statements are correct. Black carbon (soot) and brown carbon are light-absorbing carbonaceous aerosols that warm the atmosphere, reduce snow/ice albedo, and alter regional weather patterns; PM2.5 is a major cause of haze and reduced visibility; and short-lived climate pollutants like black carbon are termed 'super pollutants' due to their intense near-term warming potency."
+  },
+  {
+    "question": "Consider the following statements:\n1. The coal-fired power plants emit Sulphur dioxide which reacts in the atmosphere to form secondary inorganic aerosols.\n2. Nitrogen dioxide can travel deep into the lungs and cause oxidative stress and inflammation.\n3. Carbon Monoxide can be formed through photochemical reactions in the atmosphere from methane and non-methane hydrocarbons, other volatile organic hydrocarbons in the atmosphere.\nWhich of the statements given above is correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "explanation": "All three statements are correct. SO2 from coal plants forms secondary sulphate aerosols contributing to PM2.5; inhaled NO2 penetrates deep into the lungs causing oxidative stress and airway inflammation; and CO is formed both by incomplete combustion and atmospheric photochemical oxidation of methane and VOCs."
+  },
+  {
+    "question": "With reference to stratospheric and tropospheric ozone, which one of the following statements is correct?",
+    "options": [
+      "A) About 90 per cent of ozone is found in the troposphere, at altitudes between 15 and 30 km.",
+      "B) Tropospheric ozone filters out a large part of the sun's ultraviolet radiation.",
+      "C) Ground-based observations of tropospheric ozone are evenly spread across both hemispheres.",
+      "D) Tropospheric ozone acts as a greenhouse gas and can damage crop leaves."
+    ],
+    "answer": "D",
+    "explanation": "Option (d) is correct: Ground-level (tropospheric) ozone is a greenhouse gas and a toxic air pollutant that damages plant tissues and reduces crop yields. Options (a) and (b) describe stratospheric ozone (~90% of total ozone, located at 15-30 km altitude, filtering harmful UV radiation), and option (c) is false because ground-based observations are heavily concentrated in the Northern Hemisphere."
+  },
+  {
+    "question": "Consider the following substances:\n1. Chlorofluorocarbons (CFCs)\n2. Hydrofluorocarbons (HFCs)\n3. Hydrochlorofluorocarbons (HCFCs)\n4. Halons\n5. Carbon tetrachloride\nHow many of the above substances are covered under Montreal Protocol but not under the Kigali Amendment?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "C",
+    "explanation": "Four substances—CFCs (1), HCFCs (3), Halons (4), and Carbon tetrachloride (5)—are ozone-depleting substances phased out under the original Montreal Protocol annexes. Hydrofluorocarbons (HFCs) (2) do not deplete ozone and were added later via the 2016 Kigali Amendment (Annex F) to phase down their potent greenhouse warming."
+  },
+  {
+    "question": "Consider the following features:\n1. Formation involves oxides of nitrogen.\n2. Formation necessarily requires the Solar UV radiation to drive the chemical reactions.\n3. Pollutants are trapped near the ground by temperature inversion.\n4. Can cause damage to plants.\nWhich of the features given above are common to both photochemical smog and acid deposition?",
+    "options": [
+      "A) 1, 2 and 4 only",
+      "B) 1, 2 and 3 only",
+      "C) 1 and 4 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "C",
+    "explanation": "Features 1 and 4 are common to both: Oxides of nitrogen (NOx) are key precursors in both photochemical smog and acid deposition (nitric acid), and both cause significant damage to plants and vegetation. Features 2 (solar UV radiation driving reactions) and 3 (trapping near the ground via temperature inversion) are specific to photochemical smog."
+  },
+  {
+    "question": "Consider the following information with reference to occupational lung diseases:\n1. Silicosis | Coal dust | Mainly affects workers in construction and mining\n2. Asbestosis | Asbestos | Main risk group includes workers in mining, milling and installation of asbestos products\n3. Black lung disease | Silica dust | Continued exposure causes scarring in the lungs\n4. Histoplasmosis | Mercury dust | Commonly affects farmers and poultry keepers\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "explanation": "Only Row 2 (Asbestosis caused by asbestos exposure) is correctly matched. Row 1 is incorrect because silicosis is caused by crystalline silica dust (not coal dust); Row 3 is incorrect because black lung disease (coal workers' pneumoconiosis) is caused by coal dust (not silica dust); and Row 4 is incorrect because histoplasmosis is caused by inhaling fungal spores from bird/bat droppings (not mercury dust)."
+  },
+  {
+    "question": "Consider the following information regarding air quality initiatives in India:\n1. National Air Quality Monitoring Programme (NAMP) | To identify non-attainment cities | 24-hour sampling twice a week, giving 104 observations in a year\n2. Continuous Ambient Air Quality Monitoring System (CAAQMS) | To measure, analyze and report air pollution levels in real time | Electrochemical sensors, optical particle counters and UV photometric sensors\n3. National Clean Air Programme (NCAP) | To improve air quality in 131 cities | Annual targets for reduction of PM10 levels for cities\n4. Online Continuous Emission Monitoring Systems (OCEMS) | To determine status and trends of ambient air quality | NDIR sensors and laser transmissometers\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "explanation": "Rows 1, 2, and 3 are correctly matched. Row 4 is not correctly matched because OCEMS monitors industrial stack emissions in real time for regulatory compliance, whereas determining the status and trends of ambient air quality is the objective of NAMP."
+  },
+  {
+    "question": "With reference to vehicular emission control technologies, consider the following statements:\n1. Three-way catalytic converters reduce carbon monoxide, hydrocarbons and nitrogen oxides in vehicle exhaust.\n2. Diesel particulate filters trap the solid fraction of diesel emissions.\n3. Selective catalytic reduction uses urea to trap particulate matter in diesel exhaust.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 2 are correct: Three-way catalytic converters convert CO, unburned hydrocarbons, and NOx into CO2, H2O, and N2, while Diesel Particulate Filters (DPFs) trap solid particulate matter (soot). Statement 3 is not correct because Selective Catalytic Reduction (SCR) uses automotive-grade urea (Diesel Exhaust Fluid) to chemically reduce nitrogen oxides (NOx) into nitrogen and water, not to trap particulate matter."
+  },
+  {
+    "question": "Consider the following scenario with reference to noise pollution:\nA small town has a factory with large machines located close to a hospital and a school. Factory workers report a continuous whistling and buzzing in their ears after their shifts, which fades by the next morning. To address the problem, the local administration plans to declare the area around the hospital and the school a silence zone and shift the factory away from the hospital and the school. The factory management also plans to place a layer of rubber beneath the factory's vibrating machines.\nWhich of the following statements is correct regarding the above scenario?\n1. The factory workers are suffering from permanent deafness.\n2. Shifting the factory away from the hospital and the school is an example of acoustic zoning.\n3. Placing a layer of rubber beneath the vibrating machines is an example of control at the receiver's end.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) None of the above"
+    ],
+    "answer": "B",
+    "explanation": "Statement 2 is correct: Declaring silence zones and relocating noisy factories away from hospitals and schools is acoustic zoning. Statement 1 is not correct because temporary ringing/buzzing that fades by the next morning indicates temporary auditory fatigue, not permanent deafness. Statement 3 is not correct because placing damping rubber under vibrating machinery is noise suppression at the source, not at the receiver's end."
+  },
+  {
+    "question": "Consider the following events associated with eutrophication:\n1. Depletion of dissolved oxygen as decaying plant matter is decomposed\n2. Addition of nitrates and phosphates to a water body through fertilizers or sewage\n3. Formation of dead zones unable to support life\n4. Excessive growth of algae on the water surface\n5. Reduced light penetration, leading to the decay of plants\nWhich one of the following is the correct sequence of the above events?",
+    "options": [
+      "A) 4-2-5-1-3",
+      "B) 2-4-1-5-3",
+      "C) 2-5-4-1-3",
+      "D) 2-4-5-1-3"
+    ],
+    "answer": "D",
+    "explanation": "The chronological sequence of eutrophication is: nutrient enrichment via nitrates and phosphates (2) -> excessive surface algal bloom (4) -> reduced sunlight penetration causing submerged plants to die (5) -> microbial decomposition depleting dissolved oxygen (1) -> creation of hypoxic dead zones (3)."
+  },
+  {
+    "question": "Consider the following scenario:\nA fat-soluble pesticide used in nearby farmlands leaches into a freshwater lake through agricultural runoff. In the lake, phytoplankton are eaten by small fish, which are eaten by larger fish, which in turn are eaten by fish-eating birds. After several years, scientists measure the concentration of the pesticide in each of these organisms.\nWhich one of the following is most likely to carry the highest concentration of the pesticide, and why?",
+    "options": [
+      "A) Phytoplankton, as they absorb the pesticide directly from the water",
+      "B) Small fish, as they feed on large quantities of phytoplankton",
+      "C) Fish-eating birds, as the pesticide builds up at each higher trophic level",
+      "D) Larger fish, as they eliminate fat-soluble compounds faster"
+    ],
+    "answer": "C",
+    "explanation": "Because the pesticide is fat-soluble and not easily metabolized or excreted, it undergoes biomagnification—increasing in concentration at each successive trophic level—resulting in the highest concentration in apex predators (fish-eating birds)."
+  },
+  {
+    "question": "Consider the following methods used for cleaning up oil spills:\n1. Oil booms\n2. Skimmers\n3. Chemical dispersants\n4. Bioremediation\nWhich of the above methods use physical devices to contain or remove oil from the water surface?",
+    "options": [
+      "A) 2 and 3 only",
+      "B) 1 and 2 only",
+      "C) 1, 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "B",
+    "explanation": "Oil booms (floating physical barriers that contain oil slicks) and skimmers (mechanical devices that physically recover oil from the water surface) use physical equipment. Chemical dispersants use chemical surfactants/solvents, and bioremediation uses living microbes/fungi/plants."
+  },
+  {
+    "question": "Consider the following information regarding groundwater contamination in India:\n1. Arsenic | Can be natural, from arsenic-bearing alluvial formations and deposits | West Bengal, Assam and Uttar Pradesh\n2. Fluoride | Can be natural, from weathering of fluoride-bearing minerals present in the rocks and sediments | Andhra Pradesh, Gujarat, Rajasthan and Telangana\n3. Nitrate | Can be human-induced, from leaching of chemical fertilizers applied to agricultural fields | Rajasthan, Karnataka, and Tamil Nadu\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "C",
+    "explanation": "All three rows are correctly matched according to Central Ground Water Board (CGWB) data: geogenic arsenic occurs in Ganga-Brahmaputra alluvial aquifers (West Bengal, Assam, UP); geogenic fluoride occurs in crystalline/sedimentary aquifers of Rajasthan, Gujarat, Andhra Pradesh, and Telangana; and agricultural nitrate leaching is widespread in Rajasthan, Karnataka, and Tamil Nadu."
+  },
+  {
+    "question": "With reference to bioremediation and phytoremediation, which one of the following statements is correct?",
+    "options": [
+      "A) Bioremediation is a form of phytoremediation that uses fungi to treat polluted water.",
+      "B) Mycoremediation, which uses fungi, is a form of bioremediation, while phytoextraction is a form of phytoremediation.",
+      "C) Unlike chemical methods, bioremediation creates toxic by-products during the treatment process.",
+      "D) In phytoextraction, pollutants are first stored in the leaves and then moved down to the roots."
+    ],
+    "answer": "B",
+    "explanation": "Option (b) is correct: Mycoremediation (using fungi) and phytoremediation (using plants) are both branches of bioremediation, and phytoextraction (absorbing heavy metals via roots and concentrating them in harvestable shoots/leaves) is a phytoremediation technique."
+  },
+  {
+    "question": "Consider the following scenario:\nA textile unit discharges dye-house effluent that is coloured and has a foul odour. To treat the effluent, the unit uses a low-cost material prepared from agricultural waste. This material has high carbon content and low ash. The pollutants in the effluent are held on the large surface area and pores of this material, which removes the colour, odour and taste from the wastewater.\nWhich one of the following best describes the material used by the textile unit?",
+    "options": [
+      "A) Ion exchange resin",
+      "B) Activated carbon",
+      "C) Green adsorbent",
+      "D) Chemical precipitant"
+    ],
+    "answer": "B",
+    "explanation": "Activated carbon prepared from low-cost carbonaceous agricultural waste has high porosity and a large surface area, enabling effective adsorption of dyes, organic pollutants, colour, odour, and taste from textile wastewater."
+  },
+  {
+    "question": "With reference to biological treatment of wastewater, consider the following description:\nThis process combines a suspended growth biological reactor with solids removal via filtration. The filtering units prevent passage of particles the size of microorganisms, or about 1 micron, so that the microorganisms remain in the system. The process can be operated in small spaces and produces high-quality effluent suitable for reuse, such as irrigation. Air is blown around the filtering units to reduce the buildup of material on them.\nWhich one of the following processes is described above?",
+    "options": [
+      "A) Conventional activated sludge process with secondary clarifiers",
+      "B) Sand filtration",
+      "C) Membrane bioreactor",
+      "D) Activated carbon adsorption"
+    ],
+    "answer": "C",
+    "explanation": "A Membrane Bioreactor (MBR) integrates a suspended-growth activated sludge reactor with microfiltration/ultrafiltration membranes (~1 micron pore size) and air scouring, eliminating secondary clarifiers and producing high-quality reusable effluent within a compact footprint."
+  },
+  {
+    "question": "With reference to international initiatives to address marine litter, consider the following statements:\n1. Sustainable Development Goal 14 aims to prevent and reduce marine pollution, particularly from land-based activities.\n2. The One Plastics Initiative of the International Maritime Organization (IMO) aims to end global plastic pollution by shifting from a linear to a circular model of plastics.\n3. The International Convention for the Prevention of Pollution from Ships (MARPOL) seeks to eliminate and reduce the amount of garbage being discharged into the sea from ships.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: SDG 14 (Target 14.1) targets marine pollution especially from land-based sources, and MARPOL Annex V regulates and restricts garbage/plastic discharge from ships. Statement 2 is not correct because the Plastics Initiative promoting a circular plastics economy is led by UNEP, not IMO."
+  },
+  {
+    "question": "Consider the following pairs with reference to heavy metals:\n1. Lead | Battery plant workers and welders | Mad hatter syndrome\n2. Mercury | Felt-hat industry | Wrist drop\n3. Cadmium | Electroplating and storage batteries | Softening of bones (osteomalacia)\n4. Arsenic | Manufacture of pesticides | White bands on fingernails (Mees' line)\n5. Chromium | Manufacture of glass and pottery | Lung and respiratory tract cancer\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "explanation": "Rows 3 (Cadmium -> osteomalacia/Itai-itai), 4 (Arsenic -> Mees' lines), and 5 (Chromium -> respiratory tract cancer) are correctly matched. Rows 1 and 2 swap the diseases: Lead poisoning causes wrist drop (peripheral neuropathy), whereas chronic inorganic mercury exposure in the felt-hat industry causes Mad Hatter syndrome (erethism)."
+  },
+  {
+    "question": "Consider the following statements regarding the uses of different plastic polymers:\n1. Polyethylene terephthalate is widely used in packaging and in textile fibres.\n2. Polystyrene is used for insulation and packaging.\n3. Glazing in buildings is a use of polycarbonate.\n4. Polyethylene is used for making bottles, containers and plastic bags.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "D",
+    "explanation": "All four statements are correct: PET is used in bottles and polyester textile fibres; polystyrene is used for foam insulation and packaging; transparent, impact-resistant polycarbonate is used in architectural glazing; and polyethylene (HDPE/LDPE) is used for bottles, containers, and plastic bags."
+  },
+  {
+    "question": "With reference to microplastics, consider the following statements:\n1. Some toxic chemicals added to microplastics may cross the human skin barrier and enter the bloodstream.\n2. Microplastics have been detected in marine waters but not in drinking water.\n3. Microplastics can carry heavy metals and other pollutants into aquatic food chains.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: Studies show flame-retardant additives (such as PBDEs) in microplastics can be absorbed through human skin into the bloodstream, and microplastics act as vectors adsorbing and transporting heavy metals and POPs into aquatic food webs. Statement 2 is not correct because microplastics have been widely detected in both tap and bottled drinking water."
+  },
+  {
+    "question": "Consider the following information regarding solid-waste treatment methods:\n1. Composting | Organic waste, broken down in the presence of air | Biogas\n2. Biomethanation | Aerobic fermentation of biodegradable matter in the presence of free oxygen | Methane and carbon dioxide\n3. Incineration | High calorific value waste | Ash, flue gas and heat\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Row 3 (Incineration of high calorific waste producing ash, flue gas, and heat) is correctly matched. Row 1 is incorrect because aerobic composting produces nutrient-rich compost (not biogas), and Row 2 is incorrect because biomethanation is an anaerobic process (occurring in the absence of free oxygen)."
+  },
+  {
+    "question": "With reference to per- and polyfluoroalkyl substances (PFAS), consider the following statements:\nStatement-I: PFAS are often called \"forever chemicals\".\nStatement-II: PFAS break down extremely slowly, so once in the environment, they remain there for a long time.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+      "C) Statement-I is correct, but Statement-II is not correct",
+      "D) Statement-I is not correct, but Statement-II is correct"
+    ],
+    "answer": "A",
+    "explanation": "PFAS contain extremely strong carbon-fluorine bonds that resist thermal, chemical, and biological degradation, causing them to persist indefinitely in soil, water, and living organisms—which is why they are termed 'forever chemicals'."
+  },
+  {
+    "question": "Consider the following scenario:\nA town has an informal e-waste recycling yard, where discarded mobile phones and computers are burnt in the open and dismantled by hand. A few kilometres away, a nuclear facility reprocesses spent nuclear fuel and also generates protective rubber wear, filter cartridges and other operational waste.\nWhich one of the following statements regarding the above scenario is correct?\n(a) Toxicants from the e-waste yard are released through unsound practices.\n(b) Pollutants from the e-waste yard cannot travel far, while the facility's spent nuclear fuel and operational wastes do not contain any radioactivity.\n(c) Open burning is the most hazardous activity at the e-waste yard, while the facility's high level waste comes from uranium mining.\n(d) Unlike the facility's waste, the e-waste at the yard contains no resources that can be recovered.",
+    "options": [
+      "A) Toxicants from the e-waste yard are released through unsound practices.",
+      "B) Pollutants from the e-waste yard cannot travel far, while the facility's spent nuclear fuel and operational wastes do not contain any radioactivity.",
+      "C) Open burning is the most hazardous activity at the e-waste yard, while the facility's high level waste comes from uranium mining.",
+      "D) Unlike the facility's waste, the e-waste at the yard contains no resources that can be recovered."
+    ],
+    "answer": "A",
+    "explanation": "Option (a) is correct: Environmentally unsound practices such as open burning and manual dismantling release toxicants like dioxins, lead, and mercury into the environment. Options (b), (c), and (d) are incorrect because e-waste pollutants can travel long distances, nuclear wastes are radioactive, high-level liquid waste comes from spent fuel reprocessing (not mining), and e-waste contains recoverable precious metals and resources."
+  },
+  {
+    "question": "With reference to green chemistry and sustainable aviation fuel (SAF), which one of the following statements is correct?",
+    "options": [
+      "A) Under green chemistry, treating waste after it is created is preferred over preventing it.",
+      "B) Green chemistry prefers stoichiometric reagents over catalytic reagents.",
+      "C) SAF blended with conventional jet fuel always requires new-generation aircraft, modified engines, and improved infrastructure.",
+      "D) SAF can be produced from the food and yard waste portion of municipal solid waste."
+    ],
+    "answer": "D",
+    "explanation": "Option (d) is correct: Sustainable Aviation Fuel (SAF) can be produced from non-petroleum renewable feedstocks including municipal solid waste (food and yard waste), woody biomass, and waste oils/greases. Options (a), (b), and (c) are incorrect because green chemistry prioritizes waste prevention over treatment and catalytic reagents over stoichiometric ones, and blended SAF is a 'drop-in' fuel compatible with existing aircraft and infrastructure."
+  },
+  {
+    "question": "Consider the following passage:\nThe circular economy is an economic model designed to eliminate waste and pollution, keep products and materials in use at their highest value, and regenerate natural systems. It is a systemic alternative to the linear economy, which extracts raw materials, manufactures goods, sells them, and discards them at end of life. The linear economy depends on cheap, abundant inputs and treats waste as an inevitable end point. In a circular economy, products are designed to last, be repaired, disassembled, and remanufactured. The R-strategies are ranked from highest to lowest value retention, so organizations should exhaust higher-value options before resorting to recycling. Keeping a product in service for another five years through repair retains far more economic and environmental value than shredding it for material recovery.\nWhich one of the following conclusions follows from the above passage?",
+    "options": [
+      "A) Recycling is the most valuable strategy within the circular economy.",
+      "B) The linear economy depends on reused and recovered inputs rather than virgin raw materials.",
+      "C) In a circular economy, extending the useful life of products through repair and reuse may retain more economic and environmental value than recycling their materials.",
+      "D) In a circular economy, waste is managed after a product is sold rather than designed out."
+    ],
+    "answer": "C",
+    "explanation": "The passage explicitly states that keeping a product in service through repair retains far more economic and environmental value than shredding it for material recycling, and organizations should exhaust higher-value R-strategies before recycling."
+  },
+  {
+    "question": "Consider the following pairs with reference to land degradation:\n1. Water erosion | Transportation of the eroded materials\n2. Wind erosion | Gullying\n3. Human-induced soil salinisation | Incorrect management of irrigation schemes\n4. Waterlogging | Lowering of groundwater due to tubewell pumping\n5. Deforestation | Soil erosion and loss of fertility\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All five"
+    ],
+    "answer": "B",
+    "explanation": "Pairs 1, 3, and 5 are correctly matched. Pair 2 is not correctly matched because gullying is a form of water erosion, not wind erosion. Pair 4 is not correctly matched because waterlogging is caused by a rise in the groundwater table near the surface (often from over-irrigation), not lowering via tubewell pumping."
+  },
+  {
+    "question": "Consider the following passage:\nDeforestation is when humans convert wooded land into something totally different. Also damaging is forest degradation: the loss or reduction of a forest's ecosystem integrity through intensive logging. While the most intense focus on the issue of deforestation has been on tropical locales, such as the Amazon rainforest and Congo Basin, the problem is widespread; northern forests are being damaged as well. Deforestation and forest degradation together are the second-largest source of global carbon emissions, after the burning of fossil fuels. Forest degradation can also damage or diminish other ecosystem services that a healthy forest provides, from flood control for surrounding communities to availability of food and medicines derived from forest plants. Between 2001 and 2015, 71% of global deforestation was due to agricultural expansion. Unsustainable agricultural practices, such as deforestation, water resource mismanagement, monoculture, and overuse of fertilizers and pesticides, have led to soil degradation, loss of biodiversity, and water pollution.\nWhich one of the following is the most appropriate conclusion that can be drawn from the above passage?",
+    "options": [
+      "A) Deforestation is the largest source of global carbon emissions.",
+      "B) Forest degradation affects only timber, not other ecosystem services.",
+      "C) Unsustainable agriculture drives both forest loss and soil degradation.",
+      "D) Deforestation is a problem confined mainly to tropical forests."
+    ],
+    "answer": "C",
+    "explanation": "Option (c) is supported directly by the passage: agricultural expansion caused 71% of global deforestation between 2001 and 2015, and unsustainable agricultural practices lead to soil degradation, biodiversity loss, and water pollution."
+  },
+  {
+    "question": "Consider the following statements regarding the United Nations Convention to Combat Desertification (UNCCD):\n1. It is the only legally binding international framework specifically established to address desertification and the effects of drought.\n2. The Bonn Challenge was launched under the UNCCD to restore 550 million degraded land and deforested lands by 2028.\n3. India launched its first-ever Guide to Grasslands and Other Open Natural Ecosystems of India at the COP 17 to the UNCCD.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: UNCCD is the sole legally binding international agreement addressing desertification and drought, and India launched its first-ever Guide to Grasslands and Other Open Natural Ecosystems at UNCCD COP17 in Ulaanbaatar in 2026. Statement 2 is not correct because the Bonn Challenge (launched by Germany and IUCN) aims to restore 150 million hectares by 2020 and 350 million hectares by 2030."
+  },
+  {
+    "question": "With reference to the United Nations Convention to Combat Desertification (UNCCD), consider the following statements about Land Degradation Neutrality (LDN):\n1. Land Degradation Neutrality is achieved when the quantity and quality of land-based natural capital is stable or increasing despite the impacts of global environmental change.\n2. The Changwon Initiative was launched during COP17 of the United Nation convention to combat desertification to support the Land Degradation Neutrality.\n3. While devising interventions and planning for LDN, reversing past land degradation must always be given higher priority than avoiding the degradation of healthy and productive lands in the hierarchy of responses.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 1 is correct. Statement 2 is not correct because the Changwon Initiative was launched by South Korea at UNCCD COP10 (2011), not COP17. Statement 3 is not correct because the LDN response hierarchy prioritizes Avoid > Reduce > Reverse (avoiding degradation of healthy land takes highest priority over reversing past degradation)."
+  },
+  {
+    "question": "With reference to the Drought Initiative and the Great Green Wall initiative, consider the following statements:\n1. The Drought Initiative focuses on setting up national drought plans and providing a toolbox that stakeholders can use to boost the drought resilience of both people and ecosystems\n2. The Great Green Wall initiative was launched by the United Nation Convention to Combat Desertification to address increasing desertification in the Arabian desert.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "explanation": "Statement 1 is correct: Established by UNCCD in 2018, the Drought Initiative supports national drought preparedness plans and provides a resilience toolbox. Statement 2 is not correct because the Great Green Wall initiative was launched in 2007 by the African Union to restore degraded landscapes across the Sahel region of Africa, not the Arabian desert."
+  },
+  {
+    "question": "With reference to India's land-restoration measures, consider the following statements:\n1. Watershed management under the REWARD Programme primarily aims at regenerating degraded forests and adjoining areas.\n2. The National Afforestation Programme aims to expand forest and tree cover by 5 million ha and improve the quality of cover on another 5 million ha of forest/non-forest lands.\n3. The National Mission on Natural Farming focuses on reducing farmers' input costs while encouraging safe, environmentally responsible food production.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 3 is correct: Launched in 2024, the National Mission on Natural Farming promotes chemical-free natural farming to lower input costs and enhance soil health. Statement 1 is incorrect because REWARD focuses on modern watershed management to improve farmers' climate resilience and agricultural value chains, while Statement 2 describes the National Mission for a Green India (GIM), not the National Afforestation Programme."
+  },
+  {
+    "question": "With reference to the Constitution of India, consider the following pairs:\n1. Article 47 | The State shall protect and improve the natural environment and safeguard forests and wildlife.\n2. Article 51A(g) | It is the duty of every citizen to protect and improve the natural environment including forests, lakes, rivers and wildlife.\n3. Article 48A | The State shall organise agriculture and animal husbandry on modern and scientific lines.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Pair 2 (Article 51A(g)) is correctly matched. Pair 1 is incorrect because Article 47 deals with nutrition, standard of living, and public health (whereas environmental protection is in Article 48A), and Pair 3 is incorrect because organising agriculture and animal husbandry on modern and scientific lines is in Article 48."
+  },
+  {
+    "question": "With reference to the Water (Prevention and Control of Pollution) Act, 1974 and the Air (Prevention and Control of Pollution) Act, 1981, consider the following statements:\n1. Both Acts provide for the establishment and functions of Central and State Pollution Control Boards to perform regulatory functions.\n2. As per the Water Act, prior consent of the State Pollution Control Board is required for establishing an industry likely to discharge sewage or trade effluent, whereas the Air Act requires prior consent for establishing or operating an industrial plant in an air pollution control area.\n3. Under both Acts, the State Pollution Control Board can issue directions for the closure or regulation of an industry and stoppage of its electricity or water supply.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "explanation": "All three statements are correct. CPCB and SPCBs exercise regulatory powers under both the Water Act (1974) and the Air Act (1981), require prior Consent to Establish/Operate from the SPCB, and are empowered under Section 33A of the Water Act and Section 31A of the Air Act to direct industry closure or disconnection of electricity and water."
+  },
+  {
+    "question": "With reference to the Environment (Protection) Act, 1986, consider the following statements:\n1. The Central Government may prescribe different emission standards for different sources, depending upon the quality or composition of their emissions.\n2. The Central Government can issue directions for the closure of an industry, but it cannot direct the stoppage of electricity or water supply to that industry.\n3. The Central Government is empowered to appoint the Government Analysts for the purpose of analysis of samples of air, water, soil.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct under Section 3(2)(iv) and Section 13 of the Environment (Protection) Act, 1986. Statement 2 is not correct because Section 5 explicitly empowers the Central Government to direct both the closure of an industry and the stoppage or regulation of its electricity, water, or other services."
+  },
+  {
+    "question": "With reference to the reserved, protected and village forests, consider the following information:\n1. Reserved Forest | The government has ownership or proprietary rights over the forest land | Activities such as clearing or breaking up any land for cultivation by a person are prohibited\n2. Protected Forest | Any forest-land or waste-land which is not included in a reserved forest but which is the property of the Government | Felling any tree or dragging any timber so as to damage any tree reserved in the protected area is a punishable offence\n3. Village Forest | Under the Indian Forest Act, 1927, the state Governor is empowered to form village forests | Central Government is empowered to make rules regulating the management of village-forests and forest-produce or pasture\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Rows 1 and 2 are correctly matched under the Indian Forest Act, 1927. Row 3 is not correctly matched because under Section 28 of the Indian Forest Act, 1927, the State Government (not the State Governor or Central Government) assigns reserved forest land to a village community as a village forest and frames rules for its management."
+  },
+  {
+    "question": "Which of the following statements are correct related to the Forest (Conservation) Amendment Act, 2023?\n1. The Amendment Act includes land recorded as forest in any government record on or after October 25, 1980, within its scope.\n2. Forest land situated alongside a government-maintained public road or railway line, providing access to habitation and roadside amenities, is exempted up to a maximum extent of 100 hectares.\n3. Forest land situated within 100 km of international borders, the Line of Control (LoC) or the Line of Actual Control is exempted for construction of strategic linear projects of national importance concerning national security.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1 and 3 only"
+    ],
+    "answer": "D",
+    "explanation": "Statements 1 and 3 are correct under the Forest (Conservation) Amendment Act, 2023. Statement 2 is not correct because forest land alongside a public road or rail line providing access to habitation/amenities is exempted only up to 0.10 hectare (not 100 hectares)."
+  },
+  {
+    "question": "With reference to the Forest Rights Act, 2006, consider the following statements:\n1. The Act gives legal recognition to both individual and collective rights of forest-dwelling Scheduled Tribes on forest land.\n2. Other traditional forest dwellers are eligible to claim rights under the Act if they have been dependent on forests for at least five generations (125 years), before 13 December 2005.\n3. The Act covers all categories of forest land, including reserved and protected forests, wildlife sanctuaries and national parks.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: The Forest Rights Act, 2006 recognizes both individual and community rights across all categories of forest land, including reserved/protected forests, sanctuaries, and national parks. Statement 2 is not correct because Other Traditional Forest Dwellers (OTFDs) must prove primary residence and dependence for at least three generations (75 years) prior to 13 December 2005, not five generations."
+  },
+  {
+    "question": "With reference to the National Green Tribunal (NGT), which one of the following statements is correct?",
+    "options": [
+      "A) The NGT can hear disputes arising exclusively under the Wild Life (Protection) Act, 1972, as it deals with environmental protection.",
+      "B) The NGT is bound by the Code of Civil Procedure, 1908, while deciding environmental disputes.",
+      "C) The NGT can order compensation for victims of pollution, restoration of damaged property and restitution of the environment.",
+      "D) An appeal against an order of the NGT can be filed before the High Court within ninety days."
+    ],
+    "answer": "C",
+    "explanation": "Option (c) is correct: Under Section 15 of the NGT Act, 2010, the NGT can grant relief and compensation to pollution victims and order restitution of damaged property and the environment. Options (a), (b), and (d) are incorrect because the Wild Life (Protection) Act, 1972 is excluded from Schedule I of the NGT Act, NGT is guided by principles of natural justice rather than CPC 1908, and appeals lie directly to the Supreme Court within 90 days."
+  },
+  {
+    "question": "With reference to the Wetlands (Conservation and Management) Rules, 2017, consider the following statements:\n1. The Rules expressly provide that dumping of solid waste into wetlands should be phased out by 2026.\n2. The State Wetlands Authority is responsible for identifying wetlands, while the National Wetland Committee performs an advisory role.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "explanation": "Statement 2 is correct: State/UT Wetlands Authorities identify and manage wetlands locally, while the National Wetlands Committee advises the Central Government on wetland policy and transboundary wetlands. Statement 1 is not correct because dumping of solid waste is prohibited under the Rules without specifying a 2026 phase-out timeline."
+  },
+  {
+    "question": "With reference to the Coastal Regulation Zone (CRZ) Notification, 2019, consider the following pairs about the Coastal Regulation Zone (CRZ) regulations:\n1. CRZ-IA | Ecologically sensitive areas such as mangroves, coral reefs and turtle nesting grounds, where a few limited and regulated activities such as eco-tourism facilities are permitted.\n2. CRZ-II | The water area and the sea bed up to twelve nautical miles on the seaward side.\n3. CRZ-III | The area between Low Tide Line and High Tide Line.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Pair 1 (CRZ-IA covering ecologically sensitive areas like mangroves, corals, and turtle nesting grounds) is correctly matched. Pair 2 describes CRZ-IVA (water and seabed up to 12 nautical miles, whereas CRZ-II covers developed urban shoreline areas), and Pair 3 describes CRZ-IB (intertidal zone between LTL and HTL, whereas CRZ-III covers relatively undisturbed rural coastal areas)."
+  },
+  {
+    "question": "With reference to the Solid Waste Management Rules, 2026, consider the following statements:\n1. The rules provide for four-way segregation of waste at source, including sanitary waste and special-care waste.\n2. All urban local bodies are required to map legacy landfills and dumpsites by the end of 2030.\n3. Industrial units, including cement plants and waste-to-energy plants that currently use solid fuel, have been mandated to replace it with Refuse Derived Fuel.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "explanation": "Statements 1 and 3 are correct: The SWM Rules, 2026 mandate four-stream segregation at source (wet, dry, sanitary, and special-care waste) and require industrial units such as cement and waste-to-energy plants to progressively substitute solid fuel with Refuse Derived Fuel (RDF). Statement 2 is not correct because urban local bodies must map legacy landfills and dumpsites by October 31, 2026, not by the end of 2030."
+  },
+  {
+    "question": "With reference to the rules governing hazardous, construction and demolition waste management in India, consider the following statements:\n1. Under the Hazardous and Other Wastes (Management and Transboundary Movement) (HOWM) Rules, 2016, the occupier of the disposal facility shall not be liable for all damages caused to the environment due to improper handling and management of the hazardous and other waste.\n2. The Environment (Construction and Demolition) Waste Management Rules, 2025 emphasise environmentally sound waste management, circular economy principles, Extended Producer Responsibility (EPR) and strengthened compliance mechanisms.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "explanation": "Statement 2 is correct: The Environment (Construction and Demolition) Waste Management Rules, 2025 (effective April 1, 2026) emphasize circular economy principles, Extended Producer Responsibility (EPR), and stronger compliance. Statement 1 is not correct because under the HOWM Rules, 2016, the occupier, importer/exporter, and operator are strictly liable for all environmental and third-party damages caused by improper waste handling."
+  },
+  {
+    "question": "With reference to the Plastic Waste Management (Amendment) Rules, 2022, consider the following statements regarding Extended Producer Responsibility (EPR) for plastic packaging in India:\n1. EPR is based on the principles of 'polluter pays' and circular economy.\n2. EPR for plastic packaging is governed by the Ministry of Environment, Forest and Climate Change and is enforced by the Central Pollution Control Board.\n3. Producers, Importers and Brand Owners can meet their EPR targets only through their own recycling, and cannot buy EPR certificates from others.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 2 are correct: Plastic packaging EPR is rooted in the 'polluter pays' and circular economy principles, notified by MoEFCC and enforced by CPCB via a centralized online portal. Statement 3 is not correct because PIBOs can purchase surplus EPR certificates from registered plastic waste processors/recyclers to fulfill their obligations."
+  },
+  {
+    "question": "Consider the following information with reference to greenhouse gases:\n1. Carbon dioxide | Cement production | Removed from the atmosphere when absorbed by plants\n2. Nitrous oxide | Treatment of wastewater | Synthetic gas with global warming potential in the tens of thousands\n3. Hydrofluorocarbons | Household, commercial and industrial applications | Traps more heat than carbon dioxide for a given mass\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Rows 1 and 3 are correctly matched: CO2 is emitted during cement production and sequestered by plants, while HFCs are emitted from refrigeration/AC/industrial applications and have high heat-trapping capacity per unit mass. Row 2 is not correctly matched because Nitrous oxide (N2O) is a naturally occurring gas (with a GWP of ~265-298), whereas synthetic gases with GWPs in the thousands to tens of thousands are fluorinated gases like SF6 and PFCs."
+  },
+  {
+    "question": "With reference to water vapour in the atmosphere, consider the following statements:\n1. Water vapour in the atmosphere is one of the factors responsible for Earth's greenhouse effect.\n2. Increased water vapor in the atmosphere may amplify the warming caused by other greenhouse gases.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "explanation": "Both statements are correct. Water vapour is Earth's most abundant greenhouse gas (accounting for roughly half of the natural greenhouse effect), and because warmer air holds more water vapour, rising temperatures from CO2/methane trigger a positive feedback loop that amplifies global warming."
+  },
+  {
+    "question": "With reference to the Greenhouse Gas (GHG) Protocol, consider the following statements:\n1. Emissions from combustion in company-owned vehicles are classified as Scope 1 emissions.\n2. Emissions from the generation of electricity purchased by a company are classified as Scope 2 emissions.\n3. Reporting of Scope 3 emissions is mandatory for companies.\n4. Direct CO2 emissions from the combustion of biomass shall be included in Scope 1 emissions.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 2 are correct: Scope 1 covers direct emissions from company-owned/controlled sources (such as fleet vehicles), and Scope 2 covers indirect emissions from purchased electricity. Statement 3 is not correct because Scope 3 (value-chain indirect emissions) is an optional reporting category under the GHG Protocol Corporate Standard, and Statement 4 is not correct because direct CO2 emissions from biomass combustion are reported separately rather than included in Scope 1."
+  },
+  {
+    "question": "Consider the following statements:\nStatement-I: Ocean acidification makes it harder for calcifying organisms such as oysters and corals to build and maintain their shells and skeletons.\nStatement-II: As ocean acidification increases, available carbonate ions bond with excess hydrogen ions in seawater.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+      "C) Statement-I is correct, but Statement-II is not correct",
+      "D) Statement-I is not correct, but Statement-II is correct"
+    ],
+    "answer": "A",
+    "explanation": "When oceans absorb excess atmospheric CO2, carbonic acid forms and dissociates into hydrogen ions (H+). These excess hydrogen ions bind with free carbonate ions (CO3^2-) to form bicarbonate, depleting the carbonate ions needed by calcifying marine organisms (corals, oysters, pteropods) to build calcium carbonate shells and skeletons."
+  },
+  {
+    "question": "Consider the following descriptions:\nDescription I: A stress response in which corals expel the symbiotic algae living in their tissues, losing their major source of food and becoming more susceptible to disease. It can be triggered by warm as well as cold water temperatures.\nDescription II: A decline in the oxygen content of ocean waters, driven by climate change and increased nutrient discharges, with consequences such as expanding algal blooms and shifts in species distributions.\nDescription III: Extreme rises in ocean temperature for an extended period, which can trigger mass mortality among non-mobile organisms and are associated with the likelihood of cyclones and heavy precipitation.\nWhich one of the following correctly matches the descriptions with the phenomena above?",
+    "options": [
+      "A) I- Marine heatwave; II - Ocean deoxygenation; III - Coral bleaching",
+      "B) I- Ocean deoxygenation; II - Coral bleaching; III - Marine heatwave",
+      "C) I- Coral bleaching; II - Ocean deoxygenation; III - Marine heatwave",
+      "D) I- Coral bleaching; II - Marine heatwave; III - Ocean deoxygenation"
+    ],
+    "answer": "C",
+    "explanation": "Description I defines coral bleaching (expulsion of symbiotic zooxanthellae algae under thermal stress); Description II defines ocean deoxygenation (loss of dissolved oxygen in seawater due to warming and eutrophication); and Description III defines a marine heatwave (prolonged extreme ocean warming)."
+  },
+  {
+    "question": "Consider the following passage with reference to cryosphere decline:\nThe cryosphere is the frozen part of the world its glaciers and ice sheets, snow, permafrost, sea ice, lake ice and river ice. It supplies fresh water to millions of people, stabilizes the global climate, and protects coastal settlements from sea level rise by keeping ice in its frozen state. All people on Earth depend on the cryosphere - directly or indirectly. 70% of Earth's fresh water exists as glaciers and ice sheets, and 2 billion people depend upon meltwater from glaciers as a seasonal source of water. The continued increase of global anthropogenic emissions of greenhouse gases and short-lived climate forces drive climate change and cause the cryosphere to change rapidly. Sea level rise, from melting glaciers and ice sheets, is flooding low-lying coastal areas and causing erosion, putting millions of people in coastal cities and island communities at risk.\nWhich one of the following conclusions follows from the above passage?",
+    "options": [
+      "A) Communities far from polar and mountain regions remain unaffected by cryosphere decline.",
+      "B) Cryosphere decline is driven mainly by natural variability rather than human emissions.",
+      "C) Loss of glaciers and ice sheets threatens both freshwater supplies and low-lying coastal areas.",
+      "D) Melting of sea ice alone is the main contributor to global sea level rise."
+    ],
+    "answer": "C",
+    "explanation": "Option (c) directly follows from the passage: 2 billion people rely on glacial meltwater for seasonal freshwater supplies, and melting land-based glaciers and ice sheets drive sea-level rise that threatens low-lying coastal cities and island communities."
+  },
+  {
+    "question": "Consider the following statements:\nStatement-I: Mitigation alone is not sufficient to address climate change, and countries also need to adapt to it.\nStatement-II: The world is already facing increasingly severe weather, which is taking a toll on government budgets worldwide.\nStatement-III: Carbon taxes can provide an additional revenue stream for governments.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-II and Statement-III are correct and both of them explain Statement-I",
+      "B) Both Statement-II and Statement-III are correct but only one of them explains Statement-I",
+      "C) Only one of the Statements II and III is correct and that explains Statement-I",
+      "D) Neither Statement-II nor Statement-III is correct"
+    ],
+    "answer": "B",
+    "explanation": "Statements I, II, and III are all factually correct. However, only Statement-II (that severe weather impacts are already occurring and straining national budgets) explains why adaptation is urgently needed alongside mitigation (Statement-I), whereas Statement-III describes a revenue benefit of carbon taxation (a mitigation instrument)."
+  },
+  {
+    "question": "Consider the following descriptions:\nDescription I: A suite of technologies that use chemical reactions to pull carbon dioxide out of the air. Liquid solvents or solid sorbents trap the carbon dioxide, and heat is usually applied to release it and regenerate the material for reuse.\nDescription II: Capture technologies installed at coal- and natural gas-based power, manufacturing and industrial facilities. These technologies support the production of low-cost carbon dioxide for hydrocarbon recovery, revenue-generating products and mineral extraction.\nDescription III: A strategy that speeds up a natural process in which elements like calcium and magnesium, released as rocks are worn away, combine with carbon dioxide to form rocks such as limestone.\nWhich one of the following correctly matches the descriptions with the technologies?",
+    "options": [
+      "A) I- Point-source capture; II - Direct air capture; III - Enhanced rock weathering",
+      "B) I- Direct air capture; II - Enhanced rock weathering; III - Point-source capture",
+      "C) I- Enhanced rock weathering; II - Point-source capture; III - Direct air capture",
+      "D) I- Direct air capture; II - Point-source capture; III - Enhanced rock weathering"
+    ],
+    "answer": "D",
+    "explanation": "Description I describes Direct Air Capture (DAC), which chemically scrubs CO2 directly from ambient air; Description II describes Point-Source Capture at fossil-fuel power and industrial plants; and Description III describes Enhanced Rock Weathering, which accelerates mineral carbonation of CO2 into stable carbonates like limestone."
+  },
+  {
+    "question": "With reference to decarbonisation of the industrial sector, consider the following statements:\n1. Existing electrification technologies can supply the heat required for cement and virgin steel production, as these processes require temperatures below 500 degree Celsius.\n2. In 2024, India became the first country in the world to introduce an official Green Steel Taxonomy.\n3. Conventional steelmaking uses coal to remove oxygen from iron ore, releasing CO2, whereas green hydrogen-based direct reduced iron (DRI) uses hydrogen as a reducing agent, producing water vapour instead of carbon dioxide.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 2 and 3 are correct: India introduced the world's first official Green Steel Taxonomy in 2024 (setting a threshold of <2.2 tonnes CO2e per tonne of finished steel), and green hydrogen-based DRI emits water vapour instead of CO2. Statement 1 is not correct because cement and virgin steel production require extreme temperatures above 1,000°C, making them hard-to-abate sectors."
+  },
+  {
+    "question": "Two cities face extreme summer heat. City X is a coastal city where humidity remains close to 100 percent, while City Y is a desert city with low humidity. Consider the following measures:\n1. Installing evaporative (swamp) coolers to cool homes in City X\n2. Installing evaporative (swamp) coolers to cool homes in City Y\n3. Ensuring access to functional air conditioning for elderly residents with heart conditions in City X\n4. Providing fans and shade to outdoor workers in City X as adequate protection when wet-bulb temperatures approach 95 degrees Fahrenheit\nWhich of the above measures are likely to be effective in building resilience to heat stress?",
+    "options": [
+      "A) 1 and 4 only",
+      "B) 2 and 3 only",
+      "C) 1, 2 and 3 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "B",
+    "explanation": "Measures 2 and 3 are effective: Evaporative (swamp) coolers work efficiently in hot, dry desert climates like City Y (2), whereas in near-100% humidity coastal climates like City X, evaporative cooling fails and vulnerable residents require mechanical air conditioning (3). Measure 1 fails because saturated air cannot absorb more moisture, and Measure 4 is ineffective because at wet-bulb temperatures near 95°F (35°C), sweat cannot evaporate and fans/shade alone cannot prevent fatal heatstroke."
+  },
+  {
+    "question": "Consider the following pairs:\n1. Stockholm Conference (1972) | Creation of the United Nations Environment Programme\n2. Earth Summit, Rio de Janeiro (1992) | Launch of a process to develop the Sustainable Development Goals\n3. World Summit on Sustainable Development, Johannesburg (2002) | Creation of the Commission on Sustainable Development\n4. Rio+20 Conference (2012) | Adoption of guidelines on green economy policies\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "explanation": "Pairs 1 and 4 are correctly matched: The 1972 Stockholm Conference led to the creation of UNEP, and the 2012 Rio+20 Conference adopted guidelines on green economy policies. Pair 2 is incorrect because the SDG process was launched at Rio+20 (2012), and Pair 3 is incorrect because the Commission on Sustainable Development was created following the 1992 Rio Earth Summit."
+  },
+  {
+    "question": "With reference to the United Nations Framework Convention on Climate Change (UNFCCC), consider the following statements:\n1. Under the principle of common but differentiated responsibilities and respective capabilities, developing country Parties should take the lead in combating climate change.\n2. Annex II Parties primarily include the countries with economies in transition.\n3. Where there are threats of serious or irreversible damage, lack of full scientific certainty should not be used as a reason for postponing measures to address climate change.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 3 (the precautionary principle under Article 3.3 of the UNFCCC) is correct. Statement 1 is not correct because developed country Parties (not developing countries) are required to take the lead under CBDR-RC. Statement 2 is not correct because Annex II Parties consist of wealthy OECD members of Annex I obligated to provide climate finance and technology, excluding Economies in Transition (EITs)."
+  },
+  {
+    "question": "With reference to United Nations Framework Convention on Climate Change (UNFCCC), consider the following statements about the mechanisms under the Kyoto Protocol:\n1. Emissions trading allows countries with unused permitted emissions to sell this excess capacity to countries that are over their targets.\n2. Under joint implementation, an Annex B Party earns credits from an emission-reduction project in a developing country.\n3. Under the clean development mechanism, an Annex B Party earns certified emission reductions from an emission-reduction project in a developing country.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Statements 1 and 3 are correct: International Emissions Trading (Article 17) allows trading of surplus Assigned Amount Units (AAUs) among Annex B Parties, and the Clean Development Mechanism (Article 12) allows Annex B Parties to earn Certified Emission Reductions (CERs) from projects in developing (non-Annex I) countries. Statement 2 is not correct because Joint Implementation (Article 6) involves projects between two Annex B Parties (earning ERUs), not in a developing country."
+  },
+  {
+    "question": "With reference to the global climate treaty, consider the following statements about the Paris Agreement:\n1. The Paris Agreement aims to hold the increase in global average temperature to well below 1.5°C above pre-industrial levels by 2050 as a mandatory target.\n2. Each successive nationally determined contribution is meant to reflect a higher degree of ambition than the previous one.\n3. Information gathered through the enhanced transparency framework feeds into the Global Stocktake, which assesses the progress of each country individually.\nWhich of the statements given above is correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 3 only",
+      "D) None"
+    ],
+    "answer": "B",
+    "explanation": "Only Statement 2 is correct: Under the Paris Agreement's ratchet mechanism, each successive NDC every five years must represent a progression and higher ambition over the previous one. Statement 1 is incorrect because the mandatory overarching goal is to hold warming 'well below 2°C' while pursuing efforts to limit it to 1.5°C. Statement 3 is incorrect because the Global Stocktake assesses collective global progress, not individual country performance."
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: Article 6 of the Paris Agreement allows countries to cooperate voluntarily to achieve the emission reduction targets set out in their Nationally Determined Contributions (NDCs).\nStatement II: Under Article 6 of the Paris agreement, the accounting mechanism ensures that an emission reduction transferred from one country to another is counted toward the NDC of both the countries.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement I and Statement II are correct and Statement II explains Statement I",
+      "B) Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+      "C) Statement I is correct but Statement II is not correct",
+      "D) Statement I is not correct but Statement II is correct"
+    ],
+    "answer": "C",
+    "explanation": "Statement I is correct: Article 6 provides frameworks for voluntary international cooperation (market and non-market mechanisms) to achieve NDC targets. Statement II is not correct because Article 6 requires 'corresponding adjustments' specifically to prevent double counting, ensuring an internationally transferred mitigation outcome is counted toward only one country's NDC."
+  },
+  {
+    "question": "With reference to India's Long-Term Low-Carbon Development Strategy (LT-LEDS), consider the following statements:\n1. It aims to achieve net-zero emissions by the end of 2050.\n2. It includes carbon dioxide removal technologies as one of its strategic transitions.\n3. In India, 50% Foreign Direct Investment (FDI) in the renewable energy sector is allowed via the automatic route as of now.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "explanation": "Only Statement 2 is correct: India's LT-LEDS (submitted at COP27 in 2022) identifies seven key strategic transitions, including Carbon Dioxide Removal (CDR) technologies. Statement 1 is incorrect because India's net-zero target year is 2070 (not 2050), and Statement 3 is incorrect because up to 100% FDI is permitted in the renewable energy sector under the automatic route."
+  },
+  {
+    "question": "With reference to the Conference of Parties (Cop) of United Nations Framework Convention on Climate Change (UNFCCC), Consider the following pairs:\n1. COP26 | Launch of Global Cooling Pledge\n2. COP27 | Launch of Mangrove Climate Alliance\n3. COP28 | Adoption of Baku Declaration on Global Climate Transparency\n4. COP29 | Launch of Global River Cities Alliance (GRCA)\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "A",
+    "explanation": "Only Pair 2 is correctly matched: The Mangrove Alliance for Climate (MAC) was launched at COP27 in Sharm el-Sheikh (2022) by UAE and Indonesia. Pair 1 is incorrect because the Global Cooling Pledge was launched at COP28 (Dubai, 2023); Pair 3 is incorrect because the Baku Declaration on Global Climate Transparency was adopted at COP29 (Baku, 2024); and Pair 4 is incorrect because the Global River Cities Alliance (GRCA) was launched at COP28 (2023)."
+  }
+]

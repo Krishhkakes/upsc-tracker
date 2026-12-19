@@ -1,0 +1,150 @@
+<section id="habits-page-wrapper">
+    <div class="rev-header" style="margin-bottom: 20px;">
+        <div>
+            <h2>Habits, Sleep & Daily Journal</h2>
+            <p style="color:var(--text-light); font-size: 0.95rem;">Track consistency, recovery, and daily mindfulness in one place</p>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+            <div class="rev-part-nav" style="margin-bottom: 0;">
+                <button class="rev-tab-btn active" onclick="window.switchHabitsJournalTab('all', this)">All</button>
+                <button class="rev-tab-btn" onclick="window.switchHabitsJournalTab('habits', this)">🔥 Habits & Sleep</button>
+                <button class="rev-tab-btn" onclick="window.switchHabitsJournalTab('journal', this)">📖 Daily Journal</button>
+            </div>
+            <button class="btn-primary" id="btn-add-habit-top" onclick="window.addNewHabit()">+ Add Habit</button>
+        </div>
+    </div>
+
+    <!-- PART 1: HABITS & SLEEP SECTION -->
+    <div id="hj-section-habits">
+        <div class="habit-stats-row">
+            <div class="habit-stat-card">
+                <div class="icon-circle red-light"><span class="icon-text">↗</span></div>
+                <div class="stat-text-block">
+                    <h3 id="habit-avg-comp">0%</h3>
+                    <p>AVG COMPLETION</p>
+                </div>
+            </div>
+            <div class="habit-stat-card">
+                <div class="icon-circle orange-light"><span class="icon-text">🔥</span></div>
+                <div class="stat-text-block">
+                    <h3 id="habit-best-streak">0d</h3>
+                    <p>BEST STREAK<br><span id="habit-best-streak-name" style="color:var(--text-faded); font-weight: 500;">None</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="habits-container"></div>
+
+        <!-- SLEEP TRACKER -->
+        <div class="habit-card" style="margin-top: 30px;">
+            <div class="habit-header">
+                <h3>Sleep Tracker</h3>
+            </div>
+
+            <div class="sleep-stats-row">
+                <div class="sleep-stat">
+                    <span class="sleep-stat-val" id="sleep-avg">0h 0m</span>
+                    <span class="sleep-stat-label">Avg Daily Sleep (14d)</span>
+                </div>
+                <div class="sleep-stat">
+                    <span class="sleep-stat-val" id="sleep-cumulative">0h 0m</span>
+                    <span class="sleep-stat-label">Cumulative Sleep (30d)</span>
+                </div>
+            </div>
+
+            <div class="sleep-input-row">
+                <label>Log Sleep:</label>
+                <input type="date" id="sleep-date-input">
+                <input type="number" id="sleep-hours" placeholder="Hrs" min="0" max="24" style="width: 70px;">
+                <input type="number" id="sleep-mins" placeholder="Mins" min="0" max="59" style="width: 70px;">
+                <button class="btn-primary" onclick="window.logSleep()" style="padding: 6px 12px; font-size: 0.9rem;">💾 Save</button>
+            </div>
+
+            <div class="sleep-graph-container">
+                <div id="sleep-graph"></div>
+            </div>
+
+            <div class="sleep-legend">
+                <span style="color: #10b981; font-weight: bold;">● Good Sleep (≥ 6.5h)</span>
+                <span style="color: #ef4444; font-weight: bold; margin-left: 15px;">● Bad Sleep</span>
+                <span style="color: #94a3b8; font-weight: bold; margin-left: 15px;">- - - Threshold</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 2: DAILY JOURNAL SECTION -->
+    <div id="hj-section-journal" style="max-width: 720px; margin: 40px auto 0 auto;">
+        <div style="text-align: center; margin-bottom: 25px;">
+            <h2 style="font-size: 1.7rem; font-weight: 700; letter-spacing: 1.5px; color: var(--text-main); margin-bottom: 5px;">A MOMENT FOR ME</h2>
+            <p style="color: var(--text-light); font-style: italic;">Reflect, reset, and reconnect</p>
+        </div>
+
+        <div id="journal-form" style="background: var(--bg-card); border-radius: 16px; padding: 24px; box-shadow: var(--shadow-lg); border: 1px solid var(--border-light);">
+            <div style="text-align: right; margin-bottom: 15px;">
+                <input type="date" id="j-date" style="border: 1px solid var(--border-main); background: var(--bg-hover); padding: 8px 15px; border-radius: 20px; color: var(--text-main); font-family: inherit; font-size: 13px; cursor: pointer; outline: none;">
+            </div>
+
+            <div class="j-card">
+                <div class="j-icon">☀️</div>
+                <div class="j-content">
+                    <span class="j-label">Today I intend to:</span>
+                    <input type="text" id="j-intent" class="j-input" autocomplete="off">
+                </div>
+            </div>
+
+            <div class="j-card">
+                <div class="j-icon">📝</div>
+                <div class="j-content">
+                    <span class="j-label">What I did:</span>
+                    <input type="text" id="j-did1" class="j-input" autocomplete="off">
+                    <input type="text" id="j-did2" class="j-input" autocomplete="off">
+                </div>
+            </div>
+
+            <div class="j-card">
+                <div class="j-icon">🌧️</div>
+                <div class="j-content">
+                    <span class="j-label">Unwanted experiences:</span>
+                    <input type="text" id="j-unwanted1" class="j-input" autocomplete="off">
+                    <input type="text" id="j-unwanted2" class="j-input" autocomplete="off">
+                </div>
+            </div>
+
+            <div class="j-card">
+                <div class="j-icon">🌙</div>
+                <div class="j-content">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <span class="j-label" style="margin: 0;">How I feel right now:</span>
+                        <button type="button" class="j-mood-btn" onclick="window.setMood(this, 'Happy')">🙂</button>
+                        <button type="button" class="j-mood-btn active" onclick="window.setMood(this, 'Neutral')">😐</button>
+                        <button type="button" class="j-mood-btn" onclick="window.setMood(this, 'Sad')">☹️</button>
+                        <input type="hidden" id="j-mood-val" value="Neutral">
+                    </div>
+
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                        <span style="font-size: 13px; color: var(--text-light); white-space: nowrap;">One thing that went well</span>
+                        <input type="text" id="j-well" class="j-input" style="margin:0;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <span style="font-size: 13px; color: var(--text-light); white-space: nowrap;">One thing I can let go of</span>
+                        <input type="text" id="j-letgo" class="j-input" style="margin:0;">
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: var(--color-amber-light); border-radius: 12px; padding: 15px; text-align: center;">
+                <div style="font-weight: bold; letter-spacing: 1px; color: var(--color-amber);">AFFIRMATION OF THE DAY ✨</div>
+                <div id="daily-affirmation" style="margin-top: 5px; font-style: italic; color: var(--color-amber);">Loading...</div>
+            </div>
+
+            <button id="save-journal-btn" onclick="window.saveStructuredJournal()" style="width: 100%; background: var(--color-blue); color: white; padding: 15px; border: none; border-radius: 12px; margin-top: 20px; font-size: 16px; cursor: pointer; font-weight: bold; transition: 0.2s;">📖 Add Page to My Book</button>
+        </div>
+
+        <div style="margin-top: 40px; border-bottom: 2px solid var(--border-main); padding-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end;">
+            <h3 style="color: var(--text-main); margin: 0;">My Journal Pages</h3>
+            <div id="journal-stats" style="font-size: 14px; color: var(--text-muted); font-weight: 600;"></div>
+        </div>
+
+        <div id="journal-book" style="margin-top: 20px; display: flex; flex-direction: column; gap: 20px;"></div>
+    </div>
+</section>

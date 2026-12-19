@@ -1,0 +1,67 @@
+<section id="tasks" class="page active">
+    <h2>Task Manager</h2>
+    <div class="task-stats-bar">
+        <div class="stat-card"><span class="stat-label">All</span><span class="stat-val" id="stat-today-total">0</span></div>
+        <div class="stat-card"><span class="stat-label">Today</span><span class="stat-val text-amber" id="stat-today-due">0</span></div>
+        <div class="stat-card"><span class="stat-label">Backlog</span><span class="stat-val text-red" id="stat-backlog">0</span></div>
+        <div class="stat-card"><span class="stat-label">Tomorrow</span><span class="stat-val text-blue" id="stat-tomorrow">0</span></div>
+    </div>
+    <div class="task-form-card">
+        <h3>Add UPSC Task</h3>
+        <form id="task-form">
+            <div class="hierarchical-dropdowns">
+                <select id="task-paper" required><option value="">Select Paper / Category</option></select>
+                <select id="task-subject" required><option value="">Select Subject</option></select>
+                <select id="task-topic" required><option value="">Select Topic</option></select>
+            </div>
+            <div id="custom-topic-container" style="display: none; margin-top: 10px;">
+                <input type="text" id="task-custom-topic" placeholder="Enter New Syllabus Topic Name...">
+            </div>
+            <div class="form-row" style="margin-top: 10px;">
+                <input type="text" id="task-details" placeholder="Specific details (e.g., Read magazine / solve PYQs)">
+            </div>
+            <div class="form-grid" style="margin-top: 10px; display: flex; gap: 10px;">
+                <input type="date" id="task-date" required style="flex: 1;">
+                <button type="submit" class="btn-primary" style="flex: 1;">+ Add Task</button>
+            </div>
+            <p style="font-size: 0.8rem; color: var(--text-light); margin-top: 10px; font-style: italic;">
+                * Auto-Spaced Revisions: Optional (3 Days, 1 Week, 2 Weeks) • GS / Prelims / CA (3 Days, 7 Days, 15 Days).
+            </p>
+        </form>
+    </div>
+    <div class="task-control-bar">
+        <div class="filter-pills">
+            <button class="task-filter-btn active" data-filter="all">All</button>
+            <button class="task-filter-btn" data-filter="today">Today</button>
+            <button class="task-filter-btn" data-filter="backlog">Backlog</button>
+            <button class="task-filter-btn" data-filter="tomorrow">Tomorrow</button>
+        </div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <button type="button" class="task-filter-btn" style="border-color: var(--color-amber); color: var(--color-amber);" onclick="window.shiftBacklogToToday()" title="Move all overdue tasks to Today">⚡ Pull Backlog to Today</button>
+            <button type="button" class="task-filter-btn" style="border-color: var(--color-blue); color: var(--color-blue);" onclick="window.distributeBacklogEvenly()" title="Spread overdue tasks across the next 5 days">🌊 Spread Backlog (5d)</button>
+            <div class="task-cat-select" style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <select id="task-filter-stage" title="Filter by Revision Stage">
+                    <option value="all">All Stages</option>
+                    <option value="FR">FR (First Read)</option>
+                    <option value="R1">R1 (Revision 1)</option>
+                    <option value="R2">R2 (Revision 2)</option>
+                    <option value="R3">R3 (Revision 3)</option>
+                </select>
+                <select id="task-filter-cat">
+                    <option value="all">All Categories</option>
+                    <option value="Prelims GS1">Prelims GS1</option>
+                    <option value="Prelims CSAT">Prelims CSAT</option>
+                    <option value="Mains Essay">Mains Essay</option>
+                    <option value="Mains GS1">Mains GS1</option>
+                    <option value="Mains GS2">Mains GS2</option>
+                    <option value="Mains GS3">Mains GS3</option>
+                    <option value="Mains GS4">Mains GS4</option>
+                    <option value="Optional Paper 1">Optional Paper 1</option>
+                    <option value="Optional Paper 2">Optional Paper 2</option>
+                    <option value="Current Affairs">Current Affairs</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div id="task-list-container" class="task-list"></div>
+</section>

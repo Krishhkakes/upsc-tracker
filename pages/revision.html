@@ -1,0 +1,64 @@
+<section id="revision-page-wrapper">
+    <div class="rev-header">
+        <div>
+            <h2>Revision Tracker</h2>
+            <p style="color:var(--text-light); font-size: 0.95rem;">Smart spaced repetition for effective UPSC preparation</p>
+        </div>
+        <button class="btn-primary" onclick="window.loadPage('tasks')">+ Add Topic</button>
+    </div>
+
+    <!-- 4-Part Segmented Navigation -->
+    <div class="rev-part-nav">
+        <button class="rev-tab-btn active" data-part="all">All</button>
+        <button class="rev-tab-btn" data-part="prelims">Prelims</button>
+        <button class="rev-tab-btn" data-part="mains">Mains</button>
+        <button class="rev-tab-btn" data-part="optional">Optional</button>
+        <button class="rev-tab-btn" data-part="ca">Current Affairs</button>
+    </div>
+
+    <!-- Circular Progress Rings -->
+    <div class="rev-progress-row" id="rev-progress-container">
+        <div class="rev-circle-wrap" id="circle-total"></div>
+        <div class="rev-circle-wrap" id="circle-r1"></div>
+        <div class="rev-circle-wrap" id="circle-r2"></div>
+        <div class="rev-circle-wrap" id="circle-r3"></div>
+    </div>
+
+    <!-- Side-by-Side Panels -->
+    <div class="rev-middle-row">
+        <div class="rev-box">
+            <div class="rev-box-header">
+                <h3><span style="color:var(--color-amber); margin-right:8px;">⏱️</span> TODAY'S REVISION</h3>
+            </div>
+            <div class="rev-list" id="rev-today-list"></div>
+        </div>
+        
+        <div class="rev-box">
+            <div class="rev-box-header">
+                <h3><span style="color:var(--color-red); margin-right:8px;">📅</span> UPCOMING REVISION</h3>
+            </div>
+            <div class="rev-list" id="rev-upcoming-list"></div>
+        </div>
+    </div>
+
+    <!-- Bottom Section: Daily Column View -->
+    <div class="rev-bottom-header">
+        <span style="color:var(--text-muted);">Showing revisions for: <strong id="rev-display-date" style="color:var(--text-main);"></strong></span>
+        <input type="date" id="rev-date-picker" style="padding: 8px; border-radius: 6px; border: 1px solid var(--border-main); background: var(--bg-card); color: var(--text-main); outline:none; font-family:inherit;">
+    </div>
+    
+    <div class="rev-columns-row">
+        <div class="rev-col">
+            <div class="rev-col-header">R1 REVISE <span class="rev-badge-count" id="r1-count">0</span></div>
+            <div class="rev-col-list" id="rev-r1-list"></div>
+        </div>
+        <div class="rev-col">
+            <div class="rev-col-header">R2 REVISE <span class="rev-badge-count" id="r2-count">0</span></div>
+            <div class="rev-col-list" id="rev-r2-list"></div>
+        </div>
+        <div class="rev-col">
+            <div class="rev-col-header">R3 REVISE <span class="rev-badge-count" id="r3-count">0</span></div>
+            <div class="rev-col-list" id="rev-r3-list"></div>
+        </div>
+    </div>
+</section>

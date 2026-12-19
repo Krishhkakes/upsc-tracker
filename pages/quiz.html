@@ -1,0 +1,271 @@
+<section id="quiz-page-wrapper">
+    <div class="classy-quiz-container">
+        <div class="rev-header" style="margin-bottom: 22px;">
+            <h2>Mock Tests</h2>
+            <div class="rev-part-nav" style="margin-bottom: 0;">
+                <button class="rev-tab-btn active" onclick="window.switchQuizHubSubtab('library', this)">📚 Tests</button>
+                <button class="rev-tab-btn" onclick="window.switchQuizHubSubtab('heatmap', this)">🟩 Heatmap</button>
+                <button class="rev-tab-btn" onclick="window.switchQuizHubSubtab('mistakes', this)">📕 Mistakes (<span id="mistake-count">0</span>)</button>
+                <button class="rev-tab-btn" onclick="window.switchQuizHubSubtab('trajectory', this)">📈 Trajectory</button>
+            </div>
+        </div>
+
+        <!-- 1. HUB VIEW -->
+        <div id="quiz-dashboard-view">
+            <!-- SUB-TAB 1: TEST SERIES LIBRARY -->
+            <div id="qhub-tab-library">
+                <div class="classy-card" style="margin-bottom: 20px; border-top: 4px solid var(--color-blue);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+                        <h3 style="margin:0; font-size: 1.15rem;">Test Series</h3>
+                        <div style="display:flex; gap:8px; align-items:center;">
+                            <select id="launch-question-count" class="classy-input" style="width:auto; padding:7px 12px; font-size:0.82rem; font-weight:700;">
+                                <option value="ALL">Full Test</option>
+                                <option value="10">10 Qs</option>
+                                <option value="25">25 Qs</option>
+                                <option value="50">50 Qs</option>
+                                <option value="100">100 Qs</option>
+                            </select>
+                            <button class="cal-nav-btn" onclick="window.syncVSCodeQuizzes()">🔄 Sync</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-mode-tabs" style="margin-bottom: 14px;">
+                        <button class="quiz-mode-tab active" onclick="window.switchLibraryCategory('Prelims', this)">📘 Prelims (<span id="lib-count-Prelims">0</span>)</button>
+                        <button class="quiz-mode-tab" onclick="window.switchLibraryCategory('CSAT', this)">🧮 CSAT (<span id="lib-count-CSAT">0</span>)</button>
+                        <button class="quiz-mode-tab" onclick="window.switchLibraryCategory('Current Affairs', this)">📰 Current Affairs (<span id="lib-count-CA">0</span>)</button>
+                    </div>
+
+                    <div id="prelims-source-bar" style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px;">
+                        <button class="cal-tab-btn active" onclick="window.switchPrelimsSource('all', this)">All Prelims</button>
+                        <button class="cal-tab-btn" onclick="window.switchPrelimsSource('Sarrthi IAS', this)">📁 Sarrthi IAS</button>
+                        <button class="cal-tab-btn" onclick="window.switchPrelimsSource('Understand UPSC', this)">📁 Understand UPSC</button>
+                    </div>
+
+                    <div id="sarrthi-subject-bar" style="display: none; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; padding: 10px; background: var(--bg-alt); border-radius: 10px; border: 1px solid var(--border-light);">
+                        <button class="task-filter-btn active" onclick="window.switchSarrthiSubject('all', this)">All Subjects</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Polity', this)">Polity</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Economy', this)">Economy</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Geography', this)">Geography</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Science & Tech', this)">Science & Tech</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Modern History', this)">Modern History</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Environment', this)">Environment</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('AMAC', this)">AMAC</button>
+                        <button class="task-filter-btn" onclick="window.switchSarrthiSubject('Mapping', this)">Mapping</button>
+                    </div>
+
+                    <button class="classy-btn" style="padding:10px 14px; font-size:0.85rem; margin-bottom:16px; background:var(--color-purple);" onclick="window.startCombinedCategoryMock()">
+                        🎲 Combined Test
+                    </button>
+
+                    <div id="saved-quizzes-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; max-height: 360px; overflow-y: auto; padding-right: 4px;"></div>
+                </div>
+
+                <details class="classy-card" style="padding: 16px 22px;">
+                    <summary style="cursor: pointer; font-weight: 700; font-size: 0.95rem; color: var(--text-main);">
+                        ⚡ Custom Practice Generator
+                    </summary>
+                    <div style="margin-top: 16px;">
+                        <div class="quiz-mode-tabs">
+                            <button class="quiz-mode-tab active" onclick="window.switchQuizGenMode('syllabus', this)">🎯 Notes & Vault</button>
+                            <button class="quiz-mode-tab" onclick="window.switchQuizGenMode('flashcards', this)">🗂️ Flashcards</button>
+                            <button class="quiz-mode-tab" onclick="window.switchQuizGenMode('json', this)">📂 Local JSON</button>
+                        </div>
+
+                        <div id="qmode-syllabus" class="qmode-panel">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;">
+                                <select id="q-gen-source" class="classy-input" onchange="window.toggleSyllabusQuizDropdowns()">
+                                    <option value="custom_topic">Syllabus Topic</option>
+                                    <option value="today_tasks">Today's Tasks</option>
+                                </select>
+                                <select id="q-count-select" class="classy-input">
+                                    <option value="10" selected>10 Qs</option>
+                                    <option value="25">25 Qs</option>
+                                    <option value="50">50 Qs</option>
+                                </select>
+                            </div>
+                            <div id="q-syllabus-pickers" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 12px;">
+                                <select id="q-paper-select" class="classy-input" onchange="window.populateQuizSubjects()"></select>
+                                <select id="q-subject-select" class="classy-input" onchange="window.populateQuizTopics()"></select>
+                                <select id="q-topic-select" class="classy-input"></select>
+                            </div>
+                            <button class="classy-btn" onclick="window.generateSyllabusAIQuiz()">⚡ Generate Offline Drill</button>
+                        </div>
+
+                        <div id="qmode-flashcards" class="qmode-panel" style="display: none;">
+                            <select id="q-fc-category" class="classy-input" style="margin-bottom: 12px;"></select>
+                            <button class="classy-btn" style="background: var(--color-green);" onclick="window.generateQuizFromFlashcards()">⚡ Start</button>
+                        </div>
+
+                        <div id="qmode-json" class="qmode-panel" style="display: none;">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;">
+                                <select id="json-quiz-category" class="classy-input">
+                                    <option value="Prelims">📘 Prelims</option>
+                                    <option value="CSAT">🧮 CSAT</option>
+                                    <option value="Current Affairs">📰 Current Affairs</option>
+                                </select>
+                                <select id="json-quiz-limit" class="classy-input">
+                                    <option value="ALL">All Qs</option>
+                                    <option value="10">10 Qs</option>
+                                    <option value="25">25 Qs</option>
+                                    <option value="50">50 Qs</option>
+                                    <option value="100">100 Qs</option>
+                                </select>
+                            </div>
+                            <input type="file" id="json-file-upload" accept=".json,application/json" multiple onchange="window.uploadJSONQuizFiles(event)" class="classy-input" style="margin-bottom: 10px;">
+                        </div>
+                        <div id="quiz-loading-state" style="display: none; text-align: center; margin-top: 12px; font-weight: 600; color: var(--color-blue);">⏳ Loading...</div>
+                    </div>
+                </details>
+            </div>
+
+            <!-- SUB-TAB 2: HEATMAP -->
+            <div id="qhub-tab-heatmap" style="display: none;">
+                <div class="classy-card" style="border-top: 4px solid var(--color-blue);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
+                        <h3 style="margin: 0;">Accuracy Heatmap</h3>
+                        <div style="display:flex; gap:10px; font-size:0.75rem; font-weight:700;">
+                            <span style="color:#10b981;">🟢 ≥75%</span>
+                            <span style="color:#f59e0b;">🟡 50–74%</span>
+                            <span style="color:#ef4444;">🔴 &lt;50%</span>
+                        </div>
+                    </div>
+                    <div id="heatmap-container" class="heatmap-block-grid"></div>
+                </div>
+            </div>
+
+            <!-- SUB-TAB 3: MISTAKES -->
+            <div id="qhub-tab-mistakes" style="display: none;">
+                <div class="classy-card" style="border-top: 4px solid var(--color-red);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+                        <h3 style="margin: 0;">Mistake Notebook</h3>
+                        <button class="classy-btn" onclick="window.startMistakeQuiz()" style="width:auto; background: var(--color-red); padding: 9px 18px;">🎯 Retest</button>
+                    </div>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px;">
+                        <button class="cal-tab-btn active" id="mistake-tab-Prelims" onclick="window.switchMistakeDivision('Prelims')">📘 Prelims (<span id="m-cnt-pre">0</span>)</button>
+                        <button class="cal-tab-btn" id="mistake-tab-CSAT" onclick="window.switchMistakeDivision('CSAT')">🧮 CSAT (<span id="m-cnt-csat">0</span>)</button>
+                        <select id="mistake-subject-filter" class="classy-input" onchange="window.renderMistakeVaultPage()" style="width:auto; min-width:200px; padding:7px 12px; font-weight:700;">
+                            <option value="all">All Subjects</option>
+                        </select>
+                    </div>
+
+                    <div id="mistake-vault-list" style="display:flex; flex-direction:column; gap:14px; max-height:520px; overflow-y:auto; padding-right:4px;"></div>
+                </div>
+            </div>
+
+            <!-- SUB-TAB 4: TRAJECTORY -->
+            <div id="qhub-tab-trajectory" style="display: none;">
+                <div class="classy-card" style="border-top: 4px solid var(--color-green);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:15px;">
+                        <h3 style="margin: 0; color: var(--text-main);">Trajectory</h3>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span style="font-size:0.8rem; font-weight:700; color:var(--text-muted);">Cutoff:</span>
+                            <input type="number" id="trend-target-cutoff" class="classy-input" value="105" onchange="window.updateTrajectoryTarget()" style="width:80px; padding:6px 10px; text-align:center; font-weight:800;">
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
+                        <select id="trend-paper-select" class="classy-input" style="flex: 2; min-width: 180px; font-weight: 700;" onchange="window.syncTrajectoryDropdown()">
+                            <option value="pre_gs">📘 Prelims GS 1</option>
+                            <option value="pre_csat">🧮 Prelims CSAT</option>
+                            <option value="pre_ca">📰 Current Affairs</option>
+                            <option value="m_essay">Mains Essay</option>
+                            <option value="m_gs1">Mains GS 1</option>
+                            <option value="m_gs2">Mains GS 2</option>
+                            <option value="m_gs3">Mains GS 3</option>
+                            <option value="m_gs4">Mains GS 4</option>
+                            <option value="m_op1">Optional Paper 1</option>
+                            <option value="m_op2">Optional Paper 2</option>
+                        </select>
+                        <input type="number" id="trend-score-input" class="classy-input" placeholder="Score" style="flex: 1; min-width: 120px;">
+                        <button class="classy-btn" style="flex: 1; min-width: 110px; width: auto;" onclick="window.logMockScore()">+ Log</button>
+                        <button class="classy-btn" style="background:var(--color-red); width: auto; padding: 10px 16px;" onclick="window.clearTrendHistory()">Clear</button>
+                    </div>
+
+                    <div id="trend-graph-container" class="trend-graph"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. ACTIVE EXAM UI -->
+        <div id="active-quiz-ui" class="classy-card" style="display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--border-light); padding-bottom: 12px; margin-bottom: 14px;">
+                <div>
+                    <span id="quiz-progress-label" style="font-weight: 800; color: var(--color-blue); font-size: 1rem;">Q1</span>
+                    <span id="quiz-topic-badge" class="badge badge-cat" style="margin-left: 8px;">Polity</span>
+                    <span id="quiz-round-badge" class="badge" style="margin-left: 6px; background: var(--color-green); color: white;">Round 1</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                    <button onclick="window.openFullQuestionPaperModal()" style="background: var(--bg-alt); border: 1px solid var(--color-blue); color: var(--color-blue); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.82rem;">
+                        📄 Full Paper
+                    </button>
+                    <span id="quiz-timer" style="font-family: monospace; font-size: 1.3rem; font-weight: 800; color: var(--color-red); background: var(--color-red-light); padding: 4px 12px; border-radius: 8px;">12:00</span>
+                    <button onclick="window.resetQuizUI()" style="background: none; border: 1px solid var(--border-main); padding: 6px 12px; border-radius: 6px; cursor: pointer; color: var(--text-muted); font-weight: 600;">Exit</button>
+                </div>
+            </div>
+
+            <div class="dday-round-bar">
+                <button class="dday-round-btn active" id="rbtn-1" onclick="window.switchExamRound(1)">🟢 Round 1: 100% (<span id="rcnt-1">0</span>)</button>
+                <button class="dday-round-btn" id="rbtn-2" onclick="window.switchExamRound(2)">🟡 Round 2: 50-50 (<span id="rcnt-2">0</span>)</button>
+                <button class="dday-round-btn" id="rbtn-3" onclick="window.switchExamRound(3)">🟣 Round 3: Blind (<span id="rcnt-3">0</span>)</button>
+                <button class="dday-round-btn" id="rbtn-4" onclick="window.switchExamRound(4)">🔵 Round 4: Review</button>
+            </div>
+
+            <div class="quiz-active-grid">
+                <div>
+                    <div id="quiz-question-text" style="font-size: 1.08rem; line-height: 1.65; font-weight: 600; color: var(--text-main); margin-bottom: 18px; white-space: pre-line;"></div>
+                    <div id="quiz-options-container" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px;"></div>
+
+                    <div style="display:flex; gap:8px; flex-wrap:wrap; background:var(--bg-alt); padding:10px 12px; border-radius:10px; margin-bottom:18px; align-items:center; justify-content:flex-end;">
+                        <button type="button" id="btn-tag-5050" onclick="window.tagQuestionForRound('50-50')" style="padding:6px 12px; border-radius:6px; border:1px solid var(--color-amber); background:var(--bg-card); color:var(--color-amber); font-weight:700; font-size:0.78rem; cursor:pointer;">
+                            🟡 Round 2 (50-50)
+                        </button>
+                        <button type="button" id="btn-tag-blind" onclick="window.tagQuestionForRound('blind')" style="padding:6px 12px; border-radius:6px; border:1px solid var(--color-purple); background:var(--bg-card); color:var(--color-purple); font-weight:700; font-size:0.78rem; cursor:pointer;">
+                            🟣 Round 3 (Blind)
+                        </button>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-top: 1px solid var(--border-light); padding-top: 16px;">
+                        <button class="classy-btn" style="width: auto; background: var(--bg-alt); color: var(--text-main);" onclick="window.prevQuizQuestion()">← Prev</button>
+                        <div style="display: flex; gap: 10px;">
+                            <button class="classy-btn" style="width: auto;" onclick="window.nextQuizQuestion()" id="btn-next-q">Next →</button>
+                            <button class="classy-btn" style="width: auto; background: var(--color-green);" onclick="window.submitQuiz()">✅ Submit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--bg-alt); padding: 16px; border-radius: 12px; border: 1px solid var(--border-main);">
+                    <div style="font-size: 0.82rem; font-weight: 800; color: var(--text-main); text-transform: uppercase; margin-bottom: 10px;">Questions</div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 0.72rem; font-weight: 700; color: var(--text-muted); margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed var(--border-main);">
+                        <div style="display:flex; align-items:center; gap:5px;"><span style="width:12px; height:12px; border-radius:3px; background:#10b981; display:inline-block;"></span> Answered (<span id="pal-cnt-ans">0</span>)</div>
+                        <div style="display:flex; align-items:center; gap:5px;"><span style="width:12px; height:12px; border-radius:3px; background:#f59e0b; display:inline-block;"></span> R2 (<span id="pal-cnt-5050">0</span>)</div>
+                        <div style="display:flex; align-items:center; gap:5px;"><span style="width:12px; height:12px; border-radius:3px; background:#8b5cf6; display:inline-block;"></span> R3 (<span id="pal-cnt-rev">0</span>)</div>
+                        <div style="display:flex; align-items:center; gap:5px;"><span style="width:12px; height:12px; border-radius:3px; background:#ef4444; display:inline-block;"></span> Skipped (<span id="pal-cnt-skip">0</span>)</div>
+                    </div>
+                    <div id="quiz-palette-grid" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; max-height: 290px; overflow-y: auto; padding-right: 4px;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. RESULTS UI -->
+        <div id="quiz-results-ui" class="classy-card" style="display: none;">
+            <div style="text-align: center; padding-bottom: 20px; border-bottom: 1px solid var(--border-light);">
+                <h2 style="margin-bottom: 5px;">Results</h2>
+                <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin: 20px 0;">
+                    <div class="stat-card" style="min-width: 130px;"><span class="stat-label">Net Score</span><span class="stat-val text-blue" id="result-score">0.00</span></div>
+                    <div class="stat-card" style="min-width: 145px;"><span class="stat-label">200 Scale</span><span class="stat-val" style="color:var(--color-purple);" id="result-scaled-score">0 / 200</span></div>
+                    <div class="stat-card" style="min-width: 115px;"><span class="stat-label">Accuracy</span><span class="stat-val" id="result-accuracy">0%</span></div>
+                    <div class="stat-card" style="min-width: 100px;"><span class="stat-label">Correct</span><span class="stat-val text-green" id="res-correct">0</span></div>
+                    <div class="stat-card" style="min-width: 100px;"><span class="stat-label">Wrong</span><span class="stat-val text-red" id="res-wrong">0</span></div>
+                    <div class="stat-card" style="min-width: 100px;"><span class="stat-label">Skipped</span><span class="stat-val text-amber" id="res-skipped">0</span></div>
+                </div>
+
+                <div id="dday-round-analytics-box" style="max-width: 820px; margin: 0 auto 20px auto; text-align: left; background: var(--bg-alt); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-main);"></div>
+                <button class="classy-btn" style="max-width: 220px;" onclick="window.resetQuizUI()">← Back</button>
+            </div>
+
+            <h3 style="margin: 20px 0 12px 0;">Solutions</h3>
+            <div id="quiz-solutions-list" style="display: flex; flex-direction: column; gap: 14px; max-height: 500px; overflow-y: auto; padding-right: 5px;"></div>
+        </div>
+    </div>
+</section>

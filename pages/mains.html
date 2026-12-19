@@ -1,0 +1,145 @@
+<section id="mains-page-wrapper">
+    <div class="rev-header" style="margin-bottom: 20px;">
+        <div>
+            <h2>Mains Answer & Inter-Linkage Lab</h2>
+            <p style="color: var(--text-light); font-size: 0.95rem;">
+                Answers & all-subject inter-linkages generated <strong>strictly from your uploaded PDF Vault</strong> — no upper word limit
+            </p>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+            <input type="password" id="mains-gemini-key" class="marks-input" placeholder="🔑 Gemini API Key (Optional)" onchange="window.saveMainsApiKey(this.value)" style="width: 220px; padding: 8px 12px; font-size: 0.82rem; text-align: left; border: 1px solid var(--color-blue);">
+            <button type="button" class="btn-primary" style="background: var(--color-purple); padding: 9px 15px; font-size: 0.85rem;" onclick="window.togglePDFVaultDrawer()">
+                📚 PDF Vault (<span id="vault-pdf-count">0</span> PDFs)
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= 1. PERMANENT PDF NOTES VAULT ================= -->
+    <div id="pdf-vault-drawer" class="task-form-card" style="border-top: 4px solid var(--color-blue);">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
+            <div>
+                <h3 style="margin: 0; color: var(--text-main);">📚 Permanent PDF Notes Vault (IndexedDB)</h3>
+                <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 3px;">
+                    Upload your subject PDFs once. <strong>All pages</strong> are indexed locally on your device and used strictly as the sole source for answers & cross-subject inter-linkages.
+                </p>
+            </div>
+            <span id="vault-index-status" style="font-size: 0.78rem; font-weight: 700; color: var(--color-green);">⚡ Ready</span>
+        </div>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; background: var(--bg-alt); padding: 12px; border-radius: 10px; border: 1px solid var(--border-main); margin-bottom: 14px;">
+            <select id="pdf-note-category" class="marks-input" style="width: auto; min-width: 220px; padding: 9px 12px; text-align: left; font-weight: 600;">
+                <option value="Polity & Constitution">Polity & Constitution (GS-2)</option>
+                <option value="Governance & Social Justice">Governance & Social Justice (GS-2)</option>
+                <option value="International Relations">International Relations (GS-2)</option>
+                <option value="Economy & Agriculture">Economy & Agriculture (GS-3)</option>
+                <option value="Environment & Disaster Mgmt">Environment & Disaster Mgmt (GS-3)</option>
+                <option value="Science & Technology">Science & Technology (GS-3)</option>
+                <option value="Internal Security">Internal Security (GS-3)</option>
+                <option value="Modern & Post-Ind History">Modern & Post-Ind History (GS-1)</option>
+                <option value="Ancient, Medieval & Art/Culture">Ancient, Medieval & Art/Culture (GS-1)</option>
+                <option value="Geography (India & World)">Geography (GS-1)</option>
+                <option value="Indian Society">Indian Society (GS-1)</option>
+                <option value="Ethics, Integrity & Aptitude (GS-4)">Ethics, Integrity & Aptitude (GS-4)</option>
+                <option value="Sociology Optional Paper 1">Sociology Optional Paper 1</option>
+                <option value="Sociology Optional Paper 2">Sociology Optional Paper 2</option>
+                <option value="Current Affairs & Reports">Current Affairs & Reports</option>
+            </select>
+            <input type="file" id="perm-pdf-upload" accept="application/pdf" multiple style="flex: 1; min-width: 200px; font-size: 0.85rem;">
+            <button type="button" class="btn-primary" id="btn-save-perm-pdf" style="background: var(--color-blue); padding: 9px 18px;" onclick="window.uploadPermanentPDFs()">
+                📥 Upload & Index All Pages
+            </button>
+        </div>
+
+        <div id="perm-pdf-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 10px; max-height: 250px; overflow-y: auto; padding-right: 4px;"></div>
+    </div>
+
+    <!-- ================= 2. QUESTION / QUESTION PAPER INPUT ================= -->
+    <div class="task-form-card" style="border-top: 4px solid var(--color-purple);">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
+            <h3 style="margin: 0; color: var(--text-main);">✍️ Enter Question or Upload Question Paper</h3>
+            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+                <select id="mains-q-subject" class="marks-input" style="width: auto; min-width: 210px; text-align: left; font-weight: 700; padding: 8px 12px; font-size: 0.85rem;">
+                    <option value="Auto-Detect">🎯 Auto-Detect Primary Subject</option>
+                    <option value="Polity & Constitution">Polity & Constitution</option>
+                    <option value="Governance & Social Justice">Governance & Social Justice</option>
+                    <option value="International Relations">International Relations</option>
+                    <option value="Economy & Agriculture">Economy & Agriculture</option>
+                    <option value="Environment & Disaster Mgmt">Environment & Disaster Mgmt</option>
+                    <option value="Science & Technology">Science & Technology</option>
+                    <option value="Internal Security">Internal Security</option>
+                    <option value="Modern & Post-Ind History">Modern & Post-Ind History</option>
+                    <option value="Ancient, Medieval & Art/Culture">Ancient, Medieval & Art/Culture</option>
+                    <option value="Geography (India & World)">Geography</option>
+                    <option value="Indian Society">Indian Society</option>
+                    <option value="Ethics, Integrity & Aptitude (GS-4)">Ethics (GS-4)</option>
+                    <option value="Sociology Optional Paper 1">Sociology Optional Paper 1</option>
+                    <option value="Sociology Optional Paper 2">Sociology Optional Paper 2</option>
+                </select>
+                <label style="font-size: 0.83rem; font-weight: 700; color: var(--color-blue); background: var(--bg-alt); padding: 8px 14px; border-radius: 8px; cursor: pointer; border: 1px dashed var(--color-blue);">
+                    📄 Upload Question Paper PDF
+                    <input type="file" id="mains-qp-pdf-upload" accept="application/pdf" style="display: none;" onchange="window.extractQuestionPaperPDF(event)">
+                </label>
+            </div>
+        </div>
+
+        <textarea id="mains-q-input" rows="5" placeholder="Paste a single UPSC Mains question OR an entire Question Paper (Q1., Q2., 1., 2. ...) here.&#10;&#10;Every point and every subject inter-linkage will be pulled strictly from your uploaded PDFs." style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--border-main); background: var(--bg-card); color: var(--text-main); font-family: inherit; margin-bottom: 12px; resize: vertical;"></textarea>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px;">
+            <button class="btn-primary" id="btn-gen-ai" style="background: var(--color-purple); flex: 1.5; min-width: 210px;" onclick="window.generateSingleMainsAnswer('ai')">
+                ✨ AI Answer (Strict PDFs Only)
+            </button>
+            <button class="btn-primary" id="btn-gen-offline" style="background: var(--color-blue); flex: 1.3; min-width: 200px;" onclick="window.generateSingleMainsAnswer('offline')">
+                ⚡ Offline PDF Extract (Zero Crash)
+            </button>
+            <button class="cal-nav-btn" style="flex: 1; min-width: 165px;" onclick="window.parseQuestionPaperIntoQueue()">
+                📑 Parse Question Paper
+            </button>
+            <button class="cal-nav-btn" style="flex: 1; min-width: 165px; border-color: var(--color-green); color: var(--color-green);" onclick="window.copyStrictPDFPrompt()">
+                📋 Copy Strict-PDF Prompt
+            </button>
+        </div>
+
+        <!-- QUESTION PAPER QUEUE -->
+        <div id="mains-qp-queue-box" style="display: none; background: var(--bg-alt); border: 1px solid var(--border-main); border-radius: 10px; padding: 16px; margin-bottom: 16px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
+                <strong style="color: var(--text-main); font-size: 0.95rem;">📑 Question Paper Queue (<span id="mains-qp-count">0</span> Questions)</strong>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="btn-primary" id="btn-run-qp-offline" style="background: var(--color-blue); padding: 7px 14px; font-size: 0.8rem;" onclick="window.generateAllQueuedQuestions('offline')">⚡ Solve All (Offline PDF)</button>
+                    <button class="btn-primary" id="btn-run-qp-ai" style="background: var(--color-purple); padding: 7px 14px; font-size: 0.8rem;" onclick="window.generateAllQueuedQuestions('ai')">✨ Solve All (AI Strict PDF)</button>
+                    <button class="btn-primary" id="btn-stop-qp-batch" style="display: none; background: var(--color-red); padding: 7px 14px; font-size: 0.8rem;" onclick="window.stopQueuedGeneration()">⏹ Stop</button>
+                    <button class="cal-nav-btn" style="padding: 6px 12px; font-size: 0.8rem;" onclick="window.clearQuestionQueue()">Clear</button>
+                </div>
+            </div>
+            <div id="mains-qp-queue-list" style="display: flex; flex-direction: column; gap: 10px; max-height: 360px; overflow-y: auto; padding-right: 4px;"></div>
+        </div>
+
+        <!-- GENERATED ANSWER OUTPUT PANEL -->
+        <div id="mains-answer-output-wrap" style="display: none; background: var(--bg-alt); border: 1px solid var(--border-main); border-radius: 12px; padding: 20px; margin-top: 12px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--border-main); padding-bottom: 10px; margin-bottom: 12px;">
+                <strong id="mains-active-ans-title" style="color: var(--color-purple); font-size: 1rem;">Answer from Your PDF Vault</strong>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="cal-nav-btn" style="padding: 5px 12px; font-size: 0.78rem;" onclick="window.copyActiveGeneratedAnswer()">📋 Copy Answer</button>
+                    <button class="btn-primary" style="background: var(--color-green); padding: 6px 14px; font-size: 0.78rem;" onclick="window.saveActiveMainsAnswer()">💾 Save to Vault</button>
+                </div>
+            </div>
+            <div id="mains-source-pills" style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px;"></div>
+            <div id="mains-answer-output" style="font-size: 0.94rem; line-height: 1.72; color: var(--text-main);"></div>
+        </div>
+
+        <!-- PASTE EXTERNAL ANSWER (NOTEBOOKLM / GEMINI WEB) -->
+        <details style="margin-top: 14px;">
+            <summary style="cursor: pointer; font-size: 0.84rem; font-weight: 700; color: var(--color-blue);">+ Paste & Save External Answer (from Gemini / NotebookLM)</summary>
+            <textarea id="mains-manual-ans-input" rows="5" placeholder="If you used 'Copy Strict-PDF Prompt' in Gemini or NotebookLM, paste the generated answer here to save it inside your tracker..." style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); background: var(--bg-alt); color: var(--text-main); font-family: inherit; margin: 10px 0;"></textarea>
+            <button class="btn-primary" style="background: var(--color-green); padding: 8px 16px; font-size: 0.84rem;" onclick="window.saveManualMainsAnswer()">💾 Save Pasted Answer</button>
+        </details>
+    </div>
+
+    <!-- ================= 3. SAVED MAINS ANSWERS VAULT ================= -->
+    <div class="task-form-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
+            <h3 style="margin: 0;">🗂️ Saved PDF-Grounded Mains Answers (<span id="saved-mains-ans-count">0</span>)</h3>
+            <input type="text" id="mains-ans-search" class="marks-input" oninput="window.renderSavedMainsAnswers()" placeholder="🔍 Search saved questions, answers, or subjects..." style="max-width: 320px; text-align: left; padding: 7px 12px; font-size: 0.85rem;">
+        </div>
+        <div id="saved-mains-answers-list" style="display: flex; flex-direction: column; gap: 12px;"></div>
+    </div>
+</section>

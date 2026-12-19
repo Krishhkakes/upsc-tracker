@@ -1,0 +1,173 @@
+<section id="quotes-page-wrapper">
+    <div class="rev-header" style="margin-bottom: 24px;">
+        <div>
+            <h2 id="qf-main-title">Quotes, Current Affairs & Data Vault</h2>
+            <p id="qf-main-sub" style="color:var(--text-light); font-size: 0.95rem;">Auto-links Current Affairs, Judgments, Committees & Thinkers directly to your Static Syllabus</p>
+        </div>
+        <div class="rev-part-nav" style="margin-bottom: 0;">
+            <button class="rev-tab-btn active" onclick="window.switchQuotesFlashcardsTab('quotes', this)">💬 Quotes & CA Linker</button>
+            <button class="rev-tab-btn" onclick="window.switchQuotesFlashcardsTab('flashcards', this)">🗂️ Flashcards</button>
+            <button class="rev-tab-btn" onclick="window.switchQuotesFlashcardsTab('mapping', this)">🗺️ Political Map Pin-Board</button>
+        </div>
+    </div>
+
+    <!-- ================= TAB 1: QUOTES, DATA, CA & THINKERS VAULT ================= -->
+    <div id="qf-section-quotes">
+        <div class="task-form-card">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
+                <select id="quote-type" style="padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); outline:none; background: var(--bg-alt); color: var(--text-main); font-weight:600;">
+                    <option value="Current Affairs Link">📰 Current Affairs → Static Link</option>
+                    <option value="Quote">💬 Quote (Essay / Ethics)</option>
+                    <option value="Sociology Thinker">👥 Sociology Thinker + CA Link</option>
+                    <option value="SC Judgment / Article">⚖️ SC Judgment / Constitutional Art.</option>
+                    <option value="Committee / 2nd ARC Report">🏛️ Committee / 2nd ARC / NITI Report</option>
+                    <option value="Fact / Data">📊 Fact / Data / Index (GS2 / GS3)</option>
+                    <option value="Case Study">🌟 Case Study / Best Practice</option>
+                </select>
+                <input type="text" id="quote-author" placeholder="Source / Committee / Judgment (e.g., 2nd ARC, Puttaswamy Case, Economic Survey)" style="padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); outline:none; background: var(--bg-alt); color: var(--text-main);">
+            </div>
+
+            <textarea id="quote-text" rows="3" oninput="window.previewAutoLinkedTopics()" placeholder="Type Current Affairs news, quote, judgment, or statistic... (The engine below will auto-detect which Static Syllabus topic it belongs to!)" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); outline:none; margin-bottom: 10px; font-family: inherit; resize: vertical; background: var(--bg-alt); color: var(--text-main);"></textarea>
+
+            <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; background:var(--bg-alt); padding:10px 14px; border-radius:8px; border:1px dashed var(--color-blue); margin-bottom:12px;">
+                <span style="font-size:0.8rem; font-weight:700; color:var(--color-blue);">🔗 Auto-Link to Static Syllabus Topic:</span>
+                <select id="quote-linked-topic" style="flex:1; min-width:220px; padding:7px 10px; border-radius:6px; border:1px solid var(--border-main); background:var(--bg-card); color:var(--text-main); font-size:0.85rem; font-weight:600;">
+                    <option value="AUTO">⚡ Auto-Detect Best Static Syllabus Topic</option>
+                </select>
+                <span id="ca-autolink-suggestion" style="font-size:0.75rem; color:var(--color-green); font-weight:700;"></span>
+            </div>
+
+            <div style="display: flex; gap: 12px;">
+                <input type="text" id="quote-tags" placeholder="Tags (comma separated: federalism, governor, women, poverty, gs2)..." style="flex: 1; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); outline:none; background: var(--bg-alt); color: var(--text-main);">
+                <button class="btn-primary" onclick="window.addQuote()">+ Save & Link to Syllabus</button>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+            <input type="text" id="quote-search" placeholder="🔍 Search quotes, current affairs, linked syllabus topics, committees, or tags..." oninput="window.debouncedRenderQuotes()" style="width: 100%; padding: 14px 20px; border-radius: 30px; border: 1px solid var(--border-main); font-size: 0.95rem; outline:none; background: var(--bg-card); color: var(--text-main);">
+        </div>
+
+        <div id="quotes-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;"></div>
+    </div>
+
+    <!-- ================= TAB 2: ACTIVE RECALL FLASHCARDS ================= -->
+    <div id="qf-section-flashcards" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; background: var(--bg-card); padding: 12px 18px; border-radius: 12px; border: 1px solid var(--border-light);">
+            <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted);">🎯 Filter Deck by Syllabus Subject:</span>
+            <select id="fc-filter-cat" onchange="window.loadFlashcardDeck()" style="padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-main); font-weight: 700; color: var(--text-main); background: var(--bg-alt); outline: none; cursor: pointer; min-width: 220px;">
+                <option value="all">All Subjects</option>
+            </select>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 28px; align-items: start;">
+            <div class="task-form-card" style="margin-bottom: 0;">
+                <h3 style="margin-top: 0; margin-bottom: 15px; color: var(--text-main);">Create New Flashcard</h3>
+                <label style="font-size: 0.8rem; font-weight: bold; color: var(--text-light); display:block; margin-bottom:6px;">Syllabus Subject</label>
+                <select id="fc-create-cat" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); margin-bottom: 15px; outline: none; background: var(--bg-alt); color: var(--text-main);"></select>
+
+                <label style="font-size: 0.8rem; font-weight: bold; color: var(--text-light); display:block; margin-bottom:6px;">Front (Question / Article No / Case Name)</label>
+                <textarea id="fc-front-input" rows="3" placeholder="e.g., Article 21A or 'Kesavananda Bharati Case'" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); margin-bottom: 15px; font-family: inherit; outline: none; background: var(--bg-alt); color: var(--text-main);"></textarea>
+
+                <label style="font-size: 0.8rem; font-weight: bold; color: var(--text-light); display:block; margin-bottom:6px;">Back (Answer / Fact / Ruling)</label>
+                <textarea id="fc-back-input" rows="3" placeholder="e.g., Right to Education (86th Amendment, 2002)" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border-main); margin-bottom: 15px; font-family: inherit; outline: none; background: var(--bg-alt); color: var(--text-main);"></textarea>
+
+                <button class="btn-primary" style="width: 100%;" onclick="window.addFlashcard()">+ Add to Deck</button>
+            </div>
+
+            <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+                <div class="fc-scene" onclick="window.flipFlashcard()">
+                    <div class="fc-card" id="fc-active-card">
+                        <div class="fc-face fc-front">
+                            <span class="fc-badge" id="fc-current-cat">Subject</span>
+                            <div class="fc-content" id="fc-front-text">No cards in this deck yet!</div>
+                            <span class="fc-hint">Click anywhere on card to flip ↻</span>
+                        </div>
+                        <div class="fc-face fc-back">
+                            <span class="fc-badge" style="background: rgba(255,255,255,0.2); color: white; border: none;">Answer</span>
+                            <div class="fc-content" id="fc-back-text">Create a card on the left to begin studying.</div>
+                            <span class="fc-hint" style="color: rgba(255,255,255,0.75);">Click to flip back ↻</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 540px; margin-top: 18px; background: var(--bg-card); padding: 12px 20px; border-radius: 12px; border: 1px solid var(--border-light); box-sizing: border-box;">
+                    <button class="cal-nav-btn" onclick="window.prevFlashcard()">◀ Prev</button>
+                    <div style="text-align: center;">
+                        <span id="fc-counter" style="font-weight: 800; color: var(--text-main); font-size: 1.05rem;">0 / 0</span>
+                        <button onclick="window.deleteCurrentFlashcard()" style="display: block; background: none; border: none; color: var(--color-red); font-size: 0.75rem; cursor: pointer; margin: 3px auto 0 auto; text-decoration: underline;">Delete Card</button>
+                    </div>
+                    <button class="cal-nav-btn" onclick="window.nextFlashcard()">Next ▶</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= TAB 3: LIVE LEAFLET INDIA & WORLD POLITICAL MAP PIN-BOARD ================= -->
+    <div id="qf-section-mapping" style="display: none; width: 100%;">
+        <div class="task-form-card" style="margin-bottom: 20px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                    <button class="cal-tab-btn active" id="map-btn-india" onclick="window.switchMapCanvas('india')">🇮🇳 India Political Map (States, Districts & Rivers)</button>
+                    <button class="cal-tab-btn" id="map-btn-world" onclick="window.switchMapCanvas('world')">🌍 World Political Map (Countries & Straits)</button>
+                </div>
+                <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                    <select id="map-layer-style" onchange="window.changeMapTileStyle(this.value)" style="padding:8px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main); font-weight:600;">
+                        <option value="political">🗺️ Political Atlas (States & Borders)</option>
+                        <option value="osm">🏛️ Detailed Street & River Political</option>
+                        <option value="terrain">🏔️ Physical + Political Relief</option>
+                    </select>
+                    <select id="map-filter-cat" onchange="window.renderMapPins()" style="padding:8px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main); font-weight:600;">
+                        <option value="all">All Pin Categories</option>
+                        <option value="National Park / Biosphere">🐅 National Park / Tiger Reserve</option>
+                        <option value="River / Lake / Wetland">🌊 River / Ramsar Wetland</option>
+                        <option value="Mountain Pass / Peak">🏔️ Mountain Pass / Peak</option>
+                        <option value="Mineral / Industrial Site">⛏️ Mineral / Energy / Port</option>
+                        <option value="Historical / Cultural Site">🏛️ Historical / UNESCO Site</option>
+                        <option value="Conflict Zone / Strait">⚓ Geopolitical Chokepoint / Conflict</option>
+                    </select>
+                    <button class="cal-nav-btn" id="btn-blind-map" onclick="window.toggleBlindMapMode()">👁️ Blind Recall: OFF</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1.45fr 1fr; gap: 22px; align-items: start;">
+            <div class="task-form-card" style="margin-bottom:0; padding:14px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                    <span style="font-size:0.82rem; color:var(--text-light); font-weight:600;">
+                        💡 Scroll to zoom into any State/Country. Click anywhere on the map to set your pin coordinates!
+                    </span>
+                    <button class="cal-nav-btn" style="padding:4px 10px; font-size:0.75rem;" onclick="window.resetMapView()">🎯 Reset Map View</button>
+                </div>
+                <div id="real-leaflet-map" style="width:100%; height:560px; border-radius:12px; border:2px solid var(--border-main); z-index:1;"></div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:18px;">
+                <div class="task-form-card" style="margin-bottom:0; border-top:4px solid var(--color-blue);">
+                    <h3 style="margin-top:0;" id="pin-form-title">📍 Drop / Edit Political Map Pin</h3>
+                    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-bottom:10px;">
+                        <input type="text" id="pin-name" placeholder="Location Name (e.g., Kuno NP, Nathu La)" style="padding:9px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main);">
+                        <select id="pin-category" style="padding:9px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main);">
+                            <option value="National Park / Biosphere">🐅 National Park / Tiger Reserve</option>
+                            <option value="River / Lake / Wetland">🌊 River / Ramsar Wetland</option>
+                            <option value="Mountain Pass / Peak">🏔️ Mountain Pass / Peak</option>
+                            <option value="Mineral / Industrial Site">⛏️ Mineral / Energy / Port</option>
+                            <option value="Historical / Cultural Site">🏛️ Historical / UNESCO Site</option>
+                            <option value="Conflict Zone / Strait">⚓ Geopolitical Chokepoint / Conflict</option>
+                        </select>
+                    </div>
+                    <input type="text" id="pin-region" placeholder="State / Country / Border (e.g., Madhya Pradesh)" style="width:100%; padding:9px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main); margin-bottom:10px;">
+                    <textarea id="pin-notes" rows="3" placeholder="Prelims Trap / Key Facts (e.g., Palpur River flows through it; Cheetah introduction)..." style="width:100%; padding:9px 12px; border-radius:8px; border:1px solid var(--border-main); background:var(--bg-alt); color:var(--text-main); font-family:inherit; margin-bottom:10px;"></textarea>
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <span id="pin-coords-label" style="font-size:0.78rem; color:var(--color-blue); font-weight:bold;">📍 Lat: 23.26°, Lng: 77.41°</span>
+                        <button class="btn-primary" onclick="window.saveMapPin()">💾 Save Pin to Map</button>
+                    </div>
+                </div>
+
+                <div class="task-form-card" style="margin-bottom:0;">
+                    <h3 style="margin-top:0;">🗺️ Pinned Locations (<span id="map-pin-count">0</span>)</h3>
+                    <div id="map-pins-list" style="display:flex; flex-direction:column; gap:10px; max-height:260px; overflow-y:auto; padding-right:4px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

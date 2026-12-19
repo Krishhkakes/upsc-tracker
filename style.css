@@ -1086,3 +1086,163 @@ nav#main-nav {
     main { padding-top: calc(74px + var(--safe-top)) !important; padding-bottom: calc(105px + var(--safe-bottom)) !important; }
 }
 
+/* ================= COMPACT EDGE-TO-EDGE LAYOUT & NEW LOGO STYLING ================= */
+
+/* 1. Brand Logo Styling (Navbar & Splash Screen) */
+.nav-logo-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 10px rgba(59, 130, 246, 0.35);
+    flex-shrink: 0;
+}
+.splash-logo-ring {
+    width: 92px;
+    height: 92px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 24px;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+}
+.splash-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 2. Remove Giant 1in Side Margins & Wasted Vertical Space */
+nav#main-nav {
+    padding: calc(0.5rem + var(--safe-top)) clamp(12px, 2vw, 24px) 0.5rem clamp(12px, 2vw, 24px) !important;
+}
+.logo { font-size: 1.15rem; letter-spacing: 0.4px; }
+
+main#app-content {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: calc(64px + var(--safe-top)) clamp(10px, 2vw, 24px) calc(84px + var(--safe-bottom)) clamp(10px, 2vw, 24px) !important;
+}
+
+/* 3. Tighten Section Headers & Card Density Across All Pages */
+.rev-header, .cal-header-top {
+    margin: 0 0 12px 0 !important;
+    gap: 10px !important;
+}
+.rev-header h2, .cal-header-top h2 { font-size: 1.3rem; line-height: 1.2; }
+.rev-header p { font-size: 0.82rem !important; margin-top: 2px; }
+.rev-part-nav { margin-bottom: 12px !important; gap: 6px !important; }
+.rev-tab-btn, .cal-tab-btn, .cat-btn { padding: 6px 13px; font-size: 0.82rem; }
+
+.task-form-card, .classy-card, .habit-card, .rev-box,
+.timer-sidebar, .timer-chart-box, .timer-table-box {
+    padding: 14px 16px !important;
+    margin-bottom: 12px !important;
+    border-radius: 14px;
+}
+.classy-quiz-container { max-width: 100% !important; padding: 0 !important; }
+
+/* 4. Tighter Dashboard & Bento Grids */
+#dashboard-page-wrapper > div {
+    margin-bottom: 12px !important;
+    gap: 12px !important;
+}
+.dash-countdown-card { padding: 12px 14px !important; }
+.dash-countdown-title { font-size: 0.74rem; margin-bottom: 4px; }
+.dash-countdown-days { font-size: 1.5rem; margin-bottom: 2px; }
+.dash-countdown-date { font-size: 0.7rem; margin-bottom: 8px; }
+
+.task-stats-bar {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px !important;
+    margin: 0 0 12px 0 !important;
+}
+.stat-card { padding: 11px 13px !important; min-width: 0 !important; }
+.stat-label { font-size: 0.72rem; }
+.stat-val { font-size: 1.35rem; }
+
+.task-card { padding: 11px 14px !important; gap: 10px !important; }
+.task-control-bar { margin-bottom: 12px !important; }
+
+/* 5. Compact Timer Page (Fits Cleanly on One Screen) */
+.timer-stats-row {
+    display: grid !important;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px !important;
+    margin-bottom: 12px !important;
+}
+.timer-stat-card { padding: 12px 10px !important; min-width: 0 !important; }
+.timer-stat-card h3 { font-size: 1.35rem; margin-bottom: 2px; }
+.timer-stat-card p { font-size: 0.68rem; }
+
+.timer-grid { gap: 14px !important; }
+.timer-box { padding: 18px 16px !important; margin-bottom: 12px !important; }
+.timer-type-toggle { margin-bottom: 12px !important; }
+.timer-tabs { margin-bottom: 14px !important; }
+.timer-circle-wrap { margin-bottom: 14px !important; }
+.timer-circle { width: 235px !important; height: 235px !important; }
+.timer-time, .time-col input, .colon, .sw-time { font-size: 2.55rem !important; }
+.time-col { height: 84px; }
+.time-col input { width: 50px; }
+.timer-task-selector select { margin-bottom: 14px !important; padding: 8px 14px; }
+.timer-controls { margin-top: 8px !important; }
+.timer-charts-row { gap: 12px !important; }
+
+/* 6. Compact Revision, Syllabus & Habits Spacing */
+.rev-progress-row { gap: 12px !important; margin-bottom: 14px !important; }
+.rev-middle-row { gap: 12px !important; margin-bottom: 14px !important; }
+.progress-dashboard { gap: 10px !important; margin: 10px 0 14px 0 !important; }
+.progress-card { padding: 13px 15px !important; }
+.syllabus-tools { margin-bottom: 12px !important; gap: 10px !important; }
+.paper-title { margin: 14px 0 10px 0 !important; font-size: 1.1rem; }
+.accordion-header { padding: 12px 16px !important; font-size: 0.98rem; }
+.habit-stats-row { gap: 10px !important; margin-bottom: 12px !important; }
+.habit-stat-card { padding: 13px 15px !important; gap: 12px !important; }
+.empty-state { padding: 18px !important; }
+
+/* 7. Mobile & Installed App High-Density Bento Overrides */
+@media (max-width: 900px) {
+    .bottom-app-bar {
+        height: 58px;
+        left: 10px;
+        right: 10px;
+        bottom: calc(8px + var(--safe-bottom));
+        border-radius: 18px;
+    }
+    .bnav-btn { height: 48px; }
+    .fab-focus {
+        bottom: calc(74px + var(--safe-bottom));
+        right: 12px;
+        padding: 8px 13px;
+        font-size: 0.78rem;
+    }
+    main#app-content {
+        padding: calc(58px + var(--safe-top)) 10px calc(80px + var(--safe-bottom)) 10px !important;
+    }
+    .timer-stats-row { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 640px) {
+    #dash-countdowns {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+    }
+    .task-stats-bar, .habit-stats-row {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+    }
+    .timer-stats-row {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+    }
+    .rev-progress-row {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px !important;
+    }
+    .timer-circle { width: 205px !important; height: 205px !important; }
+    .timer-time, .time-col input, .colon, .sw-time { font-size: 2.2rem !important; }
+    .time-col input { width: 44px; }
+    .task-card { flex-direction: column; align-items: stretch; }
+}

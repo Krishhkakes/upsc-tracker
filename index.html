@@ -11,7 +11,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="UPSC Tracker">
-    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135679.png">
+    <link rel="icon" type="image/png" href="./icon-512.png">
+    <link rel="apple-touch-icon" href="./icon-512.png">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
 </head>
 <body>
@@ -24,7 +25,9 @@
 
     <!-- APP LAUNCH SPLASH SCREEN -->
     <div id="app-splash" class="app-splash">
-        <div class="splash-logo-ring"><span>🎯</span></div>
+        <div class="splash-logo-ring">
+            <img src="./icon-512.png" alt="UPSC Tracker Logo" class="splash-logo-img">
+        </div>
         <h2 class="splash-title">UPSC Tracker</h2>
         <div class="splash-loader"><div class="splash-loader-bar"></div></div>
     </div>
@@ -47,7 +50,10 @@
 
     <!-- 2. TOP APP NAVIGATION -->
     <nav id="main-nav" style="display: none;">
-        <div class="logo"><span class="logo-dot"></span>UPSC Tracker</div>
+        <div class="logo">
+            <img src="./icon-512.png" alt="" class="nav-logo-img">
+            <span>UPSC Tracker</span>
+        </div>
         <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu">☰ Menu</button>
         <ul class="nav-menu" id="nav-menu">
             <li><a href="#dashboard" class="nav-item active" data-target="dashboard">Dashboard</a></li>

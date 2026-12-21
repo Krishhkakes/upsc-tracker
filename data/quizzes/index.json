@@ -40,6 +40,14 @@
     "file": "data/quizzes/prelims/Understand UPSC/PolityT1.json"
   },
   {
+    "id": "Understand-pol-Test2",
+    "name": "Polity T2",
+    "category": "Prelims",
+    "source": "Understand UPSC",
+    "subject": "Polity",
+    "file": "data/quizzes/prelims/Understand UPSC/PolityT2.json"
+  },
+  {
     "id": "Understand-env-Test1",
     "name": "Environment T1",
     "category": "Prelims",

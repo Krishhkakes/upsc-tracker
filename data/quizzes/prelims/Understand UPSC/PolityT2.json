@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "With reference to the Legislative Council and the Legislative Assembly in a State Legislature, consider the following statements:\n1. An Ordinary Bill can originate in either House of the State Legislature in a State having a Legislative Council.\n2. The State Legislative Council can delay an Ordinary Bill passed by the State Legislative Assembly for a maximum period of one month.\n3. The State Legislative Council enjoys powers equal to those of the State Legislative Assembly with respect to Money Bills.\nWhich of the statements given above are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct: Under Article 196(1), an Ordinary Bill can originate in either House of a State Legislature having a Legislative Council. Statement 2 is not correct: Under Article 197, the State Legislative Council can delay an Ordinary Bill passed by the Assembly for a maximum period of four months (three months in the first instance and one month in the second), not one month. Statement 3 is not correct: Under Article 198, a Money Bill cannot be introduced in a Legislative Council, and the Council can only detain it for a maximum of 14 days and make recommendations, which the Assembly may accept or reject.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the composition of the Legislative Council in a State, consider the following statements:\n1. The total number of members in a State Legislative Council shall not exceed one-third of the total number of members in the Legislative Assembly of that State and shall in no case be less than fifty.\n2. Only one-fifth of the members of the Legislative Council are elected by graduates with at least three years of standing, while another one-third are elected by teachers who have at least three years of teaching experience in educational institutions not lower than secondary schools.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Article 171(1), the total number of members in the Legislative Council shall not exceed one-third of the Assembly's strength and shall in no case be less than forty (not fifty). Statement 2 is not correct: Under Article 171(3)(b) and (c), one-twelfth (not one-fifth) are elected by graduates of three years' standing, and another one-twelfth (not one-third) by teachers of three years' experience in institutions not lower than secondary schools.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the disqualification of members of the State Legislature, consider the following statements:\n1. A person shall be disqualified from being a member of the Legislative Assembly or Legislative Council if he holds any office of profit under the Government of India or the Government of any State specified in the First Schedule, other than an office declared by the Legislature of the State by law not to disqualify its holder.\n2. The decision on any question regarding the disqualification of a member of the State Legislature under Article 191(1) shall be taken by the Governor after obtaining the opinion of the Election Commission and the Governor shall act according to such opinion.\n3. The decision of the Governor on questions relating to disqualification of members under the Tenth Schedule is final and binding under Article 192 of the Constitution.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 191(1)(a). Statement 2 is correct under Article 192(1), requiring the Governor to act according to the Election Commission's opinion. Statement 3 is not correct: Article 192 applies only to disqualifications under Article 191(1), not the Tenth Schedule. Questions under the Tenth Schedule are decided by the Speaker or Chairman under Paragraph 6 of the Tenth Schedule.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the proceedings of the State Legislature, consider the following statements:\n1. The Constitution of India explicitly allows the discussion in the State Legislature with respect to the conduct of any Judge of the Supreme Court or a High Court in the discharge of their duties.\n2. The validity of any proceedings in the State Legislature shall be questioned by any court on the ground of an alleged irregularity of procedure.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Article 211 expressly prohibits any discussion in a State Legislature regarding the conduct of a Supreme Court or High Court Judge in the discharge of their duties. Statement 2 is not correct: Under Article 212(1), the validity of any proceedings in a State Legislature cannot be called in question on the ground of alleged irregularity of procedure.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the judicial systems of India and the United Kingdom, consider the following statements:\n1. In both India and the UK, the Supreme Court has the absolute power to declare any Act of Parliament unconstitutional through the process of judicial review.\n2. In India the Judges of the Supreme Court are appointed through a warrant of appointment issued by the head of State.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The UK follows parliamentary sovereignty, so its Supreme Court cannot strike down an Act of Parliament on grounds of unconstitutionality, unlike the Supreme Court of India. Statement 2 is correct: In India, Supreme Court judges are formally appointed by the President (Head of State) through a warrant of appointment under Article 124(2).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Constitution of India, consider the following statements about the composition and seat of the Supreme Court of India:\n1. The Constitution of India provides that the Supreme Court shall sit in Delhi or at such other places or places as the Chief Justice of India may, with the approval of the President, appoint from time to time.\n2. The Constitution of India provides that the Supreme Court shall consist of the Chief Justice of India and such number of other judges as Parliament may prescribe by law.\n3. The Supreme Court (Number of Judges) Amendment Bill, 2026 provides for increasing the number of Judges of the Supreme Court from 33 to 37 including the Chief Justice of India.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 130. Statement 2 is correct under Article 124(1). Statement 3 is not correct: The Supreme Court (Number of Judges) Amendment Bill, 2026 proposes increasing the number of judges by 4 from 33 to 37 excluding the Chief Justice of India (not including the CJI).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Supreme Court of India, consider the following statements:\n1. An advocate can be designated as a Senior Advocate only by the President of India.\n2. No advocate other than an Advocate on Record shall be entitled to file an appearance or act for any party in the Supreme Court of India.\n3. A Senior Advocate cannot appear without an Advocate on Record in the Supreme Court.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Section 16(2) of the Advocates Act, 1961, an advocate may be designated as a Senior Advocate by the Supreme Court or a High Court, not the President. Statements 2 and 3 are correct under Order IV of the Supreme Court Rules, 2013 and BCI Rules.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the removal of Judges of the Supreme Court and High Courts in India, consider the following statements:\n1. A Judge of the Supreme Court or a High Court can be removed from office only on the grounds of proved misbehaviour or incapacity defined under the Constitution of India.\n2. The inquiry committee constituted under the Judges (Inquiry) Act, 1968 consists of three members, including one Judge of the Supreme Court, one Chief Justice of a High Court and one distinguished jurist.\n3. Under the Judges (Inquiry) Act, 1968, a motion for the removal of a Judge can be initiated by a notice signed by at least 100 members of the Lok Sabha or 50 members of the Rajya Sabha and the Speaker or Chairman is bound to admit such a motion if the required number of members sign it.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The terms 'misbehaviour' and 'incapacity' are not defined in the Constitution. Statement 2 is correct under Section 3(2) of the Judges (Inquiry) Act, 1968. Statement 3 is not correct: The Speaker or Chairman is not bound to admit the motion even if the required number of members sign it; they may admit or refuse to admit it after consulting individuals and considering available material.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to contempt of court in India, consider the following statements:\n1. The Supreme Court and High Courts derive their power to punish for contempt of themselves from the Constitution of India.\n2. Civil contempt involves acts that interfere with the administration of justice whereas criminal contempt includes wilful disobedience of a court order or wilful breach of an undertaking given to a court.\n3. No court can initiate proceedings for contempt, either on its own motion or otherwise, after the expiry of one year from the date on which the contempt is alleged to have been committed.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Articles 129 (Supreme Court) and 215 (High Courts). Statement 2 is not correct: It reverses the definitions under the Contempt of Courts Act, 1971—civil contempt is wilful disobedience of a court order or breach of undertaking, while criminal contempt involves acts that scandalise the court or interfere with the administration of justice. Statement 3 is correct under Section 20 of the Contempt of Courts Act, 1971.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to various constitutional doctrines developed by the judiciary in India, consider the following statements:\n1. The Doctrine of Severability provides that if a particular provision of a law violates Fundamental Rights, the entire law must necessarily be declared unconstitutional.\n2. The Doctrine of Colourable Legislation is based on the principle that what cannot be done directly cannot be done indirectly through legislative disguise.\n3. The Doctrine of Prospective Overruling was first applied by the Supreme Court of India in the Kesavananda Bharati v. State of Kerala case.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under the Doctrine of Severability, only the unconstitutional portion is declared void if it is separable from the valid portion. Statement 2 is correct: Colourable legislation addresses disguised transgression of legislative competence ('what cannot be done directly cannot be done indirectly'). Statement 3 is not correct: Prospective overruling was first applied in I.C. Golaknath v. State of Punjab (1967), not Kesavananda Bharati (1973).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following categories of matters is generally not entertained by the Supreme Court as Public Interest Litigation (PIL)?",
+    "options": [
+      "A) Matters relating to bonded labour and exploitation of workers",
+      "B) Matters relating to environmental pollution and ecological imbalance",
+      "C) Matters relating to Family Pension",
+      "D) Matters relating to landlord-tenant disputes and service matters"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Under Supreme Court guidelines, landlord-tenant matters, service matters (including pension and gratuity, except family pension), and petitions for early hearing are generally not entertained as PIL.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Alternative Dispute Resolution (ADR) mechanisms in India, consider the following statements:\n1. Arbitration involves the adjudication of a dispute by an arbitrator whose decision is generally binding on the parties.\n2. In conciliation, the conciliator cannot formulate the terms of a possible settlement for the consideration of the parties.\n3. Mediation involves a neutral third party who has the authority to impose a settlement upon the disputing parties.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct: Under Section 35 of the Arbitration and Conciliation Act, 1996, an arbitral award is final and binding. Statement 2 is not correct: Under Section 73(1) of the 1996 Act, a conciliator may formulate the terms of a possible settlement and submit them to the parties. Statement 3 is not correct: Under Section 3(h) of the Mediation Act, 2023, a mediator does not have the authority to impose a settlement.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Mediation Act, 2023, consider the following statements:\n1. Pre-litigation mediation under the Act is compulsory and not voluntary.\n2. Parties are not obliged to settle their dispute when referred to mediation by a court or tribunal.\n3. A mediated settlement agreement signed by the parties and authenticated by the mediator is final and binding upon both the parties.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Section 5(1) of the Mediation Act, 2023, pre-litigation mediation is voluntary and with mutual consent (except commercial disputes governed by Section 12A of the Commercial Courts Act, 2015). Statements 2 and 3 are correct under Sections 7 and 27(1).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the appointment of different categories of judges of the Supreme Court of India, consider the following statements:\n1. An Acting Chief Justice of India is appointed by the President when the office of the Chief Justice of India is vacant or when the Chief Justice is unable to perform the duties of office.\n2. An ad hoc judge of the Supreme Court is directly appointed by the President without any consultation from the chief Justice of India.\n3. A retired judge of the Supreme Court can be requested to sit and act as a judge of the Supreme Court by the Chief Justice of India without the previous consent of the President.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 126. Statement 2 is not correct: Under Article 127(1), an ad hoc judge is requested by the Chief Justice of India (with previous consent of the President and consultation with the concerned High Court Chief Justice). Statement 3 is not correct: Under Article 128, requesting a retired judge to sit and act requires the previous consent of the President.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to High Courts in India, consider the following statements:\n1. The strength of a High Court is determined by the Governor of the respective state based on the requirement of the court.\n2. The appellate jurisdiction of the High Court is always wider in scope than that of a Supreme Court.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Article 216, the strength of a High Court is determined by the President, not the Governor. Statement 2 is not correct: The Supreme Court's appellate jurisdiction (including Special Leave Petitions under Article 136 across India) is wider than that of a High Court.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the appointment and conditions of service of High Court judges in India, consider the following statements:\n1. The salaries and allowances of High Court judges are determined by the Governor from time to time.\n2. A judge of a High Court holds office until the age of 62 years and can be removed by the President on the grounds and in the manner prescribed for the removal of a Supreme Court judge.\n3. Every person appointed as a judge of a High Court is required to make and subscribe an oath or affirmation before the President of India or a person appointed by him.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Article 221, salaries and allowances of High Court judges are determined by Parliament by law, not the Governor. Statement 2 is correct under Article 217(1). Statement 3 is not correct: Under Article 219, a High Court judge takes oath before the Governor of the State (or a person appointed by him), not the President.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the transfer of High Court judges in India, consider the following statements:\n1. As per the constitution of India, the President can transfer a judge from one High Court to another High Court only after obtaining the consent of the judge concerned.\n2. The transfer of a High Court judge requires consultation with the Chief Justice of India.\n3. A High Court judge transferred to another High Court is entitled to receive a compensatory allowance in addition to his salary.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Article 222(1) does not require obtaining the consent of the judge concerned. Statements 2 and 3 are correct under Article 222(1) and (2): consultation with the CJI is mandatory, and a transferred judge is entitled to a compensatory allowance.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nStatement I: The Supreme Court can issue writs only for the enforcement of Fundamental Rights, whereas High Courts can issue writs for the enforcement of Fundamental Rights as well as for any other purpose.\nStatement II: The writ jurisdiction of the Supreme Court is narrower than that of a High Court.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement I and Statement II are correct and Statement II explains Statement I",
+      "B) Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+      "C) Statement I is correct but Statement II is not correct",
+      "D) Statement I is not correct but Statement II is correct"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Both statements are correct and linked: Under Article 32, the Supreme Court's writ jurisdiction is limited to enforcing Fundamental Rights, whereas under Article 226, High Courts can issue writs for Fundamental Rights as well as 'for any other purpose' (ordinary legal rights), making the Supreme Court's writ jurisdiction narrower.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the supervisory jurisdiction and control of High Courts over subordinate courts, consider the following statements:\n1. Under Article 227, every High Court has the power of superintendence over all courts and tribunals in the territories in relation to which it exercises jurisdiction.\n2. The power of superintendence under Article 227 extends to courts and tribunals constituted under laws relating to the Armed Forces.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 227(1). Statement 2 is not correct: Article 227(4) expressly excludes courts and tribunals constituted under laws relating to the Armed Forces from the High Court's power of superintendence.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the powers of High Courts as courts of record, consider the following statements:\n1. Article 215 of the Constitution declares every High Court to be a court of record.\n2. The power of a High Court to punish for contempt of itself is derived exclusively from the Contempt of Courts Act, 1971 and not directly from the constitution of India.\n3. As a court of record, a High Court has the power to determine questions relating to its own jurisdiction and its judicial records are preserved as permanent records.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 215. Statement 2 is not correct: The power to punish for contempt is derived directly from Article 215 of the Constitution, not exclusively from the Contempt of Courts Act, 1971 (as held in R.L. Kapur v. State of Madras, 1972). Statement 3 is correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the appointment of additional and acting judges of High Courts in India, consider the following statements:\n1. An additional judge of a High Court may be appointed when there is a temporary increase in the business of the High Court or an arrears of work therein.\n2. An additional judge of a High Court can be appointed for a maximum period of one year.\n3. An additional or acting judge of a High Court can continue in office beyond the age of 62 years, provided the period of appointment has not expired.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 224(1). Statement 2 is not correct: The maximum period for an additional judge is two years, not one year. Statement 3 is not correct: Under Article 224(3), no additional or acting judge can hold office after attaining the age of 62 years.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. Part XIV-A was inserted into the Constitution by the Constitution (Forty-fourth Amendment) Act, 1978.\n2. Article 231 empowers the President of India to establish a common High Court for two or more States or for two or more States and a Union Territory.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Part XIV-A (Tribunals) was inserted by the 42nd Constitutional Amendment Act, 1976, not the 44th. Statement 2 is not correct: Article 231(1) empowers Parliament by law, not the President, to establish a common High Court for two or more States.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Central Administrative Tribunal in India, consider the following statements:\n1. Members of the Armed Forces and employees of the Secretariat of Parliament are excluded from the jurisdiction of the Central Administrative Tribunal.\n2. The Central Administrative Tribunal is guided by the principles of natural justice and is bound by the procedure prescribed under the Code of Civil Procedure, 1908.\n3. A Bench of the Central Administrative Tribunal ordinarily consists of one Judicial Member and one Administrative Member.\n4. Decisions of the Central Administrative Tribunal can be challenged directly before the Supreme Court under Article 136 of the Constitution, without approaching the High Court.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Section 2 of the Administrative Tribunals Act, 1985. Statement 2 is not correct: CAT is not bound by the CPC, 1908. Statement 3 is correct under Section 5(2). Statement 4 is not correct: After L. Chandra Kumar (1997), orders of CAT are challenged first before the division bench of the concerned High Court under Articles 226/227.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following matters are covered under Article 323B of the Constitution of India, for which tribunals may be established?\n1. Taxation\n2. Foreign exchange, import and export\n3. Industrial and labour disputes\n4. Recruitment and conditions of service of persons appointed to public services\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 3 only",
+      "C) 3 and 4 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Taxation, foreign exchange/import-export, and industrial/labour disputes are covered under Article 323B. Recruitment and conditions of service of public servants fall under Article 323A, not 323B.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the evolution of the Collegium System in India, consider the following statements:\n1. In the First Judges Case (1981), the Supreme Court held that the opinion of the Chief Justice of India in the appointment of judges enjoys primacy over the opinion of the executive.\n2. In the Third Judges Case (1998), the Supreme Court introduced the Collegium System for the first time.\n3. In the Third Judges Case (1998), the Supreme Court expanded the Collegium for appointments to the Supreme Court to include the Chief Justice of India and four senior-most judges of the Supreme Court.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: In the First Judges Case (1981), 'consultation' was held not to mean 'concurrence', giving primacy to the executive. Statement 2 is not correct: The Collegium System was introduced in the Second Judges Case (1993), not the Third. Statement 3 is correct: The Third Judges Case (1998) expanded the Supreme Court Collegium to the CJI plus four senior-most judges.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the constitutional provisions relating to subordinate courts in India, consider the following statements:\n1. The control over district courts and courts subordinate thereto is vested in the High Court.\n2. The expression 'judicial service' under the Constitution of India refers to the persons intended to fill the post of District Judge and other civil judicial posts inferior to the post of District Judge.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 235. Statement 2 is correct under Article 236(b).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the appointment and eligibility of District Judges in India, consider the following statements:\n1. The appointment of District Judges in a State are made by the Governor in consultation with the High Court exercising jurisdiction over that State.\n2. A person not already in the judicial service of a State is required to possess a minimum experience of ten years as an advocate or pleader to be eligible for appointment as a District Judge.\n3. The expression district judge includes additional district judges but not judges of a city civil court.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 only",
+      "D) 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 233(1). Statement 2 is not correct: Under Article 233(2), the required experience is not less than seven years (not ten years) as an advocate or pleader. Statement 3 is not correct: Under Article 236(a), 'district judge' includes a judge of a city civil court.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. In India, civil matters primarily deal with public wrong whereas criminal matters deal with private wrongs.\n2. Executive Magistrates are not included among the classes of Criminal Courts recognised under the Bharatiya Nagarik Suraksha Sanhita, 2023.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Civil matters deal with private wrongs, whereas criminal matters deal with public wrongs. Statement 2 is not correct: Under Section 6 of the BNSS, 2023, Executive Magistrates are explicitly included among the four classes of Criminal Courts.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Family Courts in India, consider the following statements:\n1. The State Government is required to establish a Family Court in every area comprising a city or town having a minimum population of five million.\n2. Family Courts exercise jurisdiction over disputes relating to dissolution of marriage, maintenance and guardianship or custody of minors.\n3. A person is eligible for appointment as a Judge of a Family Court only if he or she has served in a judicial office in India for at least ten years.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Section 3 of the Family Courts Act, 1984, the threshold population is exceeding one million (not five million). Statement 2 is correct under Section 7. Statement 3 is not correct: Under Section 4, the required experience in a judicial office or as a High Court advocate is at least seven years (not ten years).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Gram Nyayalayas in India, consider the following statements:\n1. The Gram Nyayalayas Act, 2008, seeks to provide access to justice at the grassroots level.\n2. The Gram Nyayalayas Act, 2008, extends to the State of Nagaland but not Sikkim.\n3. Appeals against judgments of Gram Nyayalayas in both civil and criminal cases lie to the District Court.\n4. A Gram Nyayalaya is required to dispose civil application instituted before it within six months from the date of its institution.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 4 only",
+      "C) 2 and 3 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 4 are correct under the Gram Nyayalayas Act, 2008. Statement 2 is not correct: The Act does not extend to Nagaland, Arunachal Pradesh, Sikkim, or Sixth Schedule tribal areas. Statement 3 is not correct: Criminal appeals lie to the Court of Session (Section 33), while civil appeals lie to the District Court (Section 34).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Legal Services Authorities Act, 1987, consider the following statements:\n1. The National Legal Services Authority (NALSA) is constituted by the Central Government and the President of India is its Patron-in-Chief.\n2. Every woman and child is entitled to free legal services.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The Chief Justice of India, not the President of India, is the Patron-in-Chief of NALSA. Statement 2 is correct under Section 12(c) of the Legal Services Authorities Act, 1987.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "The 'Mediation for the Nation' campaign is launched by:",
+    "options": [
+      "A) National Legal Services Authority (NALSA) in association with the Mediation and Conciliation Project Committee (MCPC)",
+      "B) National Legal Services Authority (NALSA) in association with the Food Safety and Standards Authority of India (FSSAI)",
+      "C) Mediation and Conciliation Project Committee (MCPC) in association with Indian Institute of Technology (IIT) Bombay",
+      "D) National Legal Services Authority (NALSA) in association with Indian Institute of Technology (IIT) Bombay"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "The 'Mediation for the Nation' 90-day nationwide campaign (1 July to 30 September 2025) was launched by NALSA in association with the Mediation and Conciliation Project Committee (MCPC) of the Supreme Court of India.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Lok Adalat in India, consider the following statements:\n1. The award of a Lok Adalat is deemed to be a decree of a civil court and is final and binding on all parties to the dispute.\n2. A Lok Adalat has jurisdiction to determine cases relating to non-compoundable criminal offences.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Section 21 of the Legal Services Authorities Act, 1987. Statement 2 is not correct: Under Section 19(5), non-compoundable criminal offences are expressly excluded from the jurisdiction of Lok Adalats.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Permanent Lok Adalats in India, consider the following statements:\n1. They are primarily established for resolving disputes relating to public utility services.\n2. They can take cognizance of disputes before they are brought before any court.\n3. An award passed by a Permanent Lok Adalat can be challenged through an ordinary civil appeal before the District Court.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct under Sections 22B and 22C(1) of the Legal Services Authorities Act, 1987. Statement 3 is not correct: Under Section 22E, every award of a Permanent Lok Adalat is final and binding and no ordinary civil appeal lies before the District Court.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the applicability of Acts of Parliament in different areas, consider the following statements:\n1. Under Article 371G of the constitution of India, the Governor of Mizoram is exclusively empowered to exempt any Act of Parliament relating to Mizo customary law and procedure from its application in the State.\n2. Under the Fifth Schedule of the constitution of India, the Governor has the power to direct that a particular Act of Parliament shall not apply to a Scheduled Area.\n3. Under the Sixth Schedule of the constitution of India, the governor possesses the direct authority to notify that an Act of Parliament shall not apply to an autonomous district or autonomous region in Meghalaya.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Under Article 371G(a), Acts of Parliament on Mizo customary law do not apply unless the Mizoram Legislative Assembly decides otherwise by resolution—not the Governor. Statement 2 is correct under Paragraph 5(1) of the Fifth Schedule. Statement 3 is not correct: Under Paragraph 12A(b) of the Sixth Schedule, the President of India (not the Governor) directs non-application of Acts of Parliament in autonomous districts/regions of Meghalaya.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following subjects are enumerated under the State List of the seventh schedule of the Constitution of India?\n1. Public health and sanitation\n2. Fisheries\n3. Marriage and divorce\n4. Adulteration of foodstuffs and other goods\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Public health and sanitation (Entry 6) and Fisheries (Entry 21) are in the State List. Marriage and divorce (Entry 5) and Adulteration of foodstuffs (Entry 18) are in the Concurrent List.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the legislative powers of Parliament over subjects enumerated in the State List of the Constitution of India, consider the following statements:\n1. Parliament can legislate on any subject in the State List while a Proclamation of Emergency is in operation.\n2. A law made by Parliament under Article 252 can be amended or repealed by the concerned State Legislature independently.\n3. Two or more State Legislatures can pass resolutions requesting Parliament to legislate on a State List subject.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 250(1). Statement 2 is not correct: Under Article 252(2), a law enacted under Article 252 can be amended or repealed only by Parliament, not by the State Legislature. Statement 3 is correct under Article 252(1).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the legislative jurisdiction of Parliament and State Legislatures:\nStatement I: Parliament can make laws for the whole or any part of the territory of India with extra-territorial operation whereas a law made by a State Legislature is unenforceable outside that state under any circumstances.\nStatement II: The Indian Constitution vests residuary powers of legislation in the Parliament rather than the State Legislatures, following the Canadian model of federalism.\nWhich of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation of Statement-I.",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II is not the correct explanation of Statement-I.",
+      "C) Statement-I is correct, but Statement-II is incorrect.",
+      "D) Statement-I is incorrect, but Statement-II is correct."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement I is incorrect: Under the Doctrine of Territorial Nexus (State of Bombay v. R.M.D. Chamarbaugwala, 1957), a State law can apply outside the State if there is a sufficient territorial connection. Statement II is correct under Article 248 (Canadian model).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to grants provided by the Union and States under the Constitution of India, consider the following information:\n1. Statutory Grants | 275 | Grants are provided by the Union to States.\n2. Discretionary Grants | 282 | The Union or a State may make grants for any public purpose\n3. Taxes levied and collected by the Union but assigned to States | 269 | Taxes on the sale or purchase of goods and taxes on the consignment of goods in the course of inter-State trade or commerce\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "All three rows are correctly matched under Articles 275, 282, and 269(1) of the Constitution of India.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the administrative relations between the Union and the States under the Constitution of India, consider the following statements:\n1. The Union Government can issue directions to State Governments to ensure compliance with laws made by Parliament and existing laws applicable in the State.\n2. The President can entrust certain functions of the Union Government to a State Government without obtaining its consent.\n3. Parliament may confer powers and impose duties upon a State or its officers in relation to matters falling outside the legislative competence of the State Legislature.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 256. Statement 2 is not correct: Under Article 258(1), entrustment of Union executive functions to a State requires the consent of the State Government. Statement 3 is correct under Article 258(2).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the taxation of property and income of the Union and States under the Constitution of India, consider the following statements:\n1. The property of the Union shall be exempt from all taxes imposed by a State or by any authority within a State unless Parliament provides otherwise by law.\n2. The Union cannot impose any taxes on trade or business carried on by or on behalf of a State Government.\n3. Certain taxes on Union property levied before the commencement of the Constitution may continue to be levied in a State.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct under Article 285(1) and (2). Statement 2 is not correct: Under Article 289(2), the Union can impose taxes on a trade or business carried on by or on behalf of a State Government.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the recommendations of the Sarkaria Commission on Centre-State relations, consider the following statements:\n1. It recommended the establishment of a permanent Inter-State Council under Article 263 of the Constitution.\n2. It recommended that the Inter-State Council be called the Inter-Governmental Council.\n3. It recommended that the Inter-State Council should be chaired by the President of India.\n4. It recommended a period of a maximum of six months for a Governor to decide to either assent to a Bill or reserve it for the consideration of the President.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 4 only",
+      "D) 3 and 4 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct recommendations of the Sarkaria Commission (1988). Statement 3 is not correct: It is chaired by the Prime Minister, not the President. Statement 4 is not correct: The six-month timeframe for Governors on State Bills was recommended by the Punchhi Commission (2007), not the Sarkaria Commission.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the chairpersons of inter-governmental bodies in India, consider the following information:\n1. Inter-State Council (ISC) | Statutory body set up under the States Re-Organization Act, 1956 | Union Home Minister\n2. Zonal Councils | Constitutional body established under provisions of Article 263 | Prime Minister\n3. North-Eastern Council (NEC) | Constitutional body established under provisions of Article 263 | Union Home Minister\nIn how many of the above rows is the information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "None of the rows are correctly matched: ISC is a constitutional body under Article 263 chaired by the Prime Minister; Zonal Councils are statutory bodies under the States Reorganisation Act, 1956 chaired by the Union Home Minister; and NEC is a statutory body under the North-Eastern Council Act, 1971 chaired by the Union Home Minister.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to inter-State river management and water disputes in India, consider the following statements:\n1. Parliament may provide for adjudication of disputes relating to the use, distribution or control of waters of inter-State rivers or river valleys.\n2. Decisions of tribunals constituted under the Inter-State River Water Disputes Act, 1956, are completely advisory in nature.\n3. Different River Boards may be established for different inter-State rivers or river valleys.\n4. A Water Disputes Tribunal shall consist of a Chairman and two other members nominated by the President of India.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct under Article 262 and Section 4(1) of the River Boards Act, 1956. Statement 2 is not correct: Tribunal decisions published in the Official Gazette are final and binding (Section 6(1)). Statement 4 is not correct: Tribunal members are nominated by the Chief Justice of India, not the President.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Inter-State Council (ISC), consider the following statements:\n1. The Council can investigate and discuss subjects in which the Union and one or more States have a common interest.\n2. It is a recommendatory body.\n3. The Standing Committee of the Inter-State Council is chaired by the Prime Minister.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct under Article 263 and the 1990 Presidential Order. Statement 3 is not correct: The Standing Committee of the ISC is chaired by the Union Home Minister, not the Prime Minister.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following states are part of the Northern Zonal Council?\n1. Haryana\n2. Rajasthan\n3. Uttarakhand\n4. Madhya Pradesh\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 3 only",
+      "C) 2 and 4 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Haryana and Rajasthan are part of the Northern Zonal Council. Uttarakhand and Madhya Pradesh are part of the Central Zonal Council.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to freedom of trade, commerce and intercourse under Part XIII of the Constitution of India, consider the following statements:\n1. Parliament may impose restrictions on inter-State trade and commerce in the public interest.\n2. A State Legislature may impose restrictions on inter-State trade without obtaining the previous sanction of the President, provided such restrictions are reasonable and in the public interest.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 302. Statement 2 is not correct: Under Article 304(b), a Bill or amendment in a State Legislature imposing reasonable restrictions on inter-State trade requires the previous sanction of the President.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Zonal Councils in India, consider the following statements:\n1. Zonal Councils are constitutional bodies established under Article 263 of the Constitution.\n2. The Prime Minister is the Chairman of each Zonal Council.\n3. The Chief Ministers of the States in a Zone serve as Vice-Chairman by rotation for a period of one year.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statements 1 and 2 are not correct: Zonal Councils are statutory bodies under the States Reorganisation Act, 1956 (not Article 263), and are chaired by the Union Home Minister (not the PM). Statement 3 is correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the provisions of the 73rd Constitutional Amendment Act, 1992, consider the following statements:\n1. The State Legislature of a State may by law empower Panchayats to levy, collect and appropriate taxes, duties, tolls and fees.\n2. The Governor of a State is required to constitute a Finance Commission every five years to review the financial position of the Panchayats.\nWhich of the statement given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 243H(a). Statement 2 is correct under Article 243-I.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Gram Sabha under the Constitution of India, consider the following statements:\n1. The Gram Sabha is constituted at the village level and consists of persons registered in the electoral rolls of the village.\n2. The Constitution provides that the Gram Sabha shall exercise powers and perform functions as prescribed by the State Legislature.\n3. The Constitution itself provides a uniform list of functions to be performed by every Gram Sabha across all States.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct under Articles 243(b) and 243A. Statement 3 is not correct: The Constitution leaves it to each State Legislature to prescribe the powers and functions of the Gram Sabha.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Panchayats (Extension to the Scheduled Areas) Act, 1996 (PESA):\n1. The Act was enacted to extend the framework of Part IX of the Constitution to the Fifth Schedule Areas, which are predominantly inhabited by tribal populations.\n2. Under PESA, the ownership of minor forest produce is vested in the President of India.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct: PESA extends Part IX (with modifications) to Fifth Schedule Areas under Article 243M(4)(b). Statement 2 is not correct: Under Section 4(m)(ii), ownership of Minor Forest Produce is vested in the Panchayats at the appropriate level and the Gram Sabha, not the President.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about the State Finance Commission:\n1. The State Finance Commission recommends the principles governing the distribution of the net proceeds of state-leviable taxes and fees between the State and the Panchayats and also the allocation of these shares among Panchayats at all levels.\n2. The composition of the State Finance Commission is laid down in the Constitution itself.\n3. The Central Finance Commission relies on the State Finance Commission's recommendations to suggest ways of increasing a State's funds for Panchayats.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There is only one correct statement",
+      "B) There are two correct statements, that are statements 1 and 3.",
+      "C) There is no correct statement",
+      "D) All three statements are correct."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct under Articles 243-I and 280(3)(bb). Statement 2 is not correct: Under Article 243-I(2), the composition of the State Finance Commission is determined by State law, not laid down in the Constitution.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following information regarding committees on Panchayati Raj:\n1. Balwant Rai Mehta Committee | 1957 | Establishment of a three-tier Panchayati Raj system\n2. Ashok Mehta Committee | 1985 | Replacement of the three-tier system with a two-tier system\n3. L.M. Singhvi Committee | 1986 | Creation of the post of District Development Commissioner\nIn how many of the above rows is the given information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Row 1 is correctly matched. Row 2 is incorrect because the Ashok Mehta Committee was set up in 1977-78 (not 1985). Row 3 is incorrect because the post of District Development Commissioner was recommended by the G.V.K. Rao Committee (1985), not the L.M. Singhvi Committee (1986).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the District Planning Committee:\n1. Not less than four-fifths of its total members are elected from among the elected members of the Panchayat at the district level and of the Municipalities in the district.\n2. The Chairperson of the District Planning Committee sends the development plan to the Union Government.\n3. Parliament makes provision for the composition of the District Planning Committees and the manner in which their seats are filled.\nHow many of the above statements are not correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 243ZD. Statement 2 is not correct: The development plan is forwarded to the State Government, not the Union Government. Statement 3 is not correct: The State Legislature (not Parliament) provides for the composition of DPCs.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the duration and dissolution of Panchayati Raj institutions under Article 243-E, consider the following scenario:\nA Gram Panchayat is dissolved prematurely at the end of 2 years from the date of its first meeting, and is then reconstituted.\nWhich one of the following is the correct constitutional outcome for the reconstituted Panchayat?",
+    "options": [
+      "A) It will continue for a fresh term of five years from the date of its first meeting.",
+      "B) It will continue only for the remaining period of three years for which the dissolved Panchayat would have continued.",
+      "C) It will continue for a fresh term of five years, but only if the election is held within six months of the dissolution.",
+      "D) It will continue until the State Legislature, by law, decides to dissolve it."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Under Article 243-E(4), a Panchayat reconstituted after premature dissolution serves only for the remainder of the original five-year term (three years in this case).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following information:\nThe Legislature of a State may, by law, -\n(a) authorize a Panchayat to levy, collect and appropriate such taxes, duties, tolls and fees in accordance with such procedure and subject to such limits\n(b) assign to a Panchayat such taxes, duties, tolls and fees levied and collected by the State Government for such purposes and subject to such conditions and limits\n(c) provide for making such grants-in-aid to the Panchayats from the Consolidated Fund of the State and\n(d) provide for the constitution of such Funds for crediting all moneys received, respectively, by or on behalf of the Panchayats and also for the withdrawal of such moneys therefrom, as may be specified in the law\nWhich of the following assumptions is/are implicit in the above?\n1. Each State Legislature is empowered by law to decide the financial powers of Panchayats in that State.\n2. Panchayats may need financial support from the State, apart from the taxes they collect themselves.\n3. Panchayats should manage the money they receive without rules on its deposit or withdrawal.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Assumptions 1 and 2 are implicit in Article 243H. Assumption 3 is not implicit because the provision explicitly subjects deposit and withdrawal of Panchayat funds to rules specified by State law.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the reservation of seats in Panchayats under Article 243-D:\n1. Seats for Scheduled Castes and Scheduled Tribes in a Panchayat are reserved in proportion to their population within that specific Panchayat area.\n2. Not less than one-third of the total seats filled by direct election in every Panchayat are reserved for women, including the seats reserved for Scheduled Caste and Scheduled Tribe women.\n3. The Constitution makes it mandatory for States to reserve seats in Panchayats for backward classes of citizens.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct under Article 243D(1)-(3). Statement 3 is not correct: Reservation for backward classes under Article 243D(6) is discretionary (left to State Legislatures), not mandatory.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to elections to the Panchayats under Article 243-K, which one of the following statements is correct?",
+    "options": [
+      "A) The State Election Commission controls the conduct of elections to both the Panchayats and the State Legislature.",
+      "B) The State Election Commission appoints its own staff, without any role for the Governor.",
+      "C) The State Election Commissioner can be removed only in the manner and on the grounds applicable to a High Court judge.",
+      "D) Only Parliament can make laws on matters relating to elections to the Panchayats."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Option (c) is correct under the proviso to Article 243K(2). Options (a), (b), and (d) are incorrect because State Legislature elections are run by ECI, the Governor provides election staff upon request, and State Legislatures make laws on Panchayat elections.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to grassroots governance initiatives:\n1. Status of Devolution to Panchayats in States 2024 which presents the Devolution Index was released by the Ministry of Rural Development.\n2. The 'Viksit Panchayat Karmayogi' initiative was launched on Good Governance Day to mark the 100th birth anniversary of Morarji Desai.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The report was released by the Ministry of Panchayati Raj (not Rural Development). Statement 2 is not correct: Good Governance Day (25 December 2024) marked the 100th birth anniversary of former PM Atal Bihari Vajpayee, not Morarji Desai.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following:\n1. Property tax on lands and buildings\n2. User charges for solid waste management\n3. Fees for the issue of birth and death certificates\n4. Tax on advertisements published in newspapers\n5. Development charge on every residential building, irrespective of its height\nFrom how many of the above can a Municipality draw its internal revenue?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Items 1, 2, and 3 are correct under Sections 129-131 of the Model Municipal Law. Item 4 is excluded (newspaper advertisements are exempt from municipal tax). Item 5 is not correct because development charge applies only to non-residential buildings or residential buildings above 14 metres.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following subjects:\n1. Fire services\n2. Slum improvement and upgradation\n3. Minor forest produce\n4. Regulation of slaughter houses and tanneries\n5. Fisheries\n6. Cattle pounds and prevention of cruelty to animals\n7. Rural electrification\nHow many of the above subjects are included in the Twelfth Schedule of the Constitution of India?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) Only five"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Four items are in the Twelfth Schedule: Fire services (1), Slum improvement (2), Regulation of slaughter houses and tanneries (4), and Cattle pounds/prevention of cruelty to animals (6). Minor forest produce, fisheries, and rural electrification are in the Eleventh Schedule.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Metropolitan Planning Committee:\n1. The provision for the Metropolitan Planning Committee was added by the Seventy-first Constitutional Amendment.\n2. Not less than two-thirds of the members of the Committee must be elected by and from amongst the elected members of Municipalities and Chairpersons of Panchayats in the metropolitan area.\n3. The Committee implements the development plan without considering the plans of Municipalities and Panchayats.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All three statements are correct.",
+      "B) There is no correct statement.",
+      "C) There are two correct statements that include statement 3.",
+      "D) There is only one correct statement."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Only Statement 2 is correct under Article 243ZE(2). Statement 1 is incorrect (added by the 74th Amendment Act, 1992, not the 71st). Statement 3 is incorrect because the MPC prepares a draft development plan taking into account plans of Municipalities and Panchayats.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following is the oldest municipal institution in India?",
+    "options": [
+      "A) Kolkata Municipal Corporation",
+      "B) Brihanmumbai Municipal Corporation",
+      "C) Greater Chennai Corporation",
+      "D) Municipal Corporation of Delhi"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "The Greater Chennai Corporation (formerly Madras), established on 29 September 1688, is the oldest municipal institution in India.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the urban local bodies in India:\n1. The council of a Municipal Corporation is headed by a Chairman, and its general administration is run by a Chief Municipal Officer.\n2. The council of a Municipality is headed by a Mayor, and a Municipal Commissioner implements its decisions.\n3. All the members and the chairman of a Notified Area Committee are nominated by the State Government.\n4. A Town Area Committee is created by a separate Act of the State Government for the administration of small towns.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are swapped: a Municipal Corporation council is headed by a Mayor with a Municipal Commissioner as executive, while a Municipality council is headed by a Chairman with a Chief Municipal Officer. Statements 3 and 4 are correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Match List 1 with List 2 and select the answer using the code given below the Lists:\nA. Delhi\nB. Jammu Kashmir\nC. Dadra and Nagar Haveli and Daman and Diu\nD. Puducherry\n\n1. Formed by the Jammu and Kashmir Reorganisation Act, 2019\n2. Formed by the Constitution 7th Amendment Act, 1956\n3. Became a Union Territory following the 1956 Cession Treaty with France\n4. Formed by the merger of two Union Territories in 2020",
+    "options": [
+      "A) A-1, B-2, C-3, D-4",
+      "B) A-2, B-4, C-1, D-3",
+      "C) A-2, B-1, C-4, D-3",
+      "D) A-3, B-1, C-4, D-2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Delhi was made a UT by the 7th Amendment Act, 1956 (A-2); J&K by the Reorganisation Act, 2019 (B-1); Dadra & Nagar Haveli and Daman & Diu by the 2020 merger (C-4); and Puducherry following the Cession Treaty with France (D-3).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following information:\n\"The 69th Constitutional Amendment has inserted two new Articles, namely Article 239AA and Article 239AB. Article 239AA provides that on the date of commencement of this constitutional amendment, the Union Territory of Delhi shall be called the National Capital Territory ('NCT') of Delhi. Article 239AA also mandates that there shall be a Legislative Assembly for the NCT of Delhi. The legislative assembly of the NCT of Delhi has the power to make laws with respect to matters in the State List and the Concurrent List, except public order, police and land. Though Delhi has not been conferred with statehood, as demanded, it has some autonomy in the sense that it can now govern the region through the laws enacted by its own legislative assembly.\"\nWhich of the following inferences can be drawn from the above?\n1. It suggests that the amendment gave Delhi a greater degree of self-governance, without making it a full-fledged State.\n2. It suggests that after the amendment, the Legislative Assembly of Delhi can make laws on all subjects in the State List, including police and public order.\n3. It suggests that the amendment strengthened democracy in Delhi, since the territory can now be governed through laws made by its own elected legislature.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Inferences 1 and 3 follow directly from the passage. Inference 2 is incorrect because public order, police, and land are explicitly excluded from the Delhi Assembly's legislative competence under Article 239AA(3).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the Government of National Capital Territory of Delhi (Amendment) Bill, 2023:\n1. The National Capital Civil Services Authority has the final authority over transfers and postings of officers.\n2. The Lieutenant Governor can exercise sole discretion over summoning, proroguing and dissolving the Delhi Legislative Assembly.\n3. Department secretaries must obtain prior approval from the concerned minister before bringing matters to the notice of the Lieutenant Governor.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 1 and 3 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The Authority only makes recommendations; the LG's decision is final in case of a difference of opinion. Statement 2 is correct. Statement 3 is not correct: Department secretaries bring certain matters directly to the LG, CM, and Chief Secretary without prior approval from the concerned minister.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following best describes the difference between a Union Territory with a legislature and a Union Territory without a legislature?",
+    "options": [
+      "A) A Union Territory with a legislature has both a Legislative Assembly and a Legislative Council, while a Union Territory without a legislature is governed by a Governor.",
+      "B) A Union Territory with a legislature has its own assembly of elected MLAs and enjoys partial statehood, while a Union Territory without a legislature has no elected representatives of its own.",
+      "C) In a Union Territory with a legislature, the final decision rests with the Chief Minister, while in a Union Territory without a legislature, it rests with the President.",
+      "D) A Union Territory with a legislature enjoys full statehood, while a Union Territory without a legislature is administered directly by Parliament."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "A UT with a legislature (such as Delhi or Puducherry) has its own unicameral assembly of elected MLAs and partial statehood, whereas a UT without a legislature (such as Chandigarh) has no elected assembly.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to Scheduled Tribes in India:\n1. The President specifies the Scheduled Tribes in relation to a State by public notification, after consultation with the State Government.\n2. The Constitution itself lays down the criteria, such as primitive traits as well as geographical isolation, for identifying a community as a Scheduled Tribe.\n3. As per Census 2011, Scheduled Tribes constitute about 8.6 per cent of India's population.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All three statements are correct.",
+      "B) There is no correct statement.",
+      "C) There are two correct statements that include statement 2.",
+      "D) There is only one correct statement."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Only Statement 3 is correct (STs are ~8.6% of India's population per Census 2011). Statement 1 is not correct because under Article 342(1), the President consults the Governor of the State, not the State Government. Statement 2 is not correct because the Constitution does not lay down criteria for identifying STs.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Tribes Advisory Council (TAC) under the Fifth Schedule:\n1. Tribes Advisory Councils exist only in the ten States that have notified scheduled Areas.\n2. In a State having Scheduled Tribes but no Scheduled Areas, a Tribes Advisory Council can be established only if the Governor so directs.\n3. A Tribes Advisory Council consists of not more than 20 members, of whom about three-fourths are representatives of the Scheduled Tribes in the State Legislative Assembly.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 3 is correct. Statement 1 is not correct because West Bengal, Tamil Nadu, and Uttarakhand also have TACs without notified Scheduled Areas. Statement 2 is not correct because it is the President (not the Governor) who directs the establishment of a TAC in a State having STs but no Scheduled Areas.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the powers of the Governor:\nStatement 1: The administration of an autonomous district under the Sixth Schedule is in the hands of the Governor.\nStatement 2: Each autonomous district has a District Council of not more than 30 members, most of whom are elected on the basis of adult suffrage.\nStatement 3: The Governor can create a new autonomous district without considering the report of any Commission.\nWhich one of the following is not correct in respect of the above statements?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1 and 3 are not correct: Administration of an autonomous district is vested in its District Council (or Regional Council), not directly in the Governor; and creating/altering an autonomous district requires considering the report of a Commission appointed under Paragraph 14 of the Sixth Schedule. Statement 2 is correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Forest Rights Act, 2006:\nStatement 1: Resettlement of forest rights holders from critical wildlife habitats is allowed without fulfilling any conditions.\nStatement 2: Such resettlement requires the approval of one-third of the members of the State Legislature.\nStatement 3: The Ministry of Home Affairs is the nodal agency for implementing the Act.\nHow many of the above statements are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "All three statements are not correct: Resettlement under Section 4(2) requires strict conditions including scientific proof of irreversible damage and a livelihood package; consent of the Gram Sabhas (not State Legislature) is required under Section 4(2)(e); and the Ministry of Tribal Affairs (not MHA) is the nodal agency under Section 11.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following situations regarding the proclamation of a National Emergency under Article 352:\n1. Proclamation on the ground of 'internal disturbance' based on the Prime Minister's oral advice.\n2. Proclamation due to a threat to financial stability based on the written advice of the Chief Justice of India.\n3. Proclamation of a National Emergency on the ground of armed rebellion during an ongoing National Emergency declared on the ground of war, based on the Union Cabinet's written communication to the President.\nIn how many of the above situations would the Proclamation be constitutionally valid?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only situation 3 is valid under Article 352(9) and (3). Situation 1 fails because 'internal disturbance' was replaced by 'armed rebellion' and written Cabinet decision is required. Situation 2 fails because financial instability falls under Article 360 and requires Cabinet decision, not CJI advice.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Parliamentary approval and duration of a National Emergency under Article 352:\n1. A Proclamation of Emergency must be approved by both Houses of Parliament within one month.\n2. A resolution approving the Proclamation needs only a simple majority of the members present and voting.\n3. Once approved, the Emergency continues for one year, and can be extended for one year at a time.\n4. A special sitting of the Lok Sabha to disapprove the Emergency can be called on written notice by not less than one-tenth of its members.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 4 are correct. Statement 2 is not correct (requires a special majority, not simple majority). Statement 3 is not correct (continues for six months at a time, not one year).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following features relating to the suspension of Fundamental Rights during a National Emergency:\n1. It operates automatically on the declaration of an Emergency, without any Presidential Order.\n2. It applies only when the Emergency is declared on the ground of war or external aggression, and not armed rebellion.\n3. Its operation cannot extend beyond the duration of the Emergency.\nHow many of the above features are true of Article 358 but not of Article 359?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Features 1 and 2 are true only of Article 358 (automatic suspension of Article 19, only during war or external aggression). Feature 3 applies to both Articles 358 and 359.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "President's Rule was proclaimed in a State under Article 356. Consider the following developments:\n1. The President proclaimed President's Rule without any report from the Governor, relying on other objective material.\n2. Both Houses of Parliament approved the proclamation by a special majority within two months.\n3. After two years, the proclamation was extended without a National Emergency in force or Election Commission certification that elections could not be held.\nHow many of the above developments are consistent with the constitutional provisions and judicial rulings on President's Rule?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only development 1 is valid (the President may act on the Governor's report or 'otherwise'). Development 2 is not required (simple majority suffices, not special majority). Development 3 is unconstitutional under Article 356(5) added by the 44th Amendment Act, 1978.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following statements about a Financial Emergency under Article 360 is not correct?",
+    "options": [
+      "A) It can be proclaimed if the President is satisfied that the financial stability or credit of India or any part of its territory is in jeopardy.",
+      "B) Once approved by both Houses of Parliament within two months, it continues indefinitely without needing repeated renewal.",
+      "C) The resolution approving it must be passed by a special majority in each House of Parliament.",
+      "D) During its operation, the President may direct a reduction in the salaries of Supreme Court and High Court judges."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Option (c) is not correct: A resolution approving a Financial Emergency requires only a simple majority in each House of Parliament, not a special majority.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Election Commission of India:\n1. The conditions of service of the Chief Election Commissioner cannot be varied to his disadvantage after his appointment.\n2. Since its inception in 1950, the Election Commission has always functioned as a multi-member body.\n3. An Election Commissioner can be removed from office only on the recommendation of the Chief Election Commissioner.\n4. Where an Act and Rules on elections exist, the Election Commission can override them using its powers under Article 324.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the four statements are correct.",
+      "B) There are three correct statements, that include statement 2.",
+      "C) There are two correct statements, that are statements 1 and 3.",
+      "D) There is only one correct statement."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct under Article 324(5). Statement 2 is not correct (it was a single-member body from 1950 to 1989 and again from 1990 to 1993). Statement 4 is not correct (A.C. Jose v. Sivan Pillai: Article 324 supplements rather than supplants existing laws and rules).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "During an interview, a candidate made the following claims about the Union Public Service Commission (UPSC) and the State Public Service Commissions (SPSC):\n1. Members of both the UPSC and the SPSCs hold office for six years or until the age of 62 years, whichever is earlier.\n2. The chairman or a member of the UPSC or an SPSC can be reappointed to the same office for a second term.\n3. The advice of the UPSC and the SPSCs is not binding, and its acceptance is at the discretion of the government concerned.\nHow many of the above claims made by the candidate are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only claim 3 is correct. Claim 1 is incorrect because UPSC members retire at age 65 (not 62). Claim 2 is incorrect because Article 316(3) prohibits reappointment to the same office.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "A policy analyst reviewed the following three statements about the Finance Commission:\nStatement 1: The Finance Commission was established under Article 280 to correct the vertical disparities between the Union and the States, and the horizontal imbalances among the States.\nStatement 2: The Finance Commission recommends the share of central taxes that goes to all States collectively, and how this aggregate share of 41 per cent is distributed among individual States.\nStatement 3: The Finance Commission also recommends measures to augment the Consolidated Fund of a State to supplement the resources of its Panchayats and Municipalities.\nWith reference to the above statements, consider the following relationships:\n1. Statement 2 gives effect to the objective envisioned in Statement 1.\n2. Statement 3 extends the objective of Statement 1 by carrying fiscal support down to local bodies.\n3. Statement 1 contradicts Statement 3, since correcting Union-State disparities is inconsistent with supporting local bodies.\nWhich of the relationships given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Relationships 1 and 2 are correct: Vertical and horizontal devolution operationalize Article 280's objective, and grants to Panchayats/Municipalities extend fiscal equalization to local bodies. Relationship 3 is incorrect because they are complementary.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Comptroller and Auditor General of India (CAG):\n1. The Constitution does not prohibit the CAG from any reappointment or holding any other public office once he leaves the post.\n2. Under Article 279, the CAG acts as the final authority with regard to the ascertainment and certification of the calculation of net proceeds of taxes or duties.\n3. The CAG may also conduct the audit of local bodies upon a request from the President of India or the Governor of a State.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 2 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Article 148(4) bars the CAG from further office under the Government of India or any State. Statements 2 and 3 are correct under Articles 279 and 149.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Mr. X, the highest law officer in the country, is appointed by the President and holds office during his pleasure. Consider the following actions taken by Mr. X:\n1. He may appear in a High Court to represent the Government of India in a case.\n2. He may take part and speak in a joint sitting of the two Houses of Parliament.\n3. He is entitled to vote on a Bill in the Lok Sabha.\n4. He may take up a private brief in a civil matter that does not involve the Government of India.\n5. He can defend an accused person in a criminal case without the government's permission.\nHow many of the above actions are permissible for Mr. X?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Actions 1, 2, and 4 are permissible for the Attorney General of India. Action 3 is barred (no right to vote under Article 88). Action 5 is barred under Rule 8(1)(c) of the Law Officers Rules, 1987 (cannot defend an accused in a criminal prosecution without government permission).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following features:\n1. It is a constitutional body, unlike the National Commission for Women, which is a statutory body.\n2. Its Chairperson, Vice-Chairperson and members are appointed by the President by warrant under his hand and seal.\n3. It must take measures to protect tribal ownership rights over forest areas and to implement the Panchayats (Extension to the Scheduled Areas) Act, 1996.\n4. It has all the powers of a civil court, such as summoning witnesses and receiving evidence on affidavits.\nHow many of the above features are common to both the National Commission for Scheduled Castes (NCSC) and the National Commission for Scheduled Tribes (NCST)?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Features 1, 2, and 4 are common to both NCSC (Article 338) and NCST (Article 338A). Feature 3 applies exclusively to the NCST.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "The National Commission for Backward Classes was given constitutional status by which one of the following Constitutional Amendment Acts?",
+    "options": [
+      "A) 65th Constitutional Amendment Act, 1990",
+      "B) 89th Constitutional Amendment Act, 2003",
+      "C) 102nd Constitutional Amendment Act, 2018",
+      "D) 103rd Constitutional Amendment Act, 2019"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "The 102nd Constitutional Amendment Act, 2018 inserted Article 338B, granting constitutional status to the NCBC.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the GST Council:\n1. It is a joint forum of the Centre and the States, chaired by the Prime Minister, with ministers nominated by the State governments as members.\n2. In its decisions, the Centre has one-third of the vote weightage and all the States together have two-thirds.\n3. Disputes arising out of its recommendations can be decided only by the Supreme Court and the Council has no role in them.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 only",
+      "C) 1 and 3 only",
+      "D) 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: The GST Council is chaired by the Union Finance Minister, not the PM. Statement 2 is correct under Article 279A(9). Statement 3 is not correct: The Council establishes a mechanism to adjudicate disputes arising out of its recommendations.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following can be removed from office only in the same manner and on the same grounds as a judge of the Supreme Court?\n1. Comptroller and Auditor General of India\n2. Chief Election Commissioner\n3. Election Commissioners (other than the Chief Election Commissioner)\n4. Attorney General of India\n5. Members of the defence services\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 3 only",
+      "C) 2, 4 and 5 only",
+      "D) 1, 2 and 5 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only the CAG (Article 148) and the Chief Election Commissioner (Article 324(5)) are removed in the same manner and on the same grounds as a Supreme Court Judge. Other Election Commissioners are removed on the CEC's recommendation; the AG and defence personnel hold office at the President's pleasure.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the National Human Rights Commission (NHRC):\n1. It is a constitutional body established under Article 338 of the Constitution of India.\n2. Its Chairperson must be a former or present Chief Justice of India or a former or present Judge of the Supreme Court.\n3. The committee that recommends the appointment of its Chairperson and Members is chaired by the Prime Minister and includes the Union Home Minister.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: NHRC is a statutory body under the Protection of Human Rights Act, 1993 (Article 338 is for NCSC). Statements 2 and 3 are correct under Sections 3 and 4 of the Act.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Central Vigilance Commission (CVC):\n1. The setting up of the Central Vigilance Commission was recommended by the Rajamannar Committee.\n2. It was set up by an executive resolution in 1964, and later given statutory status.\n3. Its jurisdiction under the CVC Act extends only to Group 'C' employees of the Central Government.\n4. It supervises investigations by the Central Bureau of Investigation into offences under the Prevention of Corruption Act, 1988.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: It was recommended by the Santhanam Committee (1964), not the Rajamannar Committee. Statement 2 is correct (executive resolution in 1964, statutory status in 2003). Statement 3 is not correct (it covers senior officials, Group A, etc., not only Group C). Statement 4 is correct under Section 8.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the Central Bureau of Investigation (CBI):\n1. The CBI was set up by a resolution of the Ministry of Personnel, Public Grievances and Pensions.\n2. The CBI gets its power to investigate from the Delhi Special Police Establishment Act, 1946.\n3. The Lokpal can supervise and direct the CBI in all cases that the CBI investigates.\n4. If a State withdraws its general consent, the CBI cannot continue the cases it registered in that State before the withdrawal.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 2 is correct. Statement 1 is not correct (set up by a Ministry of Home Affairs resolution in 1963). Statement 3 is not correct (Lokpal supervises only cases it refers to CBI). Statement 4 is not correct (withdrawal of consent operates prospectively and does not halt already-registered investigations).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Central Information Commission (CIC) under the Right to Information Act, 2005, consider the following statements:\n1. The CIC can inquire into complaints regarding false information provided by public officials, but not complaints regarding unreasonable fees charged for information.\n2. A person dissatisfied with the decision of the first appellate authority can file a second appeal before the Central Information Commission within 120 days.\n3. The tenure of the Chief Information Commissioner and other Information Commissioners was reduced from five years to three years by the Right to Information (Amendment) Act, 2019.\n4. The Central Government can decide the salaries and service conditions of Information Commissioners, but these decisions require the approval of the Central Information Commission.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 3 is correct. Statement 1 is not correct (Section 18 covers unreasonable fees too). Statement 2 is not correct (second appeal must be filed within 90 days, not 120). Statement 4 is not correct (the Central Government decides service conditions without requiring CIC approval).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following provisions of the Lokpal and Lokayuktas Act, 2013:\nI. The Lokpal can inquire into a complaint against the Prime Minister only if two-thirds of its full bench approves. The inquiry is held in camera, and its records are not published if the complaint is dismissed.\nII. At least half of the Lokpal's Members must be judicial members, and at least half must be from the SC, ST, OBC, minority and women categories.\nIII. The Lokpal supervises and directs the CBI in the cases that it refers to the CBI.\nWhich of the following inferences can be drawn from the above statements?\n1. Provision I suggests that the Act makes the Prime Minister accountable but also protects him from false complaints.\n2. Provision II suggests that the Act wants both legal experts and social diversity in the Lokpal.\n3. Provision III suggests that the CBI is always under the control of the Lokpal for all its work.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Inferences 1 and 2 are valid. Inference 3 is not valid because the Lokpal's superintendence and direction apply strictly to cases referred by the Lokpal, not all CBI work.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nI. It was established by an Act of Parliament passed in the aftermath of a major terror attack.\nII. The Central Government can direct it to take over a scheduled offence in any State without the consent of the State government.\nThe above statements have been associated with which of the following agencies?\n1. National Investigation Agency (NIA)\n2. Central Bureau of Investigation (CBI)\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Both statements describe the National Investigation Agency (NIA), established under the NIA Act, 2008 after the 26/11 Mumbai attacks, with nationwide jurisdiction over scheduled offences without State consent.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "In what way(s) does the Disaster Management (Amendment) Act, 2025, represent a structural shift in India's disaster management framework?\n1. It shifts the responsibility for preparing the national and State disaster management plans from the Executive Committees to the National Disaster Management Authority (NDMA) and the State Disaster Management Authorities (SDMAs) themselves.\n2. It gives statutory backing to the High-Level Committee and the National Crisis Management Committee.\n3. It makes it mandatory to set up Urban Disaster Management Authorities in all cities, including Delhi and Chandigarh.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct. Statement 3 is not correct: Section 41A is an enabling provision ('may constitute'), not mandatory, and it explicitly excludes Delhi and Chandigarh.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Suppose the population of State X grew much faster than that of other States between 2001 and 2011. Consider the following statements:\n1. Under the current freeze, State X cannot get more Lok Sabha seats on the basis of the 2011 Census.\n2. The boundaries of constituencies within State X can be redrawn on the basis of the 2001 Census, without changing its total number of seats.\n3. If a voter challenges the final delimitation order for State X in an ordinary court on the ground of unequal constituency sizes, the court can strike it down.\n4. Since the Delimitation Commission is a constitutional body, its composition for the next delimitation cannot be changed by an Act of Parliament.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct under the 84th (2001) and 87th (2003) Constitutional Amendment Acts. Statement 3 is not correct (barred by Article 329(a)). Statement 4 is not correct (the Delimitation Commission is a statutory body, not a constitutional body).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following situations under the Representation of the People Act, 1950:\n1. Ms. P, an Indian citizen who turned 18 before 1 January of the year in which the electoral roll is revised and who is ordinarily resident in a constituency, applies for registration in that constituency's roll. She is entitled to be registered.\n2. Mr. Q lives and works in City A, but owns a house in constituency B. He is deemed to be ordinarily resident in constituency B on that ground alone.\n3. Mr. R, a member of the armed forces of the Union posted in another State, is deemed to be ordinarily resident in the constituency where he would otherwise have lived.\n4. Mr. S applies for the inclusion of his name in the electoral roll after the last date for nominations and before the election is completed. The electoral registration officer can include his name.\n5. A voter challenges the Delimitation of Parliamentary and Assembly Constituencies Order, 1976, consolidated by the Election Commission, before a High Court. The court can question the validity of the Order.\nIn how many of the above situations is the given outcome correct?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Outcomes 1 and 3 are correct under Sections 19 and 20(3) of RPA, 1950. Outcomes 2, 4, and 5 are incorrect under Sections 20(1), 23(3), and 8(1).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following situations under the Representation of the People Act, 1951:\n1. Mr. A wishes to contest a general election to the Lok Sabha from three Parliamentary constituencies at the same time. He can be validly nominated from all three.\n2. Ms. B, a sitting MLA, is convicted of an offence not specifically listed in the Act and sentenced to imprisonment for two years. She is disqualified from the date of conviction and for a further six years after her release.\n3. With the consent of candidate C, his agent appeals to voters to vote for him on the ground of his religion. This amounts to a corrupt practice.\n4. Mr. D, an elector, wishes to challenge the election of a returned candidate. He can present an election petition directly before the Supreme Court within 45 days.\n5. The Election Commission decides to use electronic voting machines in certain constituencies. It can do so, having regard to the circumstances of each case.\nIn how many of the above situations is the given outcome correct?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Outcomes 2, 3, and 5 are correct under Sections 8(3), 123(3), and 61A of RPA, 1951. Outcome 1 is incorrect (Section 33(7) limits candidates to two constituencies). Outcome 4 is incorrect (Section 80A specifies the High Court, not the Supreme Court).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Tenth schedule of the Constitution of India, consider the following developments in a State Legislative Assembly:\n1. A nominated member joins a political party four months after taking his seat. He is disqualified under the Tenth Schedule.\n2. One-third of the members of a legislature party break away to form a separate group. They are protected from disqualification.\n3. Two-thirds of the members of a legislature party agree to merge with another party. They are protected from disqualification.\n4. A member challenges the Speaker's final decision disqualifying him before the High Court on the ground of mala fides. The High Court can review the decision.\nIn how many of the above developments is the given outcome correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) Only four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Outcomes 3 and 4 are correct. Outcome 1 is incorrect (a nominated member may join a party within 6 months without disqualification). Outcome 2 is incorrect (the one-third split exception was abolished by the 91st Amendment Act, 2003).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Constitution (97th Amendment) Act, 2011, consider the following statements:\n1. It made the right to form co-operative societies a constitutional right.\n2. It gave the State Legislatures' exclusive legislative authority to pass legislation governing Co-operative societies.\n3. It provided for the reservation of one seat for Scheduled Castes or Scheduled Tribes and two seats for women on the board of co-operative societies with such members.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 3 only",
+      "C) 1 and 3 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct (Article 19(1)(c) and Article 243ZJ). Statement 2 is not correct: 'Co-operative Societies' was already in Entry 32 of the State List; Part IXB imposed restrictions on State authority rather than granting exclusive power.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Part IXB of the Constitution of India, consider the following statements:\n1. State laws on co-operative societies must follow the principles of voluntary formation, democratic member-control and autonomous functioning.\n2. A co-operative society must have at least twenty-one directors on its board.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct under Article 243ZI. Statement 2 is not correct: Under Article 243ZJ(1), twenty-one is the maximum number of directors allowed, not the minimum.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "A multi-State co-operative society, with individual members including Scheduled Caste members and women, takes the following actions:\n1. It reserves one seat for Scheduled Castes or Scheduled Tribes and two seats for women on its board.\n2. It holds the election to its board three months after the five-year term of the outgoing board has expired.\n3. It gets its accounts audited, with the audit report generated eight months after the close of the financial year.\n4. It convenes its annual general body meeting within five months of the close of the financial year.\n5. Following this society's example, a single-State co-operative society in Maharashtra treats Part IXB as directly binding on it, rather than the State's own Co-operative Societies Act.\nHow many of the above actions are in line with the provisions of Part IXB and the Supreme Court's ruling on it?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Actions 1 and 4 are correct under Articles 243ZJ(1) and 243ZN. Action 2 is incorrect (elections must be held before the expiry of the board's term under Article 243ZK(1)). Action 3 is incorrect (accounts must be audited within 6 months under Article 243ZM(4)). Action 5 is incorrect (in Union of India v. Rajendra N Shah, 2021, the Supreme Court held that Part IXB applies only to multi-State co-operative societies).",
+    "prelims_bytes": null
+  }
+]

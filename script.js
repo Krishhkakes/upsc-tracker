@@ -150,7 +150,31 @@ document.addEventListener('keydown', (e) => {
 window.onerror = (msg, url, line) => console.error(`JS Error: ${msg} at ${url}:${line}`);
 
 if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW setup skipped:', err));
+    window.addEventListener('load', async () => {
+        const hadController = Boolean(navigator.serviceWorker.controller);
+        let refreshing = false;
+
+        // Auto-reload once when a newly pushed sw.js takes over
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+            if (!hadController || refreshing) return;
+            const isTakingQuiz = document.getElementById('active-quiz-ui')?.style.display === 'block';
+            if (isTakingQuiz) {
+                window.showToast?.("✨ Update ready! Reload after submitting your quiz.", "info");
+                return;
+            }
+            refreshing = true;
+            window.location.reload();
+        });
+
+        try {
+            const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
+
+            // Check for fresh GitHub updates every time you return to the tab/app
+            document.addEventListener('visibilitychange', () => {
+                if (document.visibilityState === 'visible') reg.update().catch(() => {});
+            });
+        } catch (err) {
+            console.warn('SW setup skipped:', err);
+        }
     });
 }

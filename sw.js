@@ -1,5 +1,5 @@
 // sw.js
-const CACHE_NAME = 'upsc-tracker-v13';
+const CACHE_NAME = 'upsc-tracker-v15';
 const ASSETS = [
     './',
     './index.html',

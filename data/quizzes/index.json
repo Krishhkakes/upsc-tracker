@@ -62,5 +62,14 @@
     "source": "Understand UPSC",
     "subject": "Environment",
     "file": "data/quizzes/prelims/Understand UPSC/EnvT2.json"
+  },
+  {
+    "id": "Understand-geo-Test1",
+    "name": "Geography T1",
+    "category": "Prelims",
+    "source": "Understand UPSC",
+    "subject": "Geography",
+    "file": "data/quizzes/prelims/Understand UPSC/GeographyT1.json"
   }
+  
 ]

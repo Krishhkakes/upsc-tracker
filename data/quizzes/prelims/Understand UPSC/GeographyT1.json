@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "With reference to the Solar system, consider the following statements:\n1. The Nebular hypothesis suggests that planets originated from a slowly rotating cloud of material associated with the youthful Sun.\n2. Pierre-Simon Laplace attempted to explain why planets orbit the Sun in the same plane and direction.\n3. The Kant-Laplace Nebular Hypothesis sufficiently explains how planets were formed through the process of accretion from a disk-shaped cloud.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct: German philosopher Immanuel Kant proposed and Laplace revised (1796) the Nebular Hypothesis, suggesting planets formed out of a slowly rotating cloud of material associated with a youthful Sun.\nStatement 2 is correct: Pierre-Simon Laplace refined Kant's hypothesis, suggesting that as the Sun cooled and contracted, it shed rings of material that coalesced into planets, explaining why planets orbit the Sun in the same plane and direction.\nStatement 3 is not correct: The Kant-Laplace hypothesis could not sufficiently explain planet formation through accretion. This was revised in 1950 by Otto Schmidt and Carl Weizascar, who explained that friction and collision of particles led to a disk-shaped cloud and planet formation through accretion.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Galaxies, consider the following pairs:\n1. Spiral Galaxies | They contain little gas and dust and are characterised by very little organisation or structure\n2. Elliptical Galaxies | The youngest stars form in gas-rich arms, while older stars can be found throughout the disk and within the bulge and halo\n3. Lenticular galaxies | They have the central bulge and disk common to spiral galaxies but no arms\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Pair I is not correctly matched: Elliptical galaxies (not spiral) contain little gas and dust and show very little organization or structure.\nPair II is not correctly matched: In spiral galaxies (like the Milky Way), the youngest stars form in gas-rich arms, while older stars are found throughout the disk, bulge, and halo.\nPair III is correctly matched: Lenticular galaxies are a cross between spirals and ellipticals—they have a central bulge and disk like spirals, but no arms.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. A neutron star is an extremely luminous active galactic nucleus.\n2. Quasar are the incredibly dense remnants of supermassive stars that have exploded as supernovae.\n3. A pulsar is a highly magnetized, rapidly rotating neutron star that emits beams of electromagnetic radiation from its magnetic poles.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Quasars (not neutron stars) are a subclass of active galactic nuclei (AGNs)—extremely luminous galactic cores powered by supermassive black holes.\nStatement 2 is not correct: Neutron stars (not quasars) are the dense remnants of supermassive stars that have exploded as supernovae.\nStatement 3 is correct: Pulsars are highly magnetized, rapidly rotating neutron stars that emit beams of electromagnetic radiation from their magnetic poles.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statement about formation of planets:\n1. The gas cloud starts getting condensed\n2. Formation of stars as localised lumps of gas within a nebula.\n3. A huge rotating disc of gas and dust develops around the gas cloud core.\n4. Larger bodies start forming by collision and gravitational attraction causes the material to stick together.\n5. A large number of small planetesimals accrete to form fewer large bodies in the form of planets.\nArrange the above mentioned events in chronological order:",
+    "options": [
+      "A) 1-2-3-4-5",
+      "B) 2-3-1-4-5",
+      "C) 3-1-2-5-4",
+      "D) 2-3-1-5-4"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "The correct chronological sequence of planet formation is:\n2. Formation of stars as localised lumps of gas within a nebula.\n3. A huge rotating disc of gas and dust develops around the gas cloud core.\n1. The gas cloud starts getting condensed into small rounded objects (planetesimals).\n4. Larger bodies start forming by collision and gravitational attraction.\n5. A large number of small planetesimals accrete to form fewer large bodies (planets).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following passage:\nIt is the third brightest object in the sky after the Sun and Moon. It spins slowly in the opposite direction from most planets. It is similar in structure and size to Earth. Its thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in our solar system.\nWhich of one the following planets is best described in the above passage?",
+    "options": [
+      "A) Mercury",
+      "B) Venus",
+      "C) Mars",
+      "D) Jupiter"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Venus is the second planet from the Sun, the third brightest object in the sky after the Sun and Moon, spins slowly in retrograde rotation (opposite direction from most planets), is similar in size and structure to Earth ('Earth's evil twin'), and is the hottest planet in the solar system (~467°C) due to a runaway greenhouse effect.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about Terrestrial and Jovian planets:\nI. Unlike the terrestrial planets, no Jovian planets have planetary magnetic fields.\nII. Hydrogen and helium are abundant on the Jovian planets, whereas the terrestrial planets are composed of heavy elements and rocky materials.\nIII. While Jovian planets have high densities, the terrestrial planets have comparatively very low densities.\nWhich of the statements given above are not correct?",
+    "options": [
+      "A) I, II and III",
+      "B) I and II only",
+      "C) II and III only",
+      "D) I and III only"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement I is not correct: All Jovian planets (Jupiter, Saturn, Uranus, and Neptune) have significant planetary magnetic fields, rings, and many satellites.\nStatement II is correct: Jovian planets are predominantly hydrogen and helium, while terrestrial planets are composed of heavy elements and rocky materials.\nStatement III is not correct: Terrestrial planets have high densities (4000 to 5500 kg/m³) with iron cores, whereas Jovian planets have low average densities (700 to 1700 kg/m³).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. Most meteoroids that enter the atmosphere burn up completely as meteorites.\n2. When a meteoroid survives a trip through the atmosphere and hits the ground, it is called a meteor.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Most meteoroids that enter the atmosphere burn up completely as meteors (shooting stars), not meteorites.\nStatement 2 is not correct: When a meteoroid survives the trip through the atmosphere and hits the ground, it is called a meteorite, not a meteor.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to celestial bodies, consider the following statements:\n1. It must orbit a star such as the Sun.\n2. It must be big enough to have enough gravity to force it into a spherical shape.\n3. It must be big enough that its gravity has cleared away any other objects of a similar size near its orbit around the Sun.\nHow many of the above parameters are used by the International Astronomical Union (IAU) to define a planet?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "In 2006, the International Astronomical Union (IAU) adopted all three criteria to define a planet: (1) it must orbit a star (the Sun), (2) it must have enough gravity to achieve a spherical shape, and (3) it must have cleared the neighborhood around its orbit.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following statements best describes an Oort Cloud?",
+    "options": [
+      "A) It is a low cloud that appears before a big storm and resembles a shelf hanging from the sky.",
+      "B) It is a spherical cloud of predominantly icy planetesimals that is believed to surround the Sun.",
+      "C) It is a giant cloud of dust and gas thrown out by the explosion of a dying star in space.",
+      "D) It is a rare high-altitude cloud that appears after sunset as wispy blue or silver streaks across the sky."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "The Oort Cloud is a theoretical spherical cloud of predominantly icy planetesimals believed to surround the Sun at a distance of up to ~100,000 AU (2 light-years), beyond the heliosphere. Option (a) describes a shelf cloud, (c) a nebula, and (d) noctilucent clouds.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "What was the evolutionary significance of the \"Great Oxidation Event\" (GOE) that occurred roughly 2.4 billion years ago?",
+    "options": [
+      "A) It led to the evolution of the first homo sapiens on the Earth.",
+      "B) It is the interval of time when oxygen first accumulated in Earth's atmosphere.",
+      "C) It causes the formation of the first planets in our solar system.",
+      "D) It led to the extinction of dinosaurs after a huge meteorite struck Earth."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "The Great Oxidation Event (GOE), occurring between 2.4 and 2.1 billion years ago, was the interval of time when free oxygen released by cyanobacteria first accumulated in Earth's atmosphere, transforming it from a reducing atmosphere to an oxygenated one.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nAssertion (A): Habitable zones are also known as 'Goldilocks zones,' where conditions might be just right for life.\nReason (R): The Goldilocks zone is fairly same for each star in the Galaxy and a star's habitable zone depends on the types of planets that are actually in the region.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both A and R are true and R is the correct explanation of A",
+      "B) Both A and R are true but R is not the correct explanation of A",
+      "C) A is true, but R is false",
+      "D) A is false, but R is true"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Assertion (A) is correct: Habitable zones are called Goldilocks zones because temperatures are just right for liquid water and potentially life.\nReason (R) is not correct: The location and width of the Goldilocks zone vary with the size and temperature of each star (wider for bigger, hotter stars; narrower for red dwarfs) and do not depend on the types of planets present.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the layers of the atmosphere, consider the following details:\n1. Troposphere | The height of this layer is about 18 kms on the equator and 8 kms on the poles | All kinds of weather changes take place in this layer.\n2. Stratosphere | The presence of ozone gas in the upper part of this layer | 'Meteors' or falling stars usually occur in this layer.\n3. Thermosphere | The temperature starts increasing again with increasing height in this layer | This layer is considered ideal for flying of aircrafts.\nIn how many of the above rows are the given details correctly matched?",
+    "options": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Row 1 is correctly matched: The troposphere extends ~18 km at the equator and ~8 km at the poles, and all weather phenomena occur here.\nRow 2 is not correctly matched: Meteors generally burn up in the mesosphere, not the stratosphere.\nRow 3 is not correctly matched: The stratosphere (not thermosphere) is considered ideal for flying aircraft due to stable atmospheric conditions.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about rotation and revolution of Earth:\n1. Due to the tilt of the Earth's axis of rotation, the Sun does not appear to follow the same path across the sky throughout the year.\n2. Earth rotates from east to west like other planets of the solar system.\n3. During summer in the northern hemisphere, the northern end of the earth's axis is tipped away from the sun.\nWhich of the statements given above are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement 1 is correct: Due to Earth's 23.5° axial tilt, the Sun's apparent path across the sky changes throughout the year.\nStatement 2 is not correct: Earth rotates from west to east (making the Sun appear to rise in the east and set in the west).\nStatement 3 is not correct: During summer in the Northern Hemisphere, the northern end of Earth's axis is tipped toward (not away from) the Sun.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about revolution of Earth:\nStatement-I: The earth's annual revolution and the unchanging orientation of the earth's axis of rotation are responsible for the changes in weather and succession of seasons.\nStatement-II: When the northern end of the Earth's axis is tilted away from the Sun, the most direct rays of sunlight fall in the Northern Hemisphere.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I.",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II is not the correct explanation for Statement-I.",
+      "C) Statement-I is correct, but Statement-II is incorrect.",
+      "D) Statement-I is incorrect, but Statement-II is correct."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statement I is correct: Earth's annual revolution around the Sun combined with the fixed orientation of its 23.5° axial tilt causes the succession of seasons.\nStatement II is not correct: When the northern end of Earth's axis is tilted away from the Sun, the Northern Hemisphere receives the least direct sunlight (winter), not the most direct rays.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following framework:\n1. Freshwater use\n2. Atmospheric aerosol loading\n3. Introduction of novel entities\n4. Change in biosphere integrity\n5. Biogeochemical flows\nWhich of the frameworks given above are identified as the planetary boundaries?",
+    "options": [
+      "A) 1, 2, 3 and 5 only",
+      "B) 2, 3 and 4 only",
+      "C) 1, 2, 3, 4 and 5",
+      "D) 1, 4 and 5 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "All five are among the nine planetary boundaries identified in 2009: climate change, change in biosphere integrity, stratospheric ozone depletion, ocean acidification, biogeochemical flows, land-system change, freshwater use, atmospheric aerosol loading, and introduction of novel entities.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following are direct sources to study the interior of the Earth?\nI. Mining\nII. Meteors\nIII. Seismic activity\nIV. Deep Ocean Drilling Project\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) I and III only",
+      "B) II and III only",
+      "C) I and IV only",
+      "D) II and IV only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Direct sources to study Earth's interior include surface rocks from mining, the Deep Ocean Drilling Project / Integrated Ocean Drilling Project, and volcanic eruptions (magma). Meteors, gravitation, magnetic field, and seismic activity are indirect sources.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Discontinuities refer to the boundaries within the Earth's interior that separate its various layers, including the crust from the mantle, the mantle from the outer core, and the outer core from the inner core. With reference to this, consider the following statements:\n1. The Mohorovicic Discontinuity is the boundary that separates Earth's crust from the underlying mantle.\n2. The Lehmann discontinuity is the boundary which separates the mantle from the outer core.\n3. The Gutenberg Discontinuity is the boundary between the inner and outer core.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct: The Mohorovicic Discontinuity (Moho) separates the crust from the mantle.\nStatement 2 is not correct: The Gutenberg Discontinuity (not Lehmann) separates the mantle from the outer core.\nStatement 3 is not correct: The Lehmann Discontinuity (not Gutenberg) separates the outer core from the inner core.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to continental and oceanic crust, consider the following statements:\n1. The Oceanic crust is thinner as compared to the continental crust.\n2. The Oceanic crust is composed mostly of silica and aluminum, whereas continental crust consists mainly of silica and magnesium.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct: Oceanic crust has a mean thickness of ~5 km compared to ~30 km for continental crust (up to 70 km under the Himalayas).\nStatement 2 is not correct: Continental crust is granitic and rich in silica and aluminium (SIAL), whereas oceanic crust is basaltic and rich in silica and magnesium (SIMA).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the layers of Earth, consider the following statements:\n1. The crust and the uppermost part of the mantle are called lithosphere.\n2. The density of material decreases in the mantle as it is composed mainly of molten magma.\n3. The asthenosphere is the main source of magma that finds its way to the surface during volcanic eruptions.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is correct: The lithosphere comprises the crust and uppermost mantle (10–200 km thick).\nStatement 2 is not correct: Density increases in the mantle (reaching ~3.0 g/cm³ just below the Moho), and the mantle is mostly solid ultramafic rock rich in magnesium and iron.\nStatement 3 is correct: The asthenosphere (upper mantle up to ~400 km) is the main source of magma during volcanic eruptions.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nI. A mantle plume is an area under the rocky outer layer of Earth where magma is hotter than surrounding magma.\nII. Hot spot volcanoes mostly occur near or along the plate boundaries and create a chain of volcanoes on the Earth's surface.\nIII. The volcanic activity at Yellowstone National Park is due to its locations over hot spots.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) I only",
+      "B) II and III only",
+      "C) I and III only",
+      "D) I, II and III"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements I and III are correct: A mantle plume is an extra-hot area of magma beneath the crust, and Yellowstone National Park (like Hawaii) owes its volcanic activity to hot spots.\nStatement II is not correct: Hot spot volcanoes occur far from plate boundaries, not near or along them.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to intrusive igneous rocks, which of the following statements are correct?\n1. Intrusive igneous rocks are formed when magma solidifies below the earth's surface.\n2. Deep seated intrusive rocks are termed as plutonic rocks and shallow depth intrusive rocks are termed hypabyssal.\n3. Gabbro and basalt are common examples of intrusive rocks.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct: Intrusive igneous rocks solidify slowly below the surface forming large crystals; deep-seated ones are plutonic and shallow-depth ones are hypabyssal (e.g., granite, dolerite).\nStatement 3 is not correct: Basalt is a classic extrusive (volcanic) igneous rock formed from rapidly cooling lava on the surface (note: the solution text also groups gabbro with extrusive rocks here).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to various mountain types, consider the following details:\n1. Fold Mountain | Formed by the uplift of mainly the folded sedimentary rock strata under compressional forces | Rockies in North America\n2. Block Mountain | Formed by the weathering and different agents of erosion constantly acting on the earth's crust | Vosges in France\n3. Volcanic Mountain | Formed by the accumulation of volcanic material | Cotopaxi in Ecuador\n4. Residual Mountains | Formed by the internal earth movements, when the forces of tension act on the rocks | Aravalis in India\nIn which of the above rows are all the details correctly matched?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 1 and 4 only",
+      "C) 3 and 4 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Rows 1 and 3 are correctly matched: Fold mountains (e.g., Rockies, Himalayas, Alps, Andes) form from folded sedimentary strata under compression; volcanic mountains (e.g., Cotopaxi, Fuji Yama) form from accumulation of volcanic material.\nRows 2 and 4 swap formation processes: Block mountains (Vosges, Black Forest) form from internal tensional forces/faulting, while residual mountains (Aravalis, Nilgiris) form from weathering and erosion.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements in respect of types of plateaus in the world:\n1. Continental plateaus are formed either by an extensive continental uplift or by the spread of horizontal basic lava sheets completely covering the original topography to a great depth.\n2. The Piedmont plateaus are called the plateau of accumulation, whereas the intermontane plateaus are the plateaus of denudation.\n3. While the Snake River plateau is an intermontane plateau, the plateau of Malwa is an example of continental plateau.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct.",
+      "B) There are two correct statements, that include statement 2.",
+      "C) There is only one correct statement.",
+      "D) There is no correct statement."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Only Statement 1 is correct: Continental plateaus form from extensive uplift or horizontal basic lava sheets.\nStatement 2 is not correct: Continental plateaus are called plateaus of accumulation, whereas Piedmont plateaus are called plateaus of denudation.\nStatement 3 is not correct: Snake River Plateau (USA) is a continental plateau, and the Malwa Plateau (India) is a Piedmont plateau.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to various types of plains, consider the following statements:\n1. Lacustrine plains are developed by deposition of sediments in a lake.\n2. Structural plains are mainly formed by the upliftment of a part of continental shelf.\n3. The Lombardy Plain is an example of erosional plains, whereas the Canadian shield is an depositional plains.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 2 and 3 only",
+      "B) 1 and 2 only",
+      "C) 1 only",
+      "D) 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct: Lacustrine plains form from lake sediment deposition (e.g., Kashmir and Manipur valleys), and structural plains form mainly from uplift of the seafloor/continental shelf (or subsidence).\nStatement 3 is not correct: The Canadian Shield is an erosional plain (peneplain), whereas the Lombardy Plain (Po River, Italy) is a depositional (alluvial) plain.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to seismic waves, consider the following statements:\nI. S-waves are the fastest seismic waves and reach the surface first, whereas P-waves travel more slowly and are recorded after S-waves on the seismograph.\nII. P-waves travel through solids, more slowly through liquids, and very slowly through gases, whereas S-waves travel only through solids, revealing that Earth's outer core is liquid.\nIII. P-waves are transverse waves that travel at right angles to the direction of wave propagation, whereas S-waves are compressional or push-and-pull waves that travel parallel to the direction of propagation.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement II is correct: P-waves travel through solids, liquids, and gases, while S-waves travel only through solids (revealing the liquid outer core).\nStatement I is not correct: P-waves (primary) are the fastest and arrive first; S-waves (secondary) arrive later.\nStatement III is not correct: P-waves are compressional (push-and-pull) waves, while S-waves are transverse waves oscillating perpendicular to propagation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to different types of earthquakes, consider the following pairs:\n1. Tectonic earthquakes | They are primarily associated with the accumulation and sudden release of stress along faults, particularly at tectonic plate boundaries, and may occur in settings involving convergence, divergence or strike-slip motion\n2. Volcanic earthquakes | They are generally associated with the movement of magma and changes in pressure within or beneath a volcanic system, and are therefore most characteristic of active volcanic regions.\n3. Collapse earthquakes | They are most commonly generated by the sudden collapse of underground cavities and are therefore predominantly associated with large-scale tectonic plate boundaries where crustal rocks undergo intense compression.\n4. Explosion earthquakes | They result exclusively from naturally occurring underground explosions and are generally concentrated in volcanic regions where explosive eruptions release seismic energy\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Pairs 1 and 2 are correctly matched: Tectonic earthquakes occur along plate boundary faults, and volcanic earthquakes arise from magma movement and pressure changes.\nPair 3 is not correctly matched: Collapse earthquakes are localized events in underground caves/mines, not predominantly at major tectonic plate boundaries.\nPair 4 is not correctly matched: Explosion earthquakes are induced/anthropogenic events from human activities like mining, construction, or detonations.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about plate boundaries:\nI. At a divergent plate boundary, rising magma fills the gap created by the movement of plates away from each other, resulting in the formation of new crust.\nII. At a convergent plate boundary, subduction or mountain formation may occur, leading to the destruction or reduction of the surface area.\nIII. At a transform plate boundary, neither new crust is created nor existing crust is destroyed; therefore, it is also known as a conservative plate boundary.\nWhich of the following inferences can be drawn from the above statements?\n1. Statement I suggests that divergent plate boundaries can be classified as constructive boundaries.\n2. Statement II suggests that convergent plate boundaries can be called destructive boundaries.\n3. Statement III suggests that transform plate boundaries preserve the existing crust by preventing both its creation and destruction, thereby contributing to the long-term stability of the plate margins.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Inferences 1 and 2 can be drawn directly from Statements I and II (divergent = constructive; convergent = destructive).\nInference 3 goes beyond the given information by claiming that transform boundaries contribute to 'long-term stability of the plate margins'.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the global distribution of earthquakes and their association with tectonic plate boundaries:\n1. The Circum-Pacific belt, commonly known as the Pacific Ring of Fire, is characterized by intense seismic activity and largely corresponds to zones of convergence and subduction around the Pacific Ocean.\n2. The African Rift Valley region ranks second in terms of the number of volcanoes, whereas the Mid-world mountain belt, which runs from the Alps in Europe to the western parts of South-West Asia, ranks third in the World.\n3. The Alpine-Himalayan belt, along which earthquakes occur in the Indian sub-continent, also runs through the Andaman-Sumatra arc, Indo-Burmese arc and Himalayan arc.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All three statements are correct.",
+      "B) There is no correct statement.",
+      "C) There are two correct statements that include statement 3.",
+      "D) There is only one correct statement."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct: The Circum-Pacific Ring of Fire corresponds to subduction zones around the Pacific, and the Alpine-Himalayan belt runs through the Andaman-Sumatra, Indo-Burmese, and Himalayan arcs.\nStatement 2 is not correct: The Mid-world mountain belt ranks second in number of volcanoes, while the African Rift Valley ranks third.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding igneous rocks:\n1. Extrusive igneous rocks are formed when lava cools and solidifies on the surface of the Earth, generally producing fine-grained crystals.\n2. Intrusive igneous rocks cool rapidly within the Earth's crust and therefore generally possess small crystals that can be seen only with a microscope.\n3. Rhyolite and granite can originate from identical magma but may differ in texture because of differences in their cooling conditions.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are two correct statements, that include statement 2.",
+      "B) There are two correct statements, that are statements 1 and 3.",
+      "C) There is only one correct statement.",
+      "D) All three statements are correct."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct: Extrusive rocks cool rapidly at the surface producing fine-grained (aphanitic) crystals, and identical magma can form rhyolite (fast cooling) or granite (slow cooling).\nStatement 2 is not correct: Intrusive (plutonic) rocks cool slowly inside the crust, producing large (phaneritic) crystals visible to the naked eye.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to different types of volcanoes, consider the following statements:\n1. Shield volcanoes are mostly composed of basalt, which is highly fluid when erupted, and therefore they generally do not develop steep slopes.\n2. Composite volcanoes are characterised by eruptions of cooler and less viscous lavas than basalt, along with low quantities of pyroclastic material and ash.\n3. Calderas are collapsed depressions formed when highly explosive volcanoes collapse on themselves instead of building a tall structure.\n4. In Flood Basalt Provinces, individual lava flows are always limited to a few kilometres, although a series of such flows may cover thousands of square kilometres.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 2 and 4 only",
+      "C) 1 and 4 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct: Shield volcanoes are broad and gently sloped due to fluid basaltic lava, and calderas are collapsed depressions from explosive eruptions.\nStatement 2 is not correct: Composite volcanoes erupt cooler and more viscous lavas than basalt along with large quantities of pyroclastic material and ash.\nStatement 4 is not correct: In Flood Basalt Provinces (e.g., Deccan Traps), individual lava flows may extend for hundreds of kilometres.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the processes involved in magma formation, consider the following statements:\n1. Decompression melting can occur when hot mantle material rises and experiences a reduction in pressure, enabling the mantle rock to melt and form magma.\n2. Flux melting occurs when water or carbon dioxide lowers the melting point of rocks, causing solid rock to melt and form magma.\n3. Both decompression melting and flux melting are necessarily associated with divergent plate boundaries.\n4. Volcanic arcs can develop from magma generated in subduction zones.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2 and 4 only",
+      "C) 2, 3 and 4 only",
+      "D) 1, 3 and 4 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1, 2, and 4 are correct: Decompression melting occurs when rising mantle rock experiences lower pressure; flux melting occurs when volatiles (water/CO2) lower the melting point; and magma at subduction zones generates volcanic arcs.\nStatement 3 is not correct: Flux melting occurs at convergent subduction zones, not divergent plate boundaries.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the intrusive igneous bodies, consider the following pairs:\n1. Batholiths | Large granitic bodies that develop at greater depths and may become exposed at the surface after the overlying materials are removed by denudational processes.\n2. Lacoliths | Dome-shaped intrusive bodies with a level base and are connected to a source below through a pipe-like conduit.\n3. Lapoliths | Wavy masses of intrusive rocks generally found at the base of synclines or the top of anticlines in folded igneous country.\n4. Dykes | Near-horizontal intrusive bodies formed when lava moves through weak planes and solidifies along them.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Pairs 1 (Batholiths) and 2 (Lacoliths) are correctly matched.\nPair 3 is not correctly matched: Wavy masses at the base of synclines or top of anticlines are phacoliths (lapoliths are saucer-shaped).\nPair 4 is not correctly matched: Near-horizontal intrusive bodies are sills/sheets; dykes are wall-like structures solidified nearly perpendicular to the ground.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. Some volcanic eruptions are explosive, while others occur as a slow lava flow.\n2. Volcanic eruptions on the ocean floor do not give rise to underwater mountains and mountain ranges because the ocean water prevents lava from accumulating.\n3. Mount Anak Krakatoa and Mount Etna are among the most active volcanoes in the world, located around the Circum-Pacific Belt, popularly known as the Pacific Ring of Fire.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 1 is correct.\nStatement 2 is not correct: Submarine volcanic eruptions frequently create underwater mountains, mountain ranges, and volcanic islands as lava cools and hardens.\nStatement 3 is not correct: Mount Anak Krakatoa is in the Pacific Ring of Fire, but Mount Etna (Italy) lies on the margin between the African and Eurasian plates, not in the Circum-Pacific Belt.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following statements is correct with reference to acid lava and basic lava?",
+    "options": [
+      "A) Basic lava is rich in silica and has a higher viscosity than acid lava.",
+      "B) Acid lava flows far and wide with greater speed and spreads in thin sheets.",
+      "C) Basic lava generally gives rise to higher domes with steeper slopes.",
+      "D) The shield volcanoes of Hawaii Island in the Pacific Ocean are examples of volcanoes formed by basic lava."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Basic lava is poor in silica, rich in metallic minerals, has a low melting point and high fluidity, flowing far and wide to form gently sloped shield volcanoes such as those of Hawaii. Acid lava is silica-rich, highly viscous, and builds steep domes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the evidence in support of Continental Drift:\nI. The jigsaw fit of continents is an important evidence for Continental Drift.\nII. Fossil evidence from different continents supports the idea of Continental Drift.\nIII. Matching rocks and geological structures across continents provide evidence for Continental Drift.\nWhich of the following information(s) support/supports the above statements?\n1. The east coast of South America and the west coast of Africa fit together like pieces of a jigsaw puzzle.\n2. Fossils of the freshwater reptile Mesosaurus are found in both southern Africa and South America, although it could not have swum across the Atlantic Ocean.\n3. The Appalachian Mountains of the eastern United States are geologically related to several mountain ranges in northern Europe.\n4. A particular plant fossil has been found in India, Australia, South America, Africa and Antarctica, although the plant could not have grown in all the present-day climates of these regions.\nSelect the correct answer using the options given below:",
+    "options": [
+      "A) Information 1 only supports Statement I; Information 2 and 4 support Statement II; and Information 3 supports Statement III.",
+      "B) Information 1 and 3 support Statement I; Information 2 and 4 support Statement II; and Information 3 supports Statement III.",
+      "C) Information 1 only supports Statement I; Information 2 and 3 support Statement II; and Information 4 supports Statement III.",
+      "D) Information 1 and 4 support Statement I; Information 2 supports Statement II; and Information 3 supports Statement III."
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Information 1 (South America and Africa coastline fit) supports Statement I (jigsaw fit); Information 2 (Mesosaurus fossils) and 4 (plant fossils across continents) support Statement II (fossil evidence); and Information 3 (Appalachians matching northern European ranges) supports Statement III (matching rocks and geological structures).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Ocean floor mapping and major relief features, consider the following pairs:\n1. Continental margins | Form the transition between continental shores and deep-sea basins and include continental shelf, continental slope, continental rise and mid-oceanic ridges.\n2. Abyssal plains | Extensive plains located between continental margins and mid-oceanic ridges, where sediments originating mainly from the mid-oceanic ridges are deposited.\n3. Mid-oceanic ridges | Characterised by a central rift system at the crest, which is a zone of intense volcanic activity and is very often located closer to the convergent continent margins.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "None of the pairs are correctly matched:\n1. Continental margins include shelf, slope, rise, and deep-oceanic trenches—not mid-oceanic ridges.\n2. Abyssal plains receive continental sediments (and marine organic remains), not sediments mainly from mid-oceanic ridges.\n3. Mid-oceanic ridges occur along divergent boundaries near the centre of ocean basins, not closer to convergent continental margins.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding palaeomagnetism and magnetic anomalies:\nI. Certain minerals in rocks, like magnetite, align themselves with the Earth's magnetic field at the time of their formation, and this alignment is preserved even after the rock has cooled and solidified.\nII. Paleomagnetic studies have revealed magnetic anomalies across mid-ocean ridges, consistent with the idea of diverging tectonic plates.\nIII. These anomalies show fluctuations in magnetic polarity, reflecting changes in Earth's magnetic field over time.\nIV. Paleomagnetic data reveals cycles of magnetic field reversals, providing evidence for dynamic changes in Earth's core, which is linked to plate movement.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) I, and III only",
+      "B) II, III and IV only",
+      "C) I, II and IV only",
+      "D) I, II, III and IV"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "All four statements are correct and illustrate how paleomagnetism (magnetic mineral alignment, magnetic anomalies, polarity fluctuations, and reversals) provides strong evidence for seafloor spreading and plate tectonics.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding magnetic striping and tectonic plate movement:\nI. Ocean-floor magnetic striping records the flip-flops in the Earth's magnetic field, enabling scientists to calculate the average rate of plate movement during a given time span when the approximate duration of the reversal is known.\nII. The Arctic Ridge has the fastest rate of plate separation, at more than 15 cm/yr.\nIII. The East Pacific Rise near Easter Island has the slowest rate of plate separation, at less than 2.5 cm/yr.\nIV. The average rates of plate separation remain uniform across different oceanic ridges.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement I is correct.\nStatements II and III swap the rates: the Arctic Ridge has the slowest spreading rate (<2.5 cm/yr), while the East Pacific Rise near Easter Island has the fastest rate (>15 cm/yr).\nStatement IV is not correct because spreading rates vary widely across oceanic ridges.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to lithosphere, consider the following statements:\n1. The lithosphere is far more ductile than the asthenosphere.\n2. The lithosphere interacts with the atmosphere, hydrosphere, and cryosphere to influence temperature differences on Earth.\n3. Continental lithosphere is denser than the Oceanic lithosphere because it is composed of heavier minerals.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 2 is correct.\nStatement 1 is not correct: The lithosphere is rigid and far less ductile than the asthenosphere.\nStatement 3 is not correct: Oceanic lithosphere is denser than continental lithosphere because it is composed of heavier minerals.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to tectonic plates, consider the following statements:\n1. The Pacific plate is largely an oceanic plate and the Eurasian plate may be called a continental plate.\n2. The Cocos plate is between Central America and the Pacific plate.\n3. Nazca plate is between the Philippine and Indian plate while Caroline plate is between South America and Pacific plate.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 1 and 3 only"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct.\nStatement 3 is not correct: It swaps the two plates—the Nazca plate lies between South America and the Pacific plate, while the Caroline plate lies between the Philippine and Indian plates (north of New Guinea).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to India Plate, consider the following statements:\n1. The Indian plate includes Peninsular India and the Australian continental portions.\n2. The boundary between the Indian Plate and the Antarctic Plate is a typical convergent boundary and runs roughly in a north-south direction.\n3. India is supposed to have started her northward journey around 200 million years ago following the breakup of Pangaea, eventually colliding with Asia about 40-50 million years ago and triggering the rapid uplift of the Himalayas.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: The boundary between the Indian Plate and the Antarctic Plate is a divergent boundary (oceanic ridge) running roughly in a west-east direction.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following statements is/are correct?\n1. Volcanic activity and earthquakes occur at divergent boundaries, but they are usually not as violent as those at convergent boundaries.\n2. The most powerful earthquakes and volcanic eruptions occur in subduction zones where tectonic plates collide and one is thrust beneath another.\n3. The Gulf of Aden Fault is an example of transform or lateral plate motion.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 3 only",
+      "C) 2 only",
+      "D) 1 and 2 only"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct.\nStatement 3 is not correct: The Great Rift Valley, Red Sea, and Gulf of Aden formed as a result of divergent plate motion, not transform/lateral motion (e.g., San Andreas Fault).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. Orogenic processes involve the uplift or warping of large parts of the Earth's crust, while Epeirogenic processes involve mountain building through severe folding, affecting long and narrow belts of the Earth's crust.\n2. Radioactivity, rotational and tidal friction, and primordial heat are major sources of Earth's internal energy.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: It swaps the definitions—orogenic processes involve mountain building through severe folding in long narrow belts, while epeirogenic processes involve uplift or warping of large parts of the crust.\nStatement 2 is correct: Radioactivity, rotational/tidal friction, and primordial heat are the major sources of Earth's internal energy.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the exogenic processes, consider the following statements:\n1. Exogenic geomorphic processes derive their ultimate energy from the sun's heat.\n2. Denudation includes weathering and mass movements, but excludes erosion and transportation.\n3. The density, type and distribution of vegetation which largely depend upon precipitation and temperature may exert influence indirectly on exogenic geomorphic processes.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: Denudation is the general term covering weathering, mass wasting/movements, erosion, and transportation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to diastrophism, consider the following statements:\n1. Horizontal movements originate from the centre of the earth and are mainly associated with the formations of continents and plateaus.\n2. Vertical movements are produced by forces of compression and tension.\n3. A rift valley is formed by sinking of rock strata lying between two almost parallel faults.\nWhich of the statements given above is/are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 only",
+      "C) 1 and 3 only",
+      "D) 2 and 3 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are not correct because they swap vertical and horizontal movements: vertical movements originate from Earth's centre forming continents/plateaus, while horizontal movements are driven by compression and tension. Statement 3 is correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to chemical weathering, consider the following statements:\n1. Chemical weathering involves processes such as solution, carbonation, hydration, but not oxidation and reduction.\n2. Water, oxygen, carbon dioxide and heat facilitate chemical weathering by accelerating chemical reactions.\n3. Chemical weathering occurs independently of climatic conditions because it involves chemical reactions within rocks.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 2 is correct.\nStatement 1 is not correct: Chemical weathering includes oxidation and reduction along with solution, carbonation, and hydration.\nStatement 3 is not correct: Chemical weathering depends heavily on climate (temperature and moisture); warm, humid climates accelerate it.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to effects and significance of weathering, consider the following statements:\n1. Weathering facilitates erosion and mass movements, as erosion cannot become significant without the prior breakdown of rocks.\n2. Exfoliation tors and domes result due to unloading and thermal expansion respectively.\n3. Weathering contributes to the enrichment and concentration of valuable mineral ores such as iron, manganese, aluminium and copper.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 3 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: It reverses the sequence—exfoliation domes result from unloading, and exfoliation tors result from thermal expansion.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the factors triggering mass movements, consider the following statements:\n1. Removal of support from below, an increase in slope gradient and overloading of slopes can trigger mass movements.\n2. Heavy rainfall, saturation and lubrication of slope materials increase the possibility of mass movements.\n3. Earthquakes, explosions, excessive natural seepage and indiscriminate removal of natural vegetation can act as triggering factors for mass movements.\n4. Removal of material or load from the upper part of a slope always increases slope stability and prevents mass movements.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 2, 3 and 4",
+      "C) 3 and 4 only",
+      "D) 1, 2, and 3"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statements 1, 2, and 3 are correct activating causes of mass movements.\nStatement 4 is not correct: Removal of material or load from over the original slope surface can disturb slope equilibrium and is itself listed as an activating cause of mass movements.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to landslides, consider the following pairs:\n1. Debris slide | Slipping of one or several units of rock debris with a backward rotation with respect to the slope over which the movement takes place\n2. Slump | Rapid rolling or sliding of earth debris without backward rotation of mass\n3. Debris fall | Nearly a free fall of earth debris from a vertical or overhanging face.\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Pair 3 (Debris fall) is correctly matched.\nPairs 1 and 2 are swapped: Slump involves slipping with backward rotation, whereas debris slide involves rapid rolling/sliding without backward rotation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. Weathering is not a pre-requisite for mass movement though it aids mass movements.\n2. Mass movements are very active over weathered slopes rather than over unweathered materials.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Both statements are correct. Gravity acts directly on all matter (bedrock and weathered debris), so weathering is not strictly required, though mass movements are much more active over weathered slopes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to erosional mechanisms:\n1. Abrasion involves the mutual collision and fragmentation of the transported load itself.\n2. Attrition causes pebbles to become smaller, smoother and more rounded downstream.\n3. Corrosion or solution involves the chemical dissolution of soluble minerals in rocks.\n4. Deflation involves the lifting and blowing away of loose, un-aggregated fine particles.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 2, 3, and 4 are correct.\nStatement 1 is not correct: Mutual collision and fragmentation of the transported load itself is attrition, not abrasion (which is mechanical scraping/grinding of rock surfaces using debris as tools).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to factors influencing soil formation in Indian conditions:\n1. Parent material generally determines the soil's texture, structure, and ability to retain water.\n2. Steep slopes typically have shallow soils.\n3. Climate influences soil formation directly by providing heat and water for reactions with parent material.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All the three",
+      "D) None"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "All three statements are correct regarding the roles of parent material, topography/slope, and climate in soil formation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the relationship between erosion, transportation and deposition:\n1. Erosion involves the acquisition and transportation of rock debris by geomorphic agents.\n2. Deposition occurs when erosional agents gain velocity and energy on gentler slopes.\n3. The coarser materials are deposited first, followed by finer materials.\n4. Deposition is a consequence of erosion and occurs as erosional agents lose velocity and energy.\nWhich of the above statements are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 4 only",
+      "C) 1, 2 and 3 only",
+      "D) 1, 3 and 4 only"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statements 1, 3, and 4 are correct.\nStatement 2 is not correct: Deposition occurs when erosional agents lose (not gain) velocity and energy on gentler slopes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the longitudinal profile and the three stages of a river, consider the following statements:\n1. In the upper course (Youthful Stage), the river is highly erosive in nature, but has fewer streams.\n2. The middle stage does not undergo constant modification.\n3. Widespread floodplains are observed in the third stage (Old Stage).\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are two correct statements, that include statement 2.",
+      "B) There are two correct statements, that are statements 1 and 3.",
+      "C) There is only one correct statement.",
+      "D) All three statements are correct."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: The middle (mature) stage undergoes constant modification due to lateral erosion and deposition, forming meanders.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about canyons and gorges:\nStatement 1: Canyons and gorges are both deep valleys, but canyons are generally larger and wider than gorges.\nStatement 2: Canyons and gorges differ in their formation and geographical distribution.\nWhich of the following information support/supports the above statements?\n1. Canyons form by erosion from a plateau level and resistance of hard rocks to weathering, while gorges form through erosion, geological uplift or melting of glaciers.\n2. In the United States, the term canyon is used for both canyons and gorges, while in Europe, gorge is more preferred.\n3. Canyons are mainly found in temperate areas between mountain ranges, while gorges are mainly found in arid areas.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 1 and 2 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Information 1 supports Statement 2 (different modes of formation).\nInformation 2 deals only with regional naming terminology, not size/formation/location.\nInformation 3 reverses the actual distribution: canyons are mainly in arid areas, while gorges are in temperate areas between mountain ranges.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about the formation of a river delta:\n1. A delta forms when a sediment-laden river slows near its terminus and deposits sediment in calmer coastal waters.\n2. As sediment blocks the main channel, the river splits into smaller channels called tributaries, which bring more sediment into the main river.\n3. The shape and growth of a delta depend only on river discharge and not on tides.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are two correct statements, including Statement 2.",
+      "B) There are two correct statements, that is Statements 1 and 3.",
+      "C) There is only one correct statement.",
+      "D) All three statements are correct."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Only Statement 1 is correct.\nStatement 2 is not correct: Channels splitting off from a main river in a delta are distributaries (carrying water/sediment away), not tributaries.\nStatement 3 is not correct: Delta shape and growth depend on the interplay of river discharge, tides, waves, and ocean currents.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following landforms:\n1. Lapies\n2. Sinkholes\n3. Stalagmite\n4. Swallow holes\n5. Arête\nHow many of the above are karst landforms?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Four landforms—Lapies, Sinkholes, Stalagmite, and Swallow holes—are karst landforms. Arête is a glacial landform formed when cirques develop on both sides of a ridge.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about lagoons:\n1. A lagoon is a shallow water body separated from the open sea by a sediment barrier.\n2. Chilika Lake is a brackish, shallow lagoon with an estuarine character, extending across Odisha and Andhra Pradesh.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct.\nStatement 2 is not correct: Chilika Lake lies entirely within Odisha (Puri, Khurda, and Ganjam districts) and does not extend into Andhra Pradesh.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to rocky coasts and deposition dominated sedimentary coasts:\n1. Erosional coasts have an abundant sediment supply and are most common along mature, tectonically inactive continental margins.\n2. Depositional coasts are narrow, rocky shorelines with vertical sea cliffs, often found along active plate margins.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Both statements swap the descriptions: depositional coasts have abundant sediment along mature, inactive margins; erosional coasts are narrow, rocky, with vertical sea cliffs along active plate margins.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to sand dunes:\n1. In barchans, the wings point towards the direction from which the wind blows.\n2. Parabolic dunes form when sandy surfaces are partially covered with vegetation, and they are reversed barchans.\n3. Seif dunes have two wings and form when the wind direction remains constant.\n4. Longitudinal dunes form when the supply of sand is abundant, and appear as short, high ridges.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 2 is correct.\nStatement 1 is not correct: Barchan wings point away from the wind direction (downwind).\nStatement 3 is not correct: Seifs have only one wing and form when wind conditions shift.\nStatement 4 is not correct: Longitudinal dunes form when sand supply is poor, appearing as long, low ridges.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to glacial landforms:\n1. Cirques are often found at the heads of glacial valleys, and the lakes formed in them are called tarn lakes.\n2. Horns form when three or more radiating glaciers cut headward until their cirques meet.\n3. Fjords are very deep glacial troughs filled with sea water, found in low latitudes.\n4. Outwash deposits are unassorted, with angular rock fragments.\n5. In drumlins, the stoss end facing the glacier is blunter and steeper than the tail.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only two",
+      "B) Only three",
+      "C) Only four",
+      "D) All the five"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1, 2, and 5 are correct.\nStatement 3 is not correct: Fjords are found in high latitudes, not low latitudes.\nStatement 4 is not correct: Outwash deposits are roughly stratified and assorted with rounded fragments; glacial till is unassorted and angular.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Match List I with List II and select the answer using the code given below the Lists:\nList I (Desert landform)\n1. Pediment\n2. Inselberg\n3. Playa\n4. Deflation hollow\n\nList II (Description)\nA. A shallow lake in the centre of a desert basin, where water is retained only for a short duration because of evaporation\nB. A remnant of a mountain left behind after the parallel retreat of slopes\nC. A gently inclined rocky floor close to the foot of mountains, with or without a thin cover of debris\nD. A shallow depression created when weathered mantle or bare soil is blown out by persistent winds in one direction",
+    "options": [
+      "A) 1-C, 2-A, 3-B, 4-D",
+      "B) 1-B, 2-C, 3-D, 4-A",
+      "C) 1-D, 2-B, 3-A, 4-C",
+      "D) 1-C, 2-B, 3-A, 4-D"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "1-C (Pediment: gently inclined rocky floor at mountain foot), 2-B (Inselberg: mountain remnant after parallel retreat), 3-A (Playa: short-lived shallow desert basin lake), 4-D (Deflation hollow: wind-blown shallow depression).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements about the composition of the atmosphere and its variation with altitude:\n1. Nitrogen and carbon dioxide make up about 99% of clean, dry air, while oxygen is present only in trace amounts.\n2. Oxygen is found in almost negligible quantity at a height of 90 km, while carbon dioxide and water vapour are found up to 120 km from the earth's surface.\n3. Carbon dioxide is transparent to incoming solar radiation but opaque to outgoing terrestrial radiation, and its volume has remained constant.\n4. Ozone, found between 10 and 50 km, absorbs the Sun's ultraviolet rays and prevents them from reaching the Earth's surface.\nWhich of the above statements are not correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1, 2 and 3 only",
+      "D) 1, 2 and 4 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1, 2, and 3 are not correct:\n1. Nitrogen (~78.08%) and oxygen (~20.95%) make up ~99% of dry air; CO2 is only ~0.036%.\n2. Heights are swapped: oxygen becomes negligible at 120 km, while CO2 and water vapour are found up to 90 km.\n3. CO2 volume has been rising due to fossil fuel burning, not remaining constant.\nStatement 4 is correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to water vapour and dust particles in the atmosphere:\n1. Water vapour decreases with altitude and from the equator towards the poles.\n2. Water vapour absorbs some insolation and retains the Earth's radiated heat, but does not affect air stability or instability.\n3. Dust and salt particles concentration is higher in equatorial and polar regions than in subtropical and temperate regions.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All three statements are correct.",
+      "B) There are two correct statements, including Statement 2.",
+      "C) There is only one correct statement.",
+      "D) There is no correct statement."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Only Statement 1 is correct.\nStatement 2 is not correct: Water vapour also contributes to the stability and instability in the air.\nStatement 3 is not correct: Dust particle concentrations are higher in subtropical and temperate regions (due to dry winds) than in equatorial and polar regions.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the troposphere:\nStatement-I: The troposphere is considerably thicker over the equatorial regions than over the polar regions.\nStatement-II: Strong convectional currents transport heat to greater heights in the equatorial regions.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I.",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I.",
+      "C) Statement-I is correct, but Statement-II is incorrect.",
+      "D) Statement-I is incorrect, but Statement-II is correct."
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Both statements are correct and Statement-II explains Statement-I: Intense equatorial heating generates strong convectional currents that transport heat and gases upward, making the troposphere ~18 km thick at the equator compared to ~8 km at the poles.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which of the following statements are correct about the ionosphere?\n1. There is a marked reduction in the range of radio transmissions during the daytime in the ionosphere.\n2. Auroras are formed when ions from the solar wind collide with oxygen and nitrogen atoms in Earth's atmosphere in the ionosphere.\n3. Most of the electrical activity in the ionosphere is produced by photoradiation.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "All three statements are correct regarding daytime radio wave attenuation by the D region, aurora formation via solar wind ion collisions, and photo-ionization by short-wavelength radiation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. The earth receives insolation in long wave form, and after being heated, it radiates energy to the atmosphere in short wave form.\n2. The atmosphere is heated mainly by the direct absorption of incoming insolation, rather than by the radiation from the earth's surface.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: It reverses wavelengths—Earth receives short-wave insolation and radiates long-wave terrestrial radiation.\nStatement 2 is not correct: The atmosphere is heated indirectly from below by long-wave terrestrial radiation, not mainly by direct absorption of incoming insolation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to factors controlling temperature distribution:\n1. Since the atmosphere is heated directly by insolation from above, higher elevations have higher temperatures than places near sea level.\n2. The normal lapse rate is the rate at which temperature decreases with height, at 6.5°C per 1000 m.\n3. Compared to land, the sea heats and cools quickly, so temperature variation over the sea is greater than over land.\n4. Coastal areas with warm ocean currents have higher temperatures than those with cold ocean currents.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 2 and 4 are correct.\nStatement 1 is not correct: The atmosphere is heated from below, so temperatures generally decrease with elevation.\nStatement 3 is not correct: The sea heats and cools slowly compared to land, so temperature variation over the sea is smaller.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the heating and cooling of the atmosphere:\n1. Conduction is the process of heat transfer via direct molecular contact.\n2. Convection is the vertical transfer of heat through the upward movement of heated air currents.\n3. Advection refers to the horizontal transfer of heat through the movement of air masses (winds).\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct.",
+      "B) There are two correct statements, that include statement 2.",
+      "C) There is only one correct statement.",
+      "D) There is no correct statement."
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "All three definitions—conduction (direct molecular contact), convection (vertical air currents in the troposphere), and advection (horizontal movement of air such as 'loo')—are correct.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following with reference to the heat budget of earth:\n\"The earth as a whole does not accumulate or lose heat. It maintains its temperature. This can happen only if the amount of heat received in the form of insolation equals the amount lost by the earth through terrestrial radiation. Some parts of the earth have surplus radiation balance while the other part has a deficit. There is a surplus of net radiation balance between 40 degrees north and south and the regions near the poles have a deficit. The surplus heat energy from the tropics is redistributed pole wards and as a result the tropics do not get progressively heated up due to the accumulation of excess heat or the high latitudes get permanently frozen due to excess deficit.\"\nWhich of the following inferences cannot be drawn from the above?\n1. If poleward heat redistribution stops, the tropics would progressively become hotter and high latitudes colder.\n2. Every part of the earth receives exactly as much radiation as it loses.\n3. The earth's overall temperature keeps rising because insolation exceeds terrestrial radiation.\nSelect the answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Inference 1 can be drawn directly from the passage. Inferences 2 and 3 cannot be drawn because radiation balance holds for Earth as a whole (not for every individual region), and insolation equals (not exceeds) terrestrial radiation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the pattern of isotherms in January and July:\n1. The deviation of isotherms from their general latitudinal trend is more pronounced in July than in January, especially in the Northern Hemisphere.\n2. In January, isotherms in the Northern Hemisphere deviate northward over oceans and southward over continents, while in July they generally run parallel to latitudes.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Deviation of isotherms from the latitudinal trend is more pronounced in January than in July in the Northern Hemisphere.\nStatement 2 is correct: In January, Northern Hemisphere isotherms bend northward over oceans and southward over continents, whereas in July they run roughly parallel to latitudes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding adiabatic lapse rates:\n1. The Dry Adiabatic Lapse Rate applies to saturated air rising above the Lifting Condensation Level (LCL).\n2. The Moist Adiabatic Lapse Rate is higher than the Dry Adiabatic Lapse Rate (DALR).\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "Statement 1 is not correct: Dry Adiabatic Lapse Rate (DALR) applies to unsaturated air below the Lifting Condensation Level (LCL).\nStatement 2 is not correct: Moist Adiabatic Lapse Rate (MALR, ~1.5–2°C/1,000 ft) is lower than DALR (~3°C/1,000 ft) because latent heat released during condensation offsets cooling.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the global pressure belts:\n1. The equatorial low-pressure belt forms because the Sun shines almost vertically over the equator throughout the year, heating the air and causing it to rise.\n2. The subtropical high-pressure belts form due to the intense heating of the surface in the tropical regions.\n3. The subpolar low-pressure belts form where winds from the subtropical and polar high-pressure belts converge.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are two correct statements, that include statement 2.",
+      "B) There are two correct statements, that are statements 1 and 3.",
+      "C) There is only one correct statement.",
+      "D) All three statements are correct."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: Subtropical high-pressure belts are dynamically induced by descending cold, dense air deflected poleward from the equator by Earth's rotation, not surface heating.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to planetary winds:\n1. Trade winds blow from the equatorial low pressure areas towards the sub-tropical high pressure areas.\n2. In the northern hemisphere, the westerlies blow from the north-west.\n3. Polar easterlies blow from the sub-polar low pressure regions towards the polar regions.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) All the three statements are correct.",
+      "B) There are two correct statements, that include statement 2.",
+      "C) There is only one correct statement.",
+      "D) There is no correct statement."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "None of the statements are correct:\n1. Trade winds blow from subtropical high to equatorial low.\n2. In the Northern Hemisphere, westerlies blow from the south-west (north-west is in the Southern Hemisphere).\n3. Polar easterlies blow from polar high toward sub-polar low.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the tricellular model of atmospheric circulation:\n1. The Hadley cell is the largest cell where the converging trade winds meet.\n2. The Ferrel cell is the most complex cell because it moves in the opposite direction to the Hadley and Polar cells.\n3. The Polar cell is the smallest and weakest of the three atmospheric cells.\nWhich one of the following conclusions based on the above statements is correct?",
+    "options": [
+      "A) There are two correct statements, that include statement 2.",
+      "B) There are two correct statements, that are statements 1 and 3.",
+      "C) There is only one correct statement.",
+      "D) All three statements are correct."
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "All three statements accurately describe the Hadley, Ferrel, and Polar cells in the tricellular model of atmospheric circulation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following information regarding local winds:\n1. Loo | Hot and dry | Northern plains of India and Pakistan\n2. Foehn | Cold and dry | Leeward side of the Alps\n3. Chinook | Hot and dry | Western slopes of the Rockies\n4. Mistral | Hot and dry | Rhone valley, France\nIn how many of the above rows is the given information correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Row 1 (Loo) is correctly matched.\nRow 2: Foehn is warm/dry (not cold).\nRow 3: Chinook descends the eastern (not western) slopes of the Rockies.\nRow 4: Mistral is a cold (not hot) dry wind.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to different air masses:\n1. Continental arctic (CA) air masses originate over the very cold snow-covered continents in high latitudes.\n2. Maritime tropical (MT) air masses originate over warm tropical and subtropical oceans and are warm in nature.\n3. Fronts, formed where two different air masses meet, occur in low latitudes and bring gradual changes in temperature.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Only Statement 2 is correct.\nStatement 1 is not correct: Very cold snow-covered continents in high latitudes are the source of Continental polar (cP) air masses; cA originates over permanently ice-covered Arctic/Antarctic regions.\nStatement 3 is not correct: Fronts occur in middle (not low) latitudes and bring abrupt (not gradual) temperature changes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the difference between tropical cyclones and extra tropical cyclones:\n1. Extra tropical cyclones have a clear frontal system but, like tropical cyclones, originate only over the seas.\n2. Tropical cyclones derive their energy from condensation in towering cumulonimbus clouds and move from west to east.\n3. Compared to tropical cyclones, extra tropical cyclones affect a smaller area and have a higher wind velocity.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "D",
+    "level": null,
+    "explanation": "None of the statements are correct:\n1. Extra-tropical cyclones originate over both land and sea.\n2. Tropical cyclones move from east to west (not west to east).\n3. Extra-tropical cyclones cover a larger area and have lower wind velocity than tropical cyclones.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\n1. In El Niño Modoki, the maximum warming occurs off the South American coast.\n2. La Niña episodes can sometimes persist for years.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statement 1 is not correct: In El Niño Modoki, maximum warming occurs in the central equatorial Pacific (near the International Date Line), whereas warming off South America defines canonical El Niño.\nStatement 2 is correct: La Niña episodes can persist for years (e.g., triple-dip La Niña).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements:\nStatement-I: The polar jet stream often becomes wavy in the weeks following a sudden stratospheric warming.\nStatement-II: The Arctic polar vortex is a band of strong westerly winds in the stratosphere that forms every winter.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+      "B) Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+      "C) Statement-I is correct, but Statement-II is not correct",
+      "D) Statement-I is not correct, but Statement-II is correct"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Both statements are correct, but Statement-II merely describes the polar vortex rather than explaining why the jet stream turns wavy (which is caused by upward-breaking tropospheric waves disrupting the vortex).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to humidity and related concepts, consider the following statements:\n1. Specific humidity refers to the ratio of water vapour to the maximum moisture-holding capacity of air, while relative humidity refers to the actual mass of water vapour per unit mass of air.\n2. Saturation occurs when the air contains no water vapour and cannot hold any additional moisture.\n3. Dew point is the temperature at which air becomes saturated with water vapour when cooled at constant pressure.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) 3 only",
+      "D) 1 and 3 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Only Statement 3 is correct.\nStatement 1 swaps specific humidity (mass of water vapour per unit mass of moist air) and relative humidity (ratio of actual vapour to maximum capacity).\nStatement 2 is not correct: Saturation occurs at equilibrium when the air holds the maximum moisture possible at that temperature.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the factors affecting evaporation:\n1. A shallow water body experiences more evaporation than a deep water body because solar radiation warms the entire depth of shallow water.\n2. Higher atmospheric humidity increases the rate of evaporation by allowing the air to hold more water vapour.\n3. Fresh water evaporates faster than saline or polluted water because dissolved substances increase water viscosity.\nHow many of the above statements are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: Higher atmospheric humidity decreases the rate of evaporation because the air is closer to saturation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to different types of clouds, which of the following statements are correct?\n1. Cumulus clouds generally form due to surface heating and may occasionally produce light showers.\n2. Altostratus clouds consist entirely of ice particles and do not produce precipitation reaching the ground.\n3. Cirrus clouds do not produce ground-reaching precipitation, but may show fall streaks below them.\n4. The overall effect of cumulonimbus clouds is that they produce warming effects more than the cooling effects.\nSelect the correct answer using the code given below:",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1, 3 and 4 only",
+      "C) 1 and 3 only",
+      "D) 2, 3 and 4 only"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: Thicker altostratus clouds often produce continuous light precipitation (cirrus clouds are entirely ice particles).\nStatement 4 is not correct: In cumulonimbus clouds, greenhouse forcing and albedo forcing nearly balance, making their net radiative effect neutral.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to different types of precipitation, consider the following statements:\n1. Orographic precipitation occurs when moist air is forced to rise over mountain barriers, resulting in rainfall mainly on the windward slope.\n2. Convective precipitation is caused by intense heating of the ground and is often accompanied by thunderstorms.\n3. Cyclonic precipitation occurs when cold air rises above warm air, resulting in rainfall over a wide area.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) All three",
+      "D) None"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct.\nStatement 3 is not correct: Cyclonic (frontal) precipitation occurs when warm air is pushed up above a wedge of cooler air, not cold air rising above warm air.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the climatic regions of the world, consider the following rows:\n1. Equatorial Climate | Amazon Basin, Congo Basin, Indonesia. | Experiences high temperatures throughout the year with very little variation in annual temperature.\n2. Savanna Climate | Venezuela, Brazil, Sudan, Tanzania. | Experiences an alternate hot rainy season and cool dry season.\n3. Tropical Monsoon Climate | Myanmar, India, Bangladesh, Southern China. | Characterised by uniform rainfall throughout the year\n4. Hot Desert Climate | Sahara, Arabian Desert, Kalahari Desert. | Experiences extremely high rainfall concentrated in the summer months.\nHow many of the above rows are correctly matched?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All four"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Rows 1 and 2 are correctly matched.\nRow 3 is not correctly matched: Tropical monsoon climate has over 70% of annual rainfall concentrated in four summer months, not uniform rainfall.\nRow 4 is not correctly matched: Hot deserts receive very little or practically no rainfall.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to Mediterranean and China type climates, consider the following statements:\n1. The Mediterranean climate is entirely confined to the western margins of continents between 30° and 45° latitudes and receives rainfall mainly in winter.\n2. China type of climate is found on the western margins of continents in the warm temperate latitudes.\n3. Both Mediterranean and China type climates are found within the same latitudinal belt.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: China type climate is found on the eastern (not western) margins of continents in warm temperate latitudes.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the Mediterranean climatic region:\n1. The Mediterranean region experiences moderate temperatures, plenty of sunshine and rainfall mainly during winter.\n2. It is famous for the production of citrus fruits, olives and grapes, along with distinct local winds.\nWhich of the following conclusions can be drawn from the above statements?",
+    "options": [
+      "A) The Mediterranean climate is favourable for human habitation and orchard farming.",
+      "B) Mediterranean vegetation is predominantly composed of dense evergreen forests.",
+      "C) Mediterranean agriculture is mainly dependent on summer rainfall.",
+      "D) The Mediterranean climate is characterised by extreme temperatures throughout the year"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Clear skies, plenty of sunshine, moderate temperatures, winter rain, and famous orchard crops (citrus fruits, olives, grapes) make the Mediterranean climate ideal for human habitation and orchard farming ('world's orchard lands').",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Which one of the following best describes the Milankovitch cycles?",
+    "options": [
+      "A) Cyclical changes in Earth's orbital movements that affect the amount and distribution of incoming solar radiation, influencing long-term climate changes.",
+      "B) Periodic changes in the intensity of solar radiation emitted by the Sun, causing variations in Earth's global temperature.",
+      "C) Changes in Earth's atmospheric composition that alter the amount of solar radiation absorbed by the planet.",
+      "D) Changes in ocean currents that directly determine the beginning and end of glaciation periods."
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Milankovitch cycles describe cyclical changes in Earth's orbital eccentricity, axial tilt (obliquity), and precession that alter incoming solar radiation (insolation) and drive long-term climate shifts such as ice ages.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "With reference to the Marine West Coast Climate, which one of the following statements best describes its characteristic climatic conditions and geographical distribution?",
+    "options": [
+      "A) It is found equatorward of the Mediterranean climate, with moderate temperatures, small annual temperature ranges and rainfall mainly during winter.",
+      "B) It is found poleward of the Mediterranean climate, with extremely cold winters, short warm summers and precipitation mainly in the form of snowfall.",
+      "C) It is found poleward of the Mediterranean climate, with moderate temperatures, small annual and daily temperature ranges, and precipitation throughout the year.",
+      "D) It is found along the eastern coasts of continents, with hot summers, cold winters, large annual temperature ranges and seasonal rainfall."
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Marine West Coast climate lies poleward of the Mediterranean climate on continental west coasts (e.g., NW Europe, west coast of North America, NZ) with moderate temperatures, small annual/daily ranges, and year-round precipitation.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "A water policy analyst preparing a state drought-mitigation brief reviews how Earth's total water is distributed across major reservoirs. Which one of the following statements best describes the relative share and ranking of Earth's water reserves?",
+    "options": [
+      "A) Oceans hold the largest share of Earth's water, followed by groundwater, while glaciers and polar ice caps hold less freshwater than rivers and lakes.",
+      "B) Oceans hold the vast majority of Earth's water, while within the small freshwater share, glaciers and polar ice caps exceed groundwater, and surface water like rivers and lakes forms the smallest portion.",
+      "C) Glaciers and polar ice caps hold more water than oceans, while groundwater ranks ahead of surface rivers and lakes in total global volume.",
+      "D) Surface rivers, lakes, and wetlands rank ahead of groundwater within Earth's freshwater reserves, though both together remain smaller than saline ocean water."
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Oceans hold ~96.5% of Earth's water. Within the ~2.5–2.7% freshwater share, glaciers and polar ice caps (~68.7%) exceed groundwater (~30.1%), while surface water such as lakes, rivers, and wetlands forms the smallest fraction (<1.2%).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "A marine oceanographer advising a coastal fisheries board examines why salinity varies sharply between sheltered bays, river mouths, and open trade-wind belts. Consider the following five factors:\n1. Evaporation\n2. Precipitation\n3. Influx of freshwater from rivers\n4. Geomagnetic field inclination\n5. Deep-mantle tectonic uplift\nWhich three of the factors given above directly control the amount and distribution of ocean salinity?",
+    "options": [
+      "A) 1, 2 and 3 only",
+      "B) 1, 3 and 4 only",
+      "C) 2, 4 and 5 only",
+      "D) 3, 4 and 5 only"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Evaporation (increases salinity), precipitation (decreases salinity), and freshwater influx from rivers (decreases salinity) directly control ocean salinity. Geomagnetic field inclination and deep-mantle tectonic uplift do not.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the Atlantic Ocean and the Indian Ocean:\n1. The Atlantic Ocean forms an elongated S-shaped basin divided along its length by a central mid-ocean ridge, whereas the Indian Ocean is smaller and bounded to the north by a landmass.\n2. Unlike the Indian Ocean, which is surrounded almost entirely by passive margins with only a few deep active-margin trenches, the Atlantic Ocean connects to the Mediterranean Sea through a human-made canal.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct.\nStatement 2 is not correct: The Atlantic (not Indian) Ocean is surrounded largely by passive margins with a few deep trenches (Puerto Rico, South Sandwich), while the Indian Ocean (not Atlantic) connects artificially to the Mediterranean via the Suez Canal.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to a thermocline:\nAssertion (A): A strong ocean thermocline acts as a barrier to easy vertical mixing between the warm upper layer and cold deep water, influencing nutrient availability near the surface and shaping regional climate and weather patterns.\nReason (R): The thermocline is a zone of rapid temperature drop with depth where colder, denser water sits beneath warmer, lighter water, creating stable vertical stratification.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "A) Both A and R are true, and R is the correct explanation of A.",
+      "B) Both A and R are true, but R is not the correct explanation of A.",
+      "C) A is true, but R is false.",
+      "D) A is false, but R is true."
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Both Assertion and Reason are true and R explains A: rapid temperature drop creates a sharp density gradient (pycnocline) where cold dense water sits beneath warm light water, stably resisting vertical turbulent mixing.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements with reference to the minor relief features of the ocean floor:\n1. Seamounts are volcanic undersea mountains that form near plate boundaries or mid-plates and can influence ocean currents, waves, and tsunamis.\n2. Guyots are flat-topped submerged peaks formed when wave-eroded seamounts sink as the seafloor moves away from oceanic ridges.\n3. Oceanic trenches and deeps are long, steep depressions along destructive subduction zones, mostly concentrated in the Circum-Pacific belt.\n4. Island arcs are formed when plates pull apart at mid-oceanic ridges, creating chains like the Hawaiian and Polynesian Islands.\nHow many of the statements given above are correct?",
+    "options": [
+      "A) Only one",
+      "B) Only two",
+      "C) Only three",
+      "D) All the four"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Statements 1, 2, and 3 are correct.\nStatement 4 is not correct: Island arcs form along subduction zones (convergent boundaries) when subducted plates melt; chains like Hawaii and Polynesia are seamount chains formed over hotspots.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the origin and behaviour of tsunami waves:\n1. Unlike wind-driven surface waves, tsunamis are triggered by the vertical displacement of a large water column and are characterized by long wavelengths and wave periods.\n2. As a tsunami moves from deep ocean waters into shallow coastal regions, its speed increases due to seafloor friction, leading to a sharp rise in wave height.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statement 1 is correct.\nStatement 2 is not correct: As a tsunami enters shallow water, its speed decreases (not increases) while its wave height rises sharply.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding Spring and Neap tides:\n1. Spring tides occur twice a month during the full moon and new moon phases, producing tides with ranges greater than the monthly average.\n2. Neap tides occur twice a month when the sun, earth, and moon are at approximate right angles to each other, resulting in smaller than average tidal ranges.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Both statements are correct. Spring tides occur during full/new moon alignment (larger range), and neap tides occur during first/third quarters when Sun, Earth, and Moon form right angles (smaller range).",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding ocean currents:\n1. Solar heating expands ocean water near the equator, creating a slight slope for water to flow down.\n2. Differences in water density drive the vertical movement of ocean currents.\n3. Cold-water currents move along the ocean surface from the equator toward the poles.\nWhich of the statements given above are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct.\nStatement 3 is not correct: Warm-water currents move along the surface from the equator toward the poles, while cold water sinks at the poles and moves toward the equator.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding the distribution of ocean currents:\n1. Cold currents are generally found along the west coasts of continents in the low and middle latitudes of both hemispheres.\n2. Warm currents are generally found along the west coasts of continents in the higher latitudes of the Northern Hemisphere.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "answer": "C",
+    "level": null,
+    "explanation": "Both statements accurately describe the global geographic distribution of cold and warm ocean currents.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding ocean deposits:\n1. Terrigenous deposits come from the breakdown of continental rocks, with larger sediments settling near the coast and finer ones settling farther away.\n2. Volcanic deposits reach the ocean floor only through underwater volcanic eruptions.\n3. Pelagic deposits are made up of the remains of marine plants and skeletons of marine organisms.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 1 and 3 only",
+      "C) 2 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "B",
+    "level": null,
+    "explanation": "Statements 1 and 3 are correct.\nStatement 2 is not correct: Volcanic deposits reach the ocean both from underwater eruptions and from terrestrial volcanic eruptions carried by wind, rivers, and rain wash.",
+    "prelims_bytes": null
+  },
+  {
+    "question": "Consider the following statements regarding types of coral reefs:\n1. Fringing reefs grow in shallow waters and closely border the coastline or are separated from it by a narrow stretch of water.\n2. Barrier reefs are separated from the mainland by a lagoon and can grow in fairly deep water by building upon older coral remains.\n3. Atolls grow around a central landmass and are characterized by the complete absence of a lagoon.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "A) 1 and 2 only",
+      "B) 2 and 3 only",
+      "C) 1 and 3 only",
+      "D) 1, 2 and 3"
+    ],
+    "answer": "A",
+    "level": null,
+    "explanation": "Statements 1 and 2 are correct.\nStatement 3 is not correct: Atolls surround (or partly surround) a central lagoon after an island sinks or is flooded.",
+    "prelims_bytes": null
+  }
+]

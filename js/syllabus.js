@@ -55,7 +55,7 @@ window.removeTopic = function(topicId, paper, subject) {
         InlineTimerState.isRunning = false;
         InlineTimerState.sessionSecs = 0;
         InlineTimerState.activeKey = null;
-        document.title = "UPSC Study Tracker";
+        document.title = "Lakshay IAS";
     }
 
     State.customTopics = State.customTopics.filter(t => t.id !== topicId);

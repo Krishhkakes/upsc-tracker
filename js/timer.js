@@ -212,9 +212,9 @@ function updateTimerDisplayInputs() {
 
     if (timerIsRunning) {
         const timeStr = `${h > 0 ? h + ':' : ''}${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
-        document.title = `⏳ ${timeStr} — UPSC Tracker`;
+        document.title = `⏳ ${timeStr} — Lakshay IAS`;
     } else {
-        document.title = `UPSC Study Tracker`;
+        document.title = `Lakshay IAS`;
     }
 
     if (!hInp || !mInp || !sInp) return;

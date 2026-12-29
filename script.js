@@ -107,7 +107,7 @@ window.triggerPWAInstall = async function() {
     deferredInstallPrompt.prompt();
     const { outcome } = await deferredInstallPrompt.userChoice;
     if (outcome === 'accepted') {
-        window.showToast?.("📲 Installing UPSC Study Tracker App...", "success");
+        window.showToast?.("📲 Installing Lakshay IAS App...", "success");
     }
     deferredInstallPrompt = null;
     const btn = document.getElementById('btn-install-pwa');

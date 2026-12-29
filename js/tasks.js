@@ -196,7 +196,7 @@ window.deleteTask = function(id) {
         InlineTimerState.isRunning = false;
         InlineTimerState.sessionSecs = 0;
         InlineTimerState.activeKey = null;
-        document.title = "UPSC Study Tracker";
+        document.title = "Lakshay IAS";
     }
     State.globalTasks = State.globalTasks.filter(t => t.id !== id);
     localStorage.setItem('upsc_tasks_data', JSON.stringify(State.globalTasks));

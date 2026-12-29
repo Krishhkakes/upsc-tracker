@@ -62,10 +62,8 @@ function renderPrelimsBytesHTML(bytesText) {
 }
 
 export function autoDetectQuestionSubject(qObj, fallbackHeading = 'Prelims') {
-    const stored = (qObj.topic || qObj.subject || '').trim();
-    const junkTopics = ['general', 'prelims', 'mock', 'unknown', 'test', 'csat', ''];
-    if (!junkTopics.includes(stored.toLowerCase())) {
-        return stored;
+    if (qObj.topic && qObj.topic.trim() && !['general', 'prelims', 'mock', 'unknown', 'test', 'csat'].includes(qObj.topic.trim().toLowerCase())) {
+        return qObj.topic.trim();
     }
     const combinedText = `${qObj.question || ''} ${(qObj.options || []).join(' ')} ${qObj.explanation || ''}`.toLowerCase();
     if (fallbackHeading === 'CSAT' || qObj.categoryHeading === 'CSAT') {
@@ -77,7 +75,7 @@ export function autoDetectQuestionSubject(qObj, fallbackHeading = 'Prelims') {
         }
         return "CSAT Quant";
     }
-    let bestSubject = null;
+    let bestSubject = fallbackHeading === 'Current Affairs' ? "Current Affairs" : "Polity";
     let bestScore = 0;
     for (const [subject, keywords] of Object.entries(SUBJECT_KEYWORDS)) {
         let score = 0;
@@ -89,9 +87,7 @@ export function autoDetectQuestionSubject(qObj, fallbackHeading = 'Prelims') {
             bestSubject = subject;
         }
     }
-    if (bestSubject) return bestSubject;
-    if (fallbackHeading === 'Current Affairs') return 'Current Affairs';
-    return 'General Studies';
+    return bestScore === 0 ? (fallbackHeading === 'Current Affairs' ? 'Current Affairs' : 'Polity') : bestSubject;
 }
 
 function normalizeQuestionList(rawArray, categoryHeading = 'Prelims') {

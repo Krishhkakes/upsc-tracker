@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
-  "name": "Lakshay IAS",
-  "short_name": "Lakshay IAS",
+  "name": "UPSC Study Tracker",
+  "short_name": "UPSC Tracker",
   "description": "Personal UPSC CSE Prelims, Mains & Sociology Study Companion",
   "start_url": "./index.html",
   "scope": "./",

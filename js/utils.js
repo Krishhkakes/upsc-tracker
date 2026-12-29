@@ -256,7 +256,7 @@ window.toggleInlineTaskTimer = function(key, explicitTopicId = null, explicitTit
     if (InlineTimerState.isRunning) {
         InlineTimerState.isRunning = false;
         clearInterval(InlineTimerState.intervalId);
-        document.title = "Lakshay IAS";
+        document.title = "UPSC Study Tracker";
         window.showToast?.(`⏸️ Timer Paused (Auto-logged ${formatTopicTotalTime(InlineTimerState.sessionSecs)})`, "info");
         refreshActivePageTimerButtons();
     } else {
@@ -307,7 +307,7 @@ window.completeTaskAndFlushInlineTimer = function(taskId) {
         InlineTimerState.isRunning = false;
         InlineTimerState.sessionSecs = 0;
         InlineTimerState.activeKey = null;
-        document.title = "Lakshay IAS";
+        document.title = "UPSC Study Tracker";
     }
     window.toggleMainTask(taskId);
 };
